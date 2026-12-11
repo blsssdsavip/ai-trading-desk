@@ -24,7 +24,7 @@ def collect(only_data=False):
                 if x.get('kind') == 'flag': continue
                 if x.get('url', '').startswith('http'): urls.add(x['url'])
     if not only_data:
-        pages = [ROOT / 'README.template.md', *ROOT.glob('*.md'), *(ROOT / 'checklists').glob('*.md'), *(ROOT / 'guides').glob('*.md')]
+        pages = [ROOT / 'README.template.md', *[p for p in ROOT.glob('*.md') if p.name not in ('graveyard.md', 'README.md')], *(ROOT / 'checklists').glob('*.md'), *(ROOT / 'guides').glob('*.md')]
         for p in pages:
             for u in re.findall(r'\((https?://[^)\s]+)\)|href="(https?://[^"]+)"', p.read_text(encoding='utf-8')):
                 u = u[0] or u[1]
