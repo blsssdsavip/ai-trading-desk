@@ -1,4 +1,4 @@
-# 🎭 Fake bots and repos
+# <img src="../assets/icons/ui/mask.svg" width="28" height="28" align="top" alt=""> Fake bots and repos
 
 GitHub search for "pump fun bot" or "polymarket bot" is mostly bait. These are the patterns we saw while building the [graveyard](../graveyard.md).
 
@@ -26,4 +26,4 @@ A skill or MCP server runs with the same access as your agent. If your agent can
 - [ ] Scan what you already have with [snyk/agent-scan](../tools/agent-scan.md) or [NVIDIA SkillSpector](../tools/skillspector.md).
 - [ ] Keep keys in a separate signer or proxy, like [Steward](../tools/steward.md), so the agent never holds the raw key.
 
-[← Checklists](README.md) · [🏠 Home](../README.md)
+[← Checklists](README.md) · [<img src="../assets/icons/ui/home.svg" width="20" height="20" align="top" alt=""> Home](../README.md)

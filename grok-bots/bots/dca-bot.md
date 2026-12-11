@@ -2,7 +2,7 @@
 
 # DCA Bot
 
-🟡 **You approve**: Proposes trades. You place or approve each one.
+<img src="../../assets/icons/mode-approve.svg" width="10" height="10" alt=""> **You approve**: Proposes trades. You place or approve each one.
 
 > A dynamic DCA bot that reacts to the market: It buys more when things look bad (price and volume are down and the fear index is up) and less when the asset is hyped (the greed index is up as well as volume and price). You just pick the asset, how often to buy, your base price and monthly cap.
 
@@ -18,6 +18,6 @@ Bots on x.ai are made by their authors, not by us. Read what it asks for before 
 
 ---
 
-**[🏠 Home](../../README.md)** · **[🤖 Grok Bots](../../grok-bots/README.md)** · **[🧰 Tools](../../tools/README.md)** · **[📜 Prompts](../../prompts/README.md)** · **[✅ Checklists](../../checklists/README.md)** · **[🪜 Levels](../../levels/README.md)** · **[🪦 Graveyard](../../graveyard.md)**
+**[<img src="../../assets/icons/ui/home.svg" width="20" height="20" align="top" alt=""> Home](../../README.md)** · **[<img src="../../assets/icons/ui/grokbots.svg" width="20" height="20" align="top" alt=""> Grok Bots](../../grok-bots/README.md)** · **[<img src="../../assets/icons/ui/tools.svg" width="20" height="20" align="top" alt=""> Tools](../../tools/README.md)** · **[<img src="../../assets/icons/ui/prompts.svg" width="20" height="20" align="top" alt=""> Prompts](../../prompts/README.md)** · **[<img src="../../assets/icons/ui/checklists.svg" width="20" height="20" align="top" alt=""> Checklists](../../checklists/README.md)** · **[<img src="../../assets/icons/ui/levels.svg" width="20" height="20" align="top" alt=""> Levels](../../levels/README.md)** · **[<img src="../../assets/icons/ui/graveyard.svg" width="20" height="20" align="top" alt=""> Graveyard](../../graveyard.md)**
 
 [![Follow @savipww](https://img.shields.io/badge/Follow-@savipww-0a0a0a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=savipww) [![Trade here](https://img.shields.io/badge/Trade_here-Fomo-0a0a0a?style=for-the-badge)](https://fomo.family/r/savipww) [![grokbots.trade](https://img.shields.io/badge/site-grokbots.trade-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://grokbots.trade)

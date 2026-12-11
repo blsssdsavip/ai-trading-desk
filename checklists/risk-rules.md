@@ -1,4 +1,4 @@
-# 🛡️ Risk rules
+# <img src="../assets/icons/ui/brakes.svg" width="28" height="28" align="top" alt=""> Risk rules
 
 Write your numbers in the brackets before the first order. Your agent reads this file as `DESK_RULES.md` and may only make a rule **tighter** without asking you. These are the rules, not anyone's numbers: pick your own.
 
@@ -41,4 +41,4 @@ Three words your agent must obey from any chat:
 
 The [stop, flat or kill prompt](../prompts/daily/stop-flat-or-kill.txt) wires this up on Grok Bot.
 
-[← Checklists](README.md) · [🏠 Home](../README.md)
+[← Checklists](README.md) · [<img src="../assets/icons/ui/home.svg" width="20" height="20" align="top" alt=""> Home](../README.md)

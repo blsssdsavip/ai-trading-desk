@@ -23,31 +23,31 @@
 <a href="https://grokbots.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/site-dark.png"><img alt="grokbots.trade" src="assets/buttons/site-light.png" height="48"></picture></a>&nbsp;
 <a href="https://t.me/+GrPfolvACZg2OTMy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/telegram-dark.png"><img alt="Telegram" src="assets/buttons/telegram-light.png" height="48"></picture></a>
 
-**[🤖 Grok Bots](grok-bots/README.md)** &nbsp;·&nbsp;
-**[🧰 Tools](tools/README.md)** &nbsp;·&nbsp;
-**[📜 Prompts](prompts/README.md)** &nbsp;·&nbsp;
-**[✅ Checklists](checklists/README.md)** &nbsp;·&nbsp;
-**[🪜 Levels](levels/README.md)** &nbsp;·&nbsp;
-**[⚡ 10-minute desk](checklists/desk-in-10-minutes.md)** &nbsp;·&nbsp;
-**[📘 Guides](guides/README.md)** &nbsp;·&nbsp;
-**[🪦 Graveyard](graveyard.md)**
+**[[[I:grokbots]] Grok Bots](grok-bots/README.md)** &nbsp;·&nbsp;
+**[[[I:tools]] Tools](tools/README.md)** &nbsp;·&nbsp;
+**[[[I:prompts]] Prompts](prompts/README.md)** &nbsp;·&nbsp;
+**[[[I:checklists]] Checklists](checklists/README.md)** &nbsp;·&nbsp;
+**[[[I:levels]] Levels](levels/README.md)** &nbsp;·&nbsp;
+**[[[I:quick]] 10-minute desk](checklists/desk-in-10-minutes.md)** &nbsp;·&nbsp;
+**[[[I:guides]] Guides](guides/README.md)** &nbsp;·&nbsp;
+**[[[I:graveyard]] Graveyard](graveyard.md)**
 
-<sub>⭐ Star it so you can find it again. New bots and tools land here every week, posted first on <a href="https://x.com/savipww">@savipww</a>.</sub>
+<sub>Star it so you can find it again. New bots and tools land here every week, posted first on <a href="https://x.com/savipww">@savipww</a>.</sub>
 
 </div>
 
 ---
 
-## ⚡ What is this?
+## [[I:info]] What is this?
 
 Everything people sell as a "trading desk" in paid groups, laid out in the open: the bots, the agents, the data feeds, the prompts that tie them together and the rules that keep you alive. Pick any brain: Grok, Claude, Codex or Gemini. The desk is the same.
 
-- 🤖 **{{N_BOTS}} Grok Bots**, every link checked, each labeled by how it trades: {{N_RESEARCH}} research only, {{N_APPROVE}} wait for your click, {{N_AUTO}} trade on their own.
-- 🧰 **{{N_TOOLS}} open-source tools** with {{STARS_SUM}} GitHub stars between them: bots, agent desks, prediction market engines, data feeds. All pushed in the last 60 days.
-- 🔌 **{{N_MCP}} MCP servers and CLIs** and **{{N_SKILLS}} skill packs**, so Claude Code, Codex or Gemini CLI can read markets and talk to exchanges.
-- 📜 **{{N_PROMPTS}} desk prompts**: a 21-part master prompt that interviews you and builds the desk, {{N_LESSONS}} lessons, {{N_DAILY}} daily routines and {{N_MODULES}} modules.
-- ✅ **Checklists** for rugs, fake bots, risk and going live, plus [levels](levels/README.md) from first bot to your own engine.
-- 🪦 **A graveyard of {{N_GRAVE}}**: archived repos, stale wrappers and the volume-bot spam that fills other lists.
+- [[I:grokbots]] **{{N_BOTS}} Grok Bots**, every link checked, each labeled by how it trades: {{N_RESEARCH}} research only, {{N_APPROVE}} wait for your click, {{N_AUTO}} trade on their own.
+- [[I:tools]] **{{N_TOOLS}} open-source tools** with {{STARS_SUM}} GitHub stars between them: bots, agent desks, prediction market engines, data feeds. All pushed in the last 60 days.
+- [[I:hands]] **{{N_MCP}} MCP servers and CLIs** and **{{N_SKILLS}} skill packs**, so Claude Code, Codex or Gemini CLI can read markets and talk to exchanges.
+- [[I:prompts]] **{{N_PROMPTS}} desk prompts**: a 21-part master prompt that interviews you and builds the desk, {{N_LESSONS}} lessons, {{N_DAILY}} daily routines and {{N_MODULES}} modules.
+- [[I:checklists]] **Checklists** for rugs, fake bots, risk and going live, plus [levels](levels/README.md) from first bot to your own engine.
+- [[I:graveyard]] **A graveyard of {{N_GRAVE}}**: archived repos, stale wrappers and the volume-bot spam that fills other lists.
 
 > [!TIP]
 > **Fastest path:** add 3 research bots from [Grok Bots](grok-bots/README.md) (nothing there can place an order), then paste [lesson 1](prompts/lessons/lesson-01-read-the-fomo-perps-screen.txt) into Grok Bot. Ten minutes, no code, no money at risk. The full path is in [desk in 10 minutes](checklists/desk-in-10-minutes.md).
@@ -55,54 +55,54 @@ Everything people sell as a "trading desk" in paid groups, laid out in the open:
 [![Ask Claude: build my trading desk](https://img.shields.io/badge/Ask_Claude:_build_my_trading_desk-→-D97757?style=for-the-badge&logo=claude&logoColor=white)]({{ASK_CLAUDE}})
 [![Ask Grok: build my trading desk](https://img.shields.io/badge/Ask_Grok:_build_my_trading_desk-→-0a0a0a?style=for-the-badge&logoColor=white)]({{ASK_GROK}})
 
-<sub>☝️ Opens a chat with the prompt filled in. It asks you 3 questions and picks your starter desk from this repo.</sub>
+<sub>Opens a chat with the prompt filled in. It asks you 3 questions and picks your starter desk from this repo.</sub>
 
 ---
 
-## 🧭 Pick your path
+## [[I:path]] Pick your path
 
 | I want... | Start with | Then |
 |---|---|---|
-| 🐣 **To learn without risking money** | [Lessons 1 to 4](prompts/README.md#lessons) | [Level 1](levels/README.md#level-1--beginner-watch-and-learn-week-1) |
-| 🐸 **An edge on memecoins** | [{{N_MEME}} memecoin Grok Bots](grok-bots/meme.md) | [Rug and scam checklist](checklists/rug-and-scam.md) |
-| 📈 **To trade perps with an AI co-pilot** | [{{N_PERPS}} perps Grok Bots](grok-bots/perps.md) | [Master prompt](prompts/master/ALL.txt) on [Fomo]({{FOMO}}) |
-| 🎲 **Prediction markets** | [{{N_PM}} bots and tools](tools/README.md#prediction-markets) | [Kalshi and Polymarket bots](grok-bots/pm.md) |
-| 💻 **Claude Code or Codex to run my desk** | [AGENTS.md](AGENTS.md) + [skills/trading-desk](skills/trading-desk/SKILL.md) | [MCP servers](tools/README.md#mcp-servers-and-clis) |
-| 🛠️ **My own bot on my own server** | [Open trading bots](tools/README.md#open-trading-bots) | [Before you go live](checklists/before-you-go-live.md) |
-| 🧪 **To test an idea before money** | [Data, models and journals](tools/README.md#data-models-and-journals) | [Risk rules](checklists/risk-rules.md) |
+| [[I:learn]] **To learn without risking money** | [Lessons 1 to 4](prompts/README.md#lessons) | [Level 1](levels/README.md#level-1--beginner-watch-and-learn-week-1) |
+| <img src="assets/icons/meme.svg" width="20" height="20" align="top" alt=""> **An edge on memecoins** | [{{N_MEME}} memecoin Grok Bots](grok-bots/meme.md) | [Rug and scam checklist](checklists/rug-and-scam.md) |
+| <img src="assets/icons/perps.svg" width="20" height="20" align="top" alt=""> **To trade perps with an AI co-pilot** | [{{N_PERPS}} perps Grok Bots](grok-bots/perps.md) | [Master prompt](prompts/master/ALL.txt) on <img src="assets/logos/fomo.png" width="20" height="20" align="top" alt=""> [Fomo]({{FOMO}}) |
+| <img src="assets/icons/pm.svg" width="20" height="20" align="top" alt=""> **Prediction markets** | [{{N_PM}} bots and tools](tools/README.md#prediction-markets) | [[GH:Kalshi]] [[GH:Polymarket]] [Kalshi and Polymarket bots](grok-bots/pm.md) |
+| [[I:terminal]] **Claude Code or Codex to run my desk** | [AGENTS.md](AGENTS.md) + [skills/trading-desk](skills/trading-desk/SKILL.md) | [MCP servers](tools/README.md#mcp-servers-and-clis) |
+| [[I:server]] **My own bot on my own server** | [Open trading bots](tools/README.md#open-trading-bots) | [Before you go live](checklists/before-you-go-live.md) |
+| [[I:lab]] **To test an idea before money** | [Data, models and journals](tools/README.md#data-models-and-journals) | [Risk rules](checklists/risk-rules.md) |
 
 **Or use a coding agent.** Open this repo in Claude Code, Codex or Gemini CLI and say: *set up my trading desk*. It follows [AGENTS.md](AGENTS.md): asks what you trade, installs only what you pick, writes your rules to `DESK_RULES.md` and stops before any order. Grok Bot users: [GROKBOT.md](GROKBOT.md).
 
 ---
 
-## 🏗️ The desk, layer by layer
+## [[I:layers]] The desk, layer by layer
 
 | Layer | What does the job | Where |
 |---|---|---|
-| 🧠 **Brain** | Any model: Grok, Claude, GPT/Codex, Gemini | [AGENTS.md](AGENTS.md) · [GROKBOT.md](GROKBOT.md) |
-| 👀 **Eyes** | Grok Bots that watch news, wallets, funding and odds for you | [Grok Bots](grok-bots/README.md) |
-| 🔌 **Hands** | MCP servers and CLIs that read markets and place orders | [MCP servers](tools/README.md#mcp-servers-and-clis) |
-| ⚙️ **Engine** | Open bots and agent desks that run your rules 24/7 | [Bots](tools/README.md#open-trading-bots) · [Agents](tools/README.md#ai-agent-desks) |
-| 📜 **Playbook** | Prompts that interview you, build, test and report | [Prompts](prompts/README.md) |
-| 🛡️ **Brakes** | Risk rules, kill switch, scam checks | [Checklists](checklists/README.md) |
-| 🏦 **Venue** | Where the orders go. savipww trades on Fomo | [Trade here]({{FOMO}}) |
+| [[I:brain]] **Brain** | Any model: [[B:grok]] Grok, [[B:claude]] Claude, [[B:openai]] GPT/Codex, [[B:googlegemini]] Gemini | [AGENTS.md](AGENTS.md) · [GROKBOT.md](GROKBOT.md) |
+| [[I:eyes]] **Eyes** | Grok Bots that watch news, wallets, funding and odds for you | [Grok Bots](grok-bots/README.md) |
+| [[I:hands]] **Hands** | MCP servers and CLIs that read markets and place orders on [[GH:hyperliquid-dex]] Hyperliquid, [[B:binance]] Binance, [[GH:Kalshi]] Kalshi, [[GH:Polymarket]] Polymarket and more | [MCP servers](tools/README.md#mcp-servers-and-clis) |
+| [[I:engine]] **Engine** | Open bots and agent desks that run your rules 24/7 | [Bots](tools/README.md#open-trading-bots) · [Agents](tools/README.md#ai-agent-desks) |
+| [[I:playbook]] **Playbook** | Prompts that interview you, build, test and report | [Prompts](prompts/README.md) |
+| [[I:brakes]] **Brakes** | Risk rules, kill switch, scam checks | [Checklists](checklists/README.md) |
+| [[I:venue]] **Venue** | Where the orders go. savipww trades on <img src="assets/logos/fomo.png" width="20" height="20" align="top" alt=""> Fomo | [Trade here]({{FOMO}}) |
 
-### How this compares
+### [[I:compare]] How this compares
 
 | | This repo | Paid "desk" group | One bot on its own |
 |---|---|---|---|
 | Price | Free | Monthly fee | Free or fee |
 | You can read every line | Yes | No | Sometimes |
-| Works with any model | Grok, Claude, Codex, Gemini | Whatever they chose | One |
+| Works with any model | [[B:grok]] [[B:claude]] [[B:openai]] [[B:googlegemini]] | Whatever they chose | One |
 | Risk rules and kill switch | [Written out](checklists/risk-rules.md), yours to set | Their call | Rarely |
 | Tells you what it dropped and why | [{{N_GRAVE}} entries](graveyard.md) | No | No |
 | Promises returns | Never | Often | Often |
 
 ---
 
-## 🤖 Grok Bots
+## [[I:grokbots]] Grok Bots
 
-{{N_BOTS}} bots in 8 categories. 🟢 research only · 🔵 practice account · 🟡 you approve · 🔴 trades on its own. Each one has its own page and an **Add** link.
+{{N_BOTS}} bots in 8 categories. [[M:research]] research only · [[M:practice]] practice account · [[M:approve]] you approve · [[M:auto]] trades on its own. Each one has its own page and an **Add** link.
 
 | Category | Bots | By mode | Most hands-on |
 |---|--:|---|---|
@@ -112,7 +112,7 @@ Everything people sell as a "trading desk" in paid groups, laid out in the open:
 
 ---
 
-## 🧰 Open-source tools
+## [[I:tools]] Open-source tools
 
 {{N_TOOLS}} repos, each checked with the GitHub API on {{CHECKED}}: exists, not archived, code pushed in the last 60 days, real star count. We did not run them: read the code before you hand anything a key.
 
@@ -123,7 +123,7 @@ Everything people sell as a "trading desk" in paid groups, laid out in the open:
 {{TOOL_SECTIONS}}
 ---
 
-## 📜 Prompts
+## [[I:prompts]] Prompts
 
 {{N_PROMPTS}} prompts by [@savipww](https://x.com/savipww). Written for Grok Bot, they work in any agent with a browser and a shell.
 
@@ -137,17 +137,17 @@ Everything people sell as a "trading desk" in paid groups, laid out in the open:
 
 ---
 
-## ✅ Checklists
+## [[I:checklists]] Checklists
 
 | | |
 |---|---|
-| 🧨 [Rug and scam](checklists/rug-and-scam.md) | 12 checks before you buy any token |
-| 🎭 [Fake bots and repos](checklists/fake-bots-and-repos.md) | How to spot bought stars, drainer "snipers" and clone bots |
-| 🛡️ [Risk rules](checklists/risk-rules.md) | The numbers to write down before the first order, with a calculator |
-| ⚡ [Desk in 10 minutes](checklists/desk-in-10-minutes.md) | From zero to a working research desk, no code |
-| 🚦 [Before you go live](checklists/before-you-go-live.md) | The gate between practice and real orders |
+| [[I:bomb]] [Rug and scam](checklists/rug-and-scam.md) | 12 checks before you buy any token |
+| [[I:mask]] [Fake bots and repos](checklists/fake-bots-and-repos.md) | How to spot bought stars, drainer "snipers" and clone bots |
+| [[I:brakes]] [Risk rules](checklists/risk-rules.md) | The numbers to write down before the first order, with a calculator |
+| [[I:quick]] [Desk in 10 minutes](checklists/desk-in-10-minutes.md) | From zero to a working research desk, no code |
+| [[I:golive]] [Before you go live](checklists/before-you-go-live.md) | The gate between practice and real orders |
 
-### 🛡️ Safety tools
+### [[I:shield]] Safety tools
 
 | Tool | Stars | Level | What it does |
 |---|--:|---|---|
@@ -159,17 +159,17 @@ Everything people sell as a "trading desk" in paid groups, laid out in the open:
 
 ---
 
-## 🪦 The graveyard
+## [[I:graveyard]] The graveyard
 
 {{N_GRAVE}} repos you will see in other lists that we left out: {{GRAVE_TOP}}, and more. [See all and why →](graveyard.md)
 
 ---
 
-## 🙌 Contribute
+## [[I:contribute]] Contribute
 
 Found a bot, a tool or a dead link? [Open an issue](https://github.com/{{REPO}}/issues/new/choose) or send a PR: edit one entry in [`data/tools.json`](data/tools.json), run `python scripts/build.py`, done. Rules in [CONTRIBUTING.md](CONTRIBUTING.md). Credits for data and ideas we reused are in [CREDITS.md](CREDITS.md).
 
-## ⚖️ License and disclaimer
+## [[I:license]] License and disclaimer
 
 Code MIT, written content and data CC BY 4.0. Each linked tool keeps its own license. This is not financial advice: bots lose money too, leverage can take the whole margin, and nobody here will ask for your keys. Full text in [DISCLAIMER.md](DISCLAIMER.md).
 

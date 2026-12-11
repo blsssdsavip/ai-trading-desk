@@ -232,7 +232,48 @@ def ghost(label, mode, icon=None):
             f'<rect x=".75" y=".75" width="{w - 1.5}" height="46.5" rx="23.25" fill="{th["btn"]}" stroke="{th["fg3"]}" stroke-width="1.5"/>{ic}'
             + outline(label, tx, 30.5, 16.5, th['fg'], wght=500)[0] + '</svg>\n')
 
+# UI icons: Lucide line icons (ISC) on the same dark tile as the category marks, readable on light and dark GitHub
+G, B, P, O, K, T, R, W, O2, M = '#00C972', '#1084FE', '#9159FE', '#FF9800', '#FF309B', '#00BCA6', '#FF263C', '#f3f3f1', '#FF6700', '#a6a6a2'
+UI = {'home': ('house', W), 'grokbots': ('bot', G), 'tools': ('wrench', O), 'prompts': ('scroll-text', P), 'checklists': ('list-checks', G),
+      'levels': ('trending-up', O), 'quick': ('zap', O2), 'guides': ('book-open', B), 'graveyard': ('ghost', M), 'info': ('sparkles', K),
+      'path': ('route', B), 'layers': ('layers', T), 'compare': ('scale', W), 'brain': ('brain', K), 'eyes': ('eye', T), 'hands': ('plug', O),
+      'engine': ('cog', B), 'playbook': ('book-open-text', P), 'brakes': ('shield-check', R), 'venue': ('landmark', W), 'key': ('key-round', O),
+      'shield': ('shield', R), 'rocket': ('rocket', K), 'contribute': ('git-pull-request', G), 'license': ('file-text', W), 'star': ('star', O),
+      'learn': ('graduation-cap', T), 'terminal': ('terminal', W), 'server': ('server', B), 'lab': ('flask-conical', P), 'bomb': ('bomb', R),
+      'mask': ('venetian-mask', P), 'golive': ('circle-play', G), 'flame': ('flame', O2), 'candles': ('candlestick-chart', G), 'dice': ('dice-5', P),
+      'heart': ('heart-handshake', K), 'dead': ('ghost', M), 'quiet': ('moon', B), 'flag': ('flag', R)}
+
+def ui_icon(lucide, color):
+    import re
+    src = (A / 'src/lucide' / f'{lucide}.svg').read_text(encoding='utf-8')
+    inner = re.search(r'<svg[^>]*>(.*)</svg>', src, re.S).group(1).replace('currentColor', color).replace('stroke-width="2"', 'stroke-width="2.4"')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="40" height="40"><rect width="128" height="128" rx="30" fill="#141414"/>'
+            f'<g transform="translate(18 18) scale(3.833)">{inner}</g></svg>\n')
+
+def brand_icon(name, hexcol):
+    col = '#' + hexcol
+    r, g, b_ = (int(col[i:i + 2], 16) / 255 for i in (1, 3, 5))
+    if 0.2126 * r + 0.7152 * g + 0.0722 * b_ < 0.12: col = '#f3f3f1'
+    d = path_of((A / 'logos/agents' / f'{name}.svg').read_text(encoding='utf-8'))[0]
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="40" height="40"><rect width="128" height="128" rx="30" fill="#141414"/>'
+            f'<path transform="translate(22 22) scale(3.5)" fill="{col}" d="{d}"/></svg>\n')
+
+def brand_icon_path(d, col):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="40" height="40"><rect width="128" height="128" rx="30" fill="#141414"/>'
+            f'<path transform="translate(22 22) scale(3.5)" fill="{col}" d="{d}"/></svg>\n')
+
+MODE_DOT = {'research': '#00C972', 'practice': '#1084FE', 'approve': '#FFC400', 'auto': '#FF263C'}
+
 def main():
+    (A / 'icons/ui').mkdir(parents=True, exist_ok=True)
+    for k, (lu, c) in UI.items():
+        (A / 'icons/ui' / f'{k}.svg').write_text(ui_icon(lu, c), encoding='utf-8', newline='\n')
+    (A / 'icons/brand').mkdir(parents=True, exist_ok=True)
+    for k, hx in AGENTS + [('binance', 'F0B90B')]:
+        (A / 'icons/brand' / f'{k}.svg').write_text(brand_icon(k, hx), encoding='utf-8', newline='\n')
+    (A / 'icons/brand/grok.svg').write_text(brand_icon_path(path_of(LOGO['grok'])[0], '#f3f3f1'), encoding='utf-8', newline='\n')
+    for m, c in MODE_DOT.items():
+        (A / 'icons' / f'mode-{m}.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" width="12" height="12"><circle cx="6" cy="6" r="5" fill="{c}"/></svg>\n', encoding='utf-8', newline='\n')
     for m in THEME:
         (A / f'hero-{m}.svg').write_text(hero(m), encoding='utf-8', newline='\n')
     (A / 'icons').mkdir(exist_ok=True)

@@ -34,16 +34,28 @@ BOT_KINDS = [
     ('meme', 'Memecoins and on-chain'), ('perps', 'Perps and crypto'), ('pm', 'Prediction markets'), ('desk', 'Full desks'),
     ('signals', 'Chart setups'), ('backtest', 'Backtests and call checks'), ('risk', 'Risk and journals'), ('news', 'News and sentiment'),
 ]
-MODES = {'research': ('🟢', 'Research only', 'Reads and reports. Never places a trade.'),
-         'practice': ('🔵', 'Practice account', 'Trades a practice balance on live prices.'),
-         'approve': ('🟡', 'You approve', 'Proposes trades. You place or approve each one.'),
-         'auto': ('🔴', 'Trades on its own', 'Places real trades by itself inside its rules. Start small.')}
+MODES = {'research': ('[[M:research]]', 'Research only', 'Reads and reports. Never places a trade.'),
+         'practice': ('[[M:practice]]', 'Practice account', 'Trades a practice balance on live prices.'),
+         'approve': ('[[M:approve]]', 'You approve', 'Proposes trades. You place or approve each one.'),
+         'auto': ('[[M:auto]]', 'Trades on its own', 'Places real trades by itself inside its rules. Start small.')}
 LEVELS = {1: 'Beginner', 2: 'Trader', 3: 'Pro'}
-GKIND = {'dead': '🪦 Dead', 'quiet': '💤 Gone quiet', 'flag': '🚩 Red flag'}
+GKIND = {'dead': '[[I:dead]] Dead', 'quiet': '[[I:quiet]] Gone quiet', 'flag': '[[I:flag]] Red flag'}
 PGROUPS = [('master', 'Master prompt (21 parts)', 'Builds the whole desk: interview, rules, agents, tests, routines.'),
            ('lessons', 'Lessons', 'Each opens the real exchange screen and teaches one thing, then quizzes you.'),
            ('daily', 'Every day', 'Morning check, stop or kill, night review, weekly tune.'),
            ('modules', 'Modules', 'Plug-ins for the desk: memecoin tracking, token safety, backtests, analysts, perps data, news, alerts.')]
+
+ICON_RE = re.compile(r'\[\[(I1|I|B|GH|M):([\w.-]+)\]\]')
+
+def iconize(text, rel):
+    def sub(m):
+        kind, name = m.groups()
+        if kind == 'I': return f'<img src="{rel}assets/icons/ui/{name}.svg" width="20" height="20" align="top" alt="">'
+        if kind == 'I1': return f'<img src="{rel}assets/icons/ui/{name}.svg" width="28" height="28" align="top" alt="">'
+        if kind == 'B': return f'<img src="{rel}assets/icons/brand/{name}.svg" width="20" height="20" align="top" alt="">'
+        if kind == 'GH': return f'<img src="https://github.com/{name}.png?size=40" width="20" height="20" align="top" alt="">'
+        return f'<img src="{rel}assets/icons/mode-{name}.svg" width="10" height="10" alt="">'
+    return ICON_RE.sub(sub, text)
 
 def anchor(h):
     return re.sub(r'[^a-z0-9 _-]', '', h.lower()).replace(' ', '-')
@@ -62,8 +74,8 @@ def icon(name, rel='', size=20):
 def faceimg(b, rel='', size=28):
     return f'<img src="{rel}assets/faces/{b["id"]}.svg" width="{size}" height="{size}" align="left" alt="">'
 
-FOOT_NAV = ('**[🏠 Home]({r}README.md)** · **[🤖 Grok Bots]({r}grok-bots/README.md)** · **[🧰 Tools]({r}tools/README.md)** · '
-            '**[📜 Prompts]({r}prompts/README.md)** · **[✅ Checklists]({r}checklists/README.md)** · **[🪜 Levels]({r}levels/README.md)** · **[🪦 Graveyard]({r}graveyard.md)**')
+FOOT_NAV = ('**[[[I:home]] Home]({r}README.md)** · **[[[I:grokbots]] Grok Bots]({r}grok-bots/README.md)** · **[[[I:tools]] Tools]({r}tools/README.md)** · '
+            '**[[[I:prompts]] Prompts]({r}prompts/README.md)** · **[[[I:checklists]] Checklists]({r}checklists/README.md)** · **[[[I:levels]] Levels]({r}levels/README.md)** · **[[[I:graveyard]] Graveyard]({r}graveyard.md)**')
 def footer(rel):
     return (f'\n---\n\n{FOOT_NAV.format(r=rel)}\n\n'
             f'[![Follow @savipww](https://img.shields.io/badge/Follow-@savipww-0a0a0a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=savipww) '
@@ -72,7 +84,7 @@ def footer(rel):
 
 # ---------- tools
 def tool_row(t, rel):
-    return (f'| **[{md(t["name"])}]({rel}tools/{t["id"]}.md)** <sub>[repo]({t["url"]})</sub> | ⭐ {kstars(t["stars"])} | {LEVELS[t["level"]]} | '
+    return (f'| [[GH:{t["repo"].split("/")[0]}]] **[{md(t["name"])}]({rel}tools/{t["id"]}.md)** <sub>[repo]({t["url"]})</sub> | {kstars(t["stars"])} | {LEVELS[t["level"]]} | '
             f'{md(t["what"])} |')
 
 def tool_table(ts, rel):
@@ -80,7 +92,7 @@ def tool_table(ts, rel):
     return '| Tool | Stars | Level | What it does |\n|---|--:|---|---|\n' + '\n'.join(tool_row(t, rel) for t in ts) + '\n'
 
 def tools_index(D):
-    out = ['# 🧰 Open-source tools', '',
+    out = ['# [[I1:tools]] Open-source tools', '',
            f'{len(D["tools"])} repos, each checked with the GitHub API on {D["checked"]}: it exists, it is not archived, it had a code push in the last 60 days. '
            'Stars are the real count on that day. We did not run their code; read it before you give it a key.', '']
     out.append(' · '.join(f'[{lab}](#{anchor(lab)}) <sub>{len(by(D["tools"], "category", c))}</sub>' for c, lab, _ in TOOL_CATS
@@ -121,14 +133,14 @@ def bots_table(bs, rel):
 
 def bots_index(D):
     bs = D['bots']
-    out = ['# 🤖 Grok Bots for trading', '',
+    out = ['# [[I1:grokbots]] Grok Bots for trading', '',
            f'{len(bs)} Grok Bots for memecoins, perps and prediction markets. Every link answered on {bs[0]["checked"]}. '
            'Each bot is labeled by how it trades, so you know which ones can move money. **Add** opens the bot on x.ai, where you add it to your Grok.', '',
            'Same data as [grokbots.trade](https://grokbots.trade) and the open dataset [blsssdsavip/grok-trading-bots](https://github.com/blsssdsavip/grok-trading-bots).', '',
            '| | Mode | Bots | What it means |', '|:-:|---|--:|---|']
     out += [f'| {e} | **{lab}** | {len(by(bs, "mode", m))} | {txt} |' for m, (e, lab, txt) in MODES.items()]
     out += ['', ' · '.join(f'{icon(k, "../", 16)} [{lab}]({k}.md) <sub>{len(by(bs, "kind", k))}</sub>' for k, lab in BOT_KINDS), '',
-            '> [!WARNING]', '> 🔴 bots place real trades by themselves. Give them a small balance and a loss limit first, and never paste a seed phrase or private key into any chat.', '']
+            '> [!WARNING]', '> [[M:auto]] bots place real trades by themselves. Give them a small balance and a loss limit first, and never paste a seed phrase or private key into any chat.', '']
     for k, lab in BOT_KINDS:
         out += [f'## {icon(k, "../", 22)} {lab}', '', bots_table(by(bs, 'kind', k), '../').replace('../grok-bots/', ''), '']
     return '\n'.join(out) + footer('../')
@@ -153,7 +165,7 @@ def bot_page(b):
 def prompts_index(D):
     ps = D['prompts']
     total = sum(p['chars'] for p in ps)
-    out = ['# 📜 Desk prompts', '',
+    out = ['# [[I1:prompts]] Desk prompts', '',
            f'{len(ps)} prompts by [@savipww](https://x.com/savipww), {total // 1000}k characters in all. They were written for Grok Bot on its cloud computer and they work with any agent that has a browser and a shell (Claude Code, Codex, Gemini CLI): swap "Grok Bot" for your agent.', '',
            '> [!TIP]', '> Paste the 21 master parts in order. The agent waits for part 21, then interviews you and builds from your answers. Copy the rules, not anyone else\'s numbers.', '',
            f'All 21 parts in one file: [`prompts/master/ALL.txt`](master/ALL.txt)', '']
@@ -166,7 +178,7 @@ def prompts_index(D):
 
 # ---------- graveyard
 def graveyard(D):
-    out = ['# 🪦 The graveyard', '',
+    out = ['# [[I1:graveyard]] The graveyard', '',
            'Things you will find in other lists that we left out, and why. Checked with the GitHub API on ' + D['checked'] + '. '
            'Dead is not the same as bad: an archived repo can still be a good read. It just should not sit under your money. '
            'Red-flag repos are named but not linked, on purpose.', '',
@@ -184,7 +196,7 @@ def levels(D):
         xs = sorted([x for x in t if x['level'] == level and x['category'] in cats], key=lambda x: -x['stars'])[:6]
         return ', '.join(f'[{x["name"]}](../tools/{x["id"]}.md)' for x in xs)
     rb = lambda m: len(by(D['bots'], 'mode', m))
-    return f"""# 🪜 Levels: from first bot to your own desk
+    return f"""# [[I1:levels]] Levels: from first bot to your own desk
 
 Climb one step at a time. Each level has a gate: do not move up until you pass it.
 
@@ -196,21 +208,21 @@ Climb one step at a time. Each level has a gate: do not move up until you pass i
 
 ## Level 1 · Beginner: watch and learn (week 1)
 
-- Add 3 to 5 🟢 research Grok Bots ({rb('research')} to pick from): a news bot, a memecoin report, a risk coach. [Grok Bots](../grok-bots/README.md)
+- Add 3 to 5 [[M:research]] research Grok Bots ({rb('research')} to pick from): a news bot, a memecoin report, a risk coach. [Grok Bots](../grok-bots/README.md)
 - Paste the [lessons](../prompts/README.md#lessons) one by one. They teach on the real exchange screen and quiz you.
 - Skills and servers that only read: {lst(1, ['skills', 'mcp', 'safety', 'data'])}.
 - **Gate:** 2 weeks of journal entries where you wrote down the trade you would have taken, and the result.
 
 ## Level 2 · Trader: you approve every order (weeks 2 to 6)
 
-- 🟡 bots that propose and wait for your click ({rb('approve')} of them).
+- [[M:approve]] bots that propose and wait for your click ({rb('approve')} of them).
 - Run the [master prompt](../prompts/master/ALL.txt) in signals or semi-auto mode.
 - Agent desks and MCP servers: {lst(2, ['agents', 'mcp', 'prediction', 'bots'])}.
 - **Gate:** 30+ trades logged, you know your win rate and your average loss, and the [before you go live](../checklists/before-you-go-live.md) list is all ticked.
 
 ## Level 3 · Pro: automate small, then build your own
 
-- 🔴 bots that trade on their own ({rb('auto')}), with a hard daily stop and a small balance.
+- [[M:auto]] bots that trade on their own ({rb('auto')}), with a hard daily stop and a small balance.
 - Your own engine and research stack: {lst(3, ['bots', 'agents', 'data', 'prediction', 'skills', 'mcp'])}.
 - Backtest with fees and funding, forward test, then size up slowly.
 - **Gate:** the live results look like the backtest after 100+ trades. If they do not, go back one level.
@@ -267,6 +279,7 @@ def readme(D):
     }
     for k, v in vals.items():
         tpl = tpl.replace('{{' + k + '}}', str(v))
+    tpl = iconize(tpl, '')
     if '{{' in tpl: raise SystemExit('unfilled placeholder in README.template.md: ' + tpl[tpl.index('{{'):tpl.index('{{') + 40])
     return tpl
 
@@ -278,7 +291,7 @@ def outputs():
     for x in D['tools']: files[f'tools/{x["id"]}.md'] = tool_page(x)
     for k, lab in BOT_KINDS: files[f'grok-bots/{k}.md'] = bots_kind_page(D, k, lab)
     for x in D['bots']: files[f'grok-bots/bots/{x["id"]}.md'] = bot_page(x)
-    return files
+    return {rel: iconize(text, '../' * rel.count('/')) if rel.endswith('.md') else text for rel, text in files.items()}
 
 def main():
     check = '--check' in sys.argv

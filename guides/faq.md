@@ -4,7 +4,7 @@
 
 **Will this make me money?** Nobody can promise that, and anyone who does is selling something. This repo gives you the tools and the brakes. Results depend on your rules, your discipline and the market.
 
-**Which bot first?** A 🟢 research bot. It cannot place an order. See [desk in 10 minutes](../checklists/desk-in-10-minutes.md).
+**Which bot first?** A <img src="../assets/icons/mode-research.svg" width="10" height="10" alt=""> research bot. It cannot place an order. See [desk in 10 minutes](../checklists/desk-in-10-minutes.md).
 
 **Are the Grok Bots made by you?** No. They are made by their authors on x.ai. We checked that each link works and labeled how each one trades.
 

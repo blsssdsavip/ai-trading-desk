@@ -1,4 +1,4 @@
-# 🧪 Examples
+# <img src="../assets/icons/ui/lab.svg" width="28" height="28" align="top" alt=""> Examples
 
 | File | What it is |
 |---|---|
@@ -23,4 +23,4 @@ liquidation     ~81,250.00
 stop vs liq     OK, stop is hit first
 ```
 
-[🏠 Home](../README.md)
+[<img src="../assets/icons/ui/home.svg" width="20" height="20" align="top" alt=""> Home](../README.md)

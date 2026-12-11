@@ -1,4 +1,4 @@
-# 🧨 Rug and scam checklist
+# <img src="../assets/icons/ui/bomb.svg" width="28" height="28" align="top" alt=""> Rug and scam checklist
 
 Run all 12 before you buy a token. One red line is enough to skip it. There are more coins tomorrow.
 
@@ -29,4 +29,4 @@ Run all 12 before you buy a token. One red line is enough to skip it. There are 
 - Give any approval for "unlimited". Clean old ones on [Revoke.cash](https://revoke.cash).
 - Paste a seed phrase anywhere, for any reason, ever.
 
-[← Checklists](README.md) · [🏠 Home](../README.md)
+[← Checklists](README.md) · [<img src="../assets/icons/ui/home.svg" width="20" height="20" align="top" alt=""> Home](../README.md)
