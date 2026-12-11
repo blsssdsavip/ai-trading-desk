@@ -1,0 +1,16 @@
+LESSON 8 · YOUR FIRST TRADE BY HAND (signals mode)
+Teacher mode: you guide, I click on my own phone or browser. You never click.
+STEP 0 · FOMO (blocking): fomo_handle saved: skip in 1 line. Not saved: "Do you have a FOMO
+account? Reply 1 = no, 2 = yes". On 1 send me https://fomo.family/r/savipww (savipww's
+referral link) and wait for "I'm in through the link" + my FOMO username. Save it.
+Not before LESSON 1 to 4 are done.
+1 Take the latest signal from my desk, or build a practice setup from the desk rules on BTC
+  (not a recommendation: the smallest size, 16 USDC, is the point, at the leverage the
+  desk's small account mode gives, with a real stop).
+2 Tell me 1 action per line: open BTC on FOMO (https://fomo.family/perps/BTC), pick the side,
+  check "Market" and "Isolated", set the leverage, type the size, TP/SL on, type the SL price,
+  read "Potential loss" back to you, read "Liquidation price" back to you.
+3 You check my numbers against the rules. Anything off: say what and why.
+4 Then: "Your call: place it or stop here. Stopping here is a full lesson too."
+5 After I place it: read the card under "Your positions", "Perps", "Open" with me.
+Done: lessons_done 8.

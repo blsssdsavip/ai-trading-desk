@@ -1,0 +1,27 @@
+# GROKBOT.md: the desk on Grok Bot
+
+Grok Bot has its own cloud computer with a browser, a shell and files in `/workspace`. That makes it the shortest path to a running desk: no install on your machine.
+
+## Path A: no code (10 minutes)
+
+1. Add 3 research bots from [grok-bots/](grok-bots/README.md). Each has an **Add** link that opens it on x.ai.
+2. Paste [lesson 1](prompts/lessons/lesson-01-read-the-fomo-perps-screen.txt). Grok Bot opens the real exchange screen and teaches you on it, then quizzes you.
+3. Do lessons 2 to 4 before any order screen.
+
+## Path B: the full desk
+
+1. Open [prompts/master/ALL.txt](prompts/master/ALL.txt). It is 21 parts. Paste them in order, one message each. Grok Bot replies "got part N" until part 21.
+2. It interviews you (9 questions), writes your rules, builds the agents in `/workspace/desk`, tests them, and sets routines.
+3. You log in to your exchange yourself with **Take control**. Grok Bot never gets a password or a key from you in chat.
+4. Nothing places a real order until the tests pass and you type LIVE.
+5. Every day: the [daily prompts](prompts/README.md#every-day). Add pieces with the [modules](prompts/README.md#modules).
+
+The prompts were written for Fomo (that is where the author trades): https://fomo.family/r/savipww . On another venue, tell Grok Bot the venue in the first message and it maps the screens.
+
+## Let Grok Bot pick your 10 bots
+
+Paste this into a new Grok Bot chat:
+
+```text
+Read https://grokbots.trade/list . Ask me at most 3 questions, one at a time, about what I trade and how hands-on I want to be. Then give me the 10 bots that fit, each with 1 reason and its link. Research-only bots first unless I ask for more.
+```

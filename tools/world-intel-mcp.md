@@ -1,0 +1,28 @@
+# world-intel-mcp
+
+<img src="../assets/icons/mcp.svg" width="24" height="24" align="top" alt=""> **MCP servers and CLIs** · Trader level
+
+> A 160-tool MCP server that pulls real-time global intelligence from free public APIs: markets, liquidity, prediction markets, SEC filings, conflicts and more.
+
+**Why it is here:** One install gives Claude or Codex a macro and geopolitical news desk for event-driven and prediction market trades without paid data keys.
+
+| | |
+|---|---|
+| Repo | [marc-shade/world-intel-mcp](https://github.com/marc-shade/world-intel-mcp) |
+| Stars | 1,103 (on 2026-12-11) |
+| Last code push | 2026-10-18 |
+| License | MIT |
+| Built with | Python |
+
+## Before you plug it in
+
+- Read the README and the install script before running anything.
+- Give it a read-only or trade-only API key. Never a withdrawal key, never a seed phrase.
+- Start with the smallest size it allows and the [risk rules](../checklists/risk-rules.md) next to you.
+- **Found via:** https://github.com/search?type=repositories&q=prediction+market+pushed%3A%3E2026-10-12+stars%3A%3E40
+
+---
+
+**[🏠 Home](../README.md)** · **[🤖 Grok Bots](../grok-bots/README.md)** · **[🧰 Tools](../tools/README.md)** · **[📜 Prompts](../prompts/README.md)** · **[✅ Checklists](../checklists/README.md)** · **[🪜 Levels](../levels/README.md)** · **[🪦 Graveyard](../graveyard.md)**
+
+[![Follow @savipww](https://img.shields.io/badge/Follow-@savipww-0a0a0a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=savipww) [![Trade here](https://img.shields.io/badge/Trade_here-Fomo-0a0a0a?style=for-the-badge)](https://fomo.family/r/savipww) [![grokbots.trade](https://img.shields.io/badge/site-grokbots.trade-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://grokbots.trade)

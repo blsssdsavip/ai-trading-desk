@@ -1,0 +1,86 @@
+# 📜 Desk prompts
+
+44 prompts by [@savipww](https://x.com/savipww), 141k characters in all. They were written for Grok Bot on its cloud computer and they work with any agent that has a browser and a shell (Claude Code, Codex, Gemini CLI): swap "Grok Bot" for your agent.
+
+> [!TIP]
+> Paste the 21 master parts in order. The agent waits for part 21, then interviews you and builds from your answers. Copy the rules, not anyone else's numbers.
+
+All 21 parts in one file: [`prompts/master/ALL.txt`](master/ALL.txt)
+
+## Master prompt (21 parts)
+
+Builds the whole desk: interview, rules, agents, tests, routines.
+
+| Prompt | What it does | Size |
+|---|---|--:|
+| [Master prompt, part 1 of 21](../prompts/master/part-01.txt) | Your answers pick everything: beginner, trader or pro path, signals, semi-auto or auto, perps, memes or both, a preset or your own strategy, and where it messages you (its chat, Slack, Telegram or Discord). Change any of it later with 1 command. | 6,936 |
+| [Master prompt, part 2 of 21](../prompts/master/part-02.txt) | &nbsp; | 6,710 |
+| [Master prompt, part 3 of 21](../prompts/master/part-03.txt) | &nbsp; | 5,841 |
+| [Master prompt, part 4 of 21](../prompts/master/part-04.txt) | &nbsp; | 5,043 |
+| [Master prompt, part 5 of 21](../prompts/master/part-05.txt) | &nbsp; | 6,659 |
+| [Master prompt, part 6 of 21](../prompts/master/part-06.txt) | &nbsp; | 5,516 |
+| [Master prompt, part 7 of 21](../prompts/master/part-07.txt) | &nbsp; | 4,835 |
+| [Master prompt, part 8 of 21](../prompts/master/part-08.txt) | &nbsp; | 5,573 |
+| [Master prompt, part 9 of 21](../prompts/master/part-09.txt) | &nbsp; | 6,806 |
+| [Master prompt, part 10 of 21](../prompts/master/part-10.txt) | &nbsp; | 4,110 |
+| [Master prompt, part 11 of 21](../prompts/master/part-11.txt) | &nbsp; | 4,678 |
+| [Master prompt, part 12 of 21](../prompts/master/part-12.txt) | &nbsp; | 3,505 |
+| [Master prompt, part 13 of 21](../prompts/master/part-13.txt) | &nbsp; | 4,209 |
+| [Master prompt, part 14 of 21](../prompts/master/part-14.txt) | &nbsp; | 3,463 |
+| [Master prompt, part 15 of 21](../prompts/master/part-15.txt) | &nbsp; | 6,186 |
+| [Master prompt, part 16 of 21](../prompts/master/part-16.txt) | &nbsp; | 4,642 |
+| [Master prompt, part 17 of 21](../prompts/master/part-17.txt) | &nbsp; | 6,131 |
+| [Master prompt, part 18 of 21](../prompts/master/part-18.txt) | &nbsp; | 4,859 |
+| [Master prompt, part 19 of 21](../prompts/master/part-19.txt) | &nbsp; | 4,983 |
+| [Master prompt, part 20 of 21](../prompts/master/part-20.txt) | &nbsp; | 4,694 |
+| [Master prompt, part 21 of 21](../prompts/master/part-21.txt) | &nbsp; | 4,877 |
+
+## Lessons
+
+Each opens the real exchange screen and teaches one thing, then quizzes you.
+
+| Prompt | What it does | Size |
+|---|---|--:|
+| [Read the Fomo perps screen](../prompts/lessons/lesson-01-read-the-fomo-perps-screen.txt) | Every screen on the FOMO perps page, what each number means, then 4 questions. | 2,218 |
+| [Leverage, margin, liquidation](../prompts/lessons/lesson-02-leverage-margin-liquidation.txt) | Size vs margin, where liquidation sits at today's price, why the page max is not a target. | 2,033 |
+| [Stop first, size second (and the TP/SL trap)](../prompts/lessons/lesson-03-stop-first-size-second-and-the-tp-sl-trap.txt) | Where the stop goes, how size follows it, and the TP/SL fields that are % of margin, not price. | 2,454 |
+| [Funding, fees, slippage](../prompts/lessons/lesson-04-funding-fees-slippage.txt) | Hourly funding, fees on the full size, slippage, on today's numbers. | 1,633 |
+| [How the agents decide (live)](../prompts/lessons/lesson-05-how-the-agents-decide-live.txt) | What each agent would do on BTC right now, and why. | 1,356 |
+| [A memecoin page and its safety checks](../prompts/lessons/lesson-06-a-memecoin-page-and-its-safety-checks.txt) | A memecoin page on FOMO and the safety checks, on a coin from today. | 1,018 |
+| [Read your report, change a rule safely](../prompts/lessons/lesson-07-read-your-report-change-a-rule-safely.txt) | The morning report line by line, and how to change a rule without loosening risk. | 1,041 |
+| [Your first trade by hand (signals mode)](../prompts/lessons/lesson-08-your-first-trade-by-hand-signals-mode.txt) | For signals mode: it talks you through 1 minimum-size trade, you click. | 1,182 |
+| [Grade your own trades (journal)](../prompts/lessons/lesson-09-grade-your-own-trades-journal.txt) | Read the trade journal and grade your own trades, A to D. | 968 |
+
+## Every day
+
+Morning check, stop or kill, night review, weekly tune.
+
+| Prompt | What it does | Size |
+|---|---|--:|
+| [Morning check](../prompts/daily/morning-check.txt) | The night in 10 lines, red trades first. | 853 |
+| [Stop, flat or kill](../prompts/daily/stop-flat-or-kill.txt) | stop = no new trades, flat = close everything, kill = flat and switch it all off. | 811 |
+| [Night review (why did it lose)](../prompts/daily/night-review-why-did-it-lose.txt) | Every loss gets a rule that would have blocked it, tested before it's added. | 1,033 |
+| [Switch strategy](../prompts/daily/switch-strategy.txt) | The new strategy runs next to the old one for 3 days before it takes over. | 520 |
+| [Go live or step back](../prompts/daily/go-live-or-step-back.txt) | Step back with 1 word. Going live needs the tests and your word. | 681 |
+| [Weekly tune](../prompts/daily/weekly-tune.txt) | At most 3 changes a week, each with its numbers, you approve each. | 629 |
+
+## Modules
+
+Plug-ins for the desk: memecoin tracking, token safety, backtests, analysts, perps data, news, alerts.
+
+| Prompt | What it does | Size |
+|---|---|--:|
+| [Menu](../prompts/modules/menu.txt) | Paste this first. It lists the shelves and installs nothing until you pick. | 2,748 |
+| [Memecoin tracking (only with memes on)](../prompts/modules/module-1-memecoin-tracking.txt) | New pools, wallets and smart money for the meme agent. | 1,568 |
+| [Token safety (only with memes on)](../prompts/modules/module-2-token-safety.txt) | Extra rug checks on every coin before a buy. | 1,184 |
+| [Backtest and tear sheet](../prompts/modules/module-3-backtest-and-tear-sheet.txt) | Backtests and a tear sheet of your own journal. | 1,882 |
+| [Analyst agents (need an llm key of mine and any data key its readme names, each](../prompts/modules/module-4-analyst-agents.txt) | LLM analyst teams that write a verdict next to the desk's own numbers. | 1,955 |
+| [Perps data](../prompts/modules/module-5-perps-data.txt) | Funding, open interest and liquidations from the big venues. | 1,409 |
+| [News and sentiment](../prompts/modules/module-6-news-and-sentiment.txt) | Cleaner headlines, real publish times, a mood number. | 1,067 |
+| [Alerts and channels (if q6 wasn't enough)](../prompts/modules/module-7-alerts-and-channels.txt) | Alerts on any channel you use. | 1,315 |
+
+---
+
+**[🏠 Home](../README.md)** · **[🤖 Grok Bots](../grok-bots/README.md)** · **[🧰 Tools](../tools/README.md)** · **[📜 Prompts](../prompts/README.md)** · **[✅ Checklists](../checklists/README.md)** · **[🪜 Levels](../levels/README.md)** · **[🪦 Graveyard](../graveyard.md)**
+
+[![Follow @savipww](https://img.shields.io/badge/Follow-@savipww-0a0a0a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=savipww) [![Trade here](https://img.shields.io/badge/Trade_here-Fomo-0a0a0a?style=for-the-badge)](https://fomo.family/r/savipww) [![grokbots.trade](https://img.shields.io/badge/site-grokbots.trade-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://grokbots.trade)

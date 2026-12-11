@@ -1,0 +1,184 @@
+"""Draw the README art from data: animated hero (dark + light), category icons and buttons.
+
+Faces are the official Grok Bot shapes and colours from data/grok-bots.json, same as grokbots.trade.
+Run: python scripts/make_art.py   (pure Python, no dependencies)
+"""
+import base64, json, math, random
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+A = ROOT / 'assets'
+SH = json.load(open(A / 'shapes.json', encoding='utf-8'))
+BOTS = json.load(open(ROOT / 'data/grok-bots.json', encoding='utf-8'))['bots']
+TOOLS = json.load(open(ROOT / 'data/tools.json', encoding='utf-8'))['tools']
+PROMPTS = json.load(open(ROOT / 'data/prompts.json', encoding='utf-8'))['prompts']
+GRAVE = json.load(open(ROOT / 'data/graveyard.json', encoding='utf-8'))['entries']
+LOGO = {k: (A / 'logos' / f'{k}.svg').read_text(encoding='utf-8') for k in ['grok', 'claude', 'openai', 'googlegemini', 'x', 'telegram']}
+
+THEME = {
+    'dark': dict(bg='#0a0a0a', fg='#f3f3f1', fg2='#a6a6a2', fg3='#5d5d59', line='rgba(255,255,255,.10)', eye='#0b0b0b', black='#f3f3f1', btn='#0a0a0a'),
+    'light': dict(bg='#f3f3f1', fg='#0a0a0a', fg2='#4a4a46', fg3='#8f8f8a', line='rgba(0,0,0,.10)', eye='#0b0b0b', black='#0a0a0a', btn='#ffffff'),
+}
+
+def font_face(name, file):
+    b = base64.b64encode((A / 'fonts' / file).read_bytes()).decode()
+    return f"@font-face{{font-family:'{name}';src:url(data:font/woff2;base64,{b}) format('woff2');font-weight:100 900}}"
+
+FONTS = font_face('HG', 'host-grotesk.woff2') + font_face('JBM', 'jetbrains-mono.woff2')
+
+def path_of(svg):
+    import re
+    return re.findall(r' d="([^"]+)"', svg)
+
+def logo(name, x, y, size, fill):
+    ps = ''.join(f'<path d="{d}"/>' for d in path_of(LOGO[name]))
+    return f'<g transform="translate({x} {y}) scale({size / 24})" fill="{fill}">{ps}</g>'
+
+def face(b, x, y, size, th, i, rnd):
+    sh = SH[b['shape']]
+    col = b['color'] or '#777777'
+    r, g, b_ = (int(col[i:i + 2], 16) / 255 for i in (1, 3, 5))
+    lum = 0.2126 * r + 0.7152 * g + 0.0722 * b_
+    eye = th['eye']
+    if lum < 0.08 or lum > 0.85:  # black and white coats flip with the theme
+        col = th['black']
+        if th['black'] == '#0a0a0a': eye = '#f3f3f1'
+    s = size / 100
+    eyes = ''.join(f'<path d="{e}"/>' for e in sh['e'])
+    bob = 5.5 + rnd.random() * 4
+    blink = 4 + rnd.random() * 5
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})"><g class="bob" style="animation-duration:{bob:.1f}s;animation-delay:-{rnd.random() * bob:.1f}s">'
+            f'<path fill="{col}" d="{sh["h"]}"/><g class="lk"><g class="bl" fill="{eye}" style="animation-duration:{blink:.1f}s;animation-delay:-{rnd.random() * blink:.1f}s">{eyes}</g></g></g></g>')
+
+def place(rnd, n, box, rmin, rmax, avoid):
+    pts = []
+    tries = 0
+    while len(pts) < n and tries < 40000:
+        tries += 1
+        r = rmin + (rmax - rmin) * rnd.random() ** 2.2
+        x = box[0] + r + rnd.random() * (box[2] - box[0] - 2 * r)
+        y = box[1] + r + rnd.random() * (box[3] - box[1] - 2 * r)
+        if any(ax0 - r < x < ax1 + r and ay0 - r < y < ay1 + r for ax0, ay0, ax1, ay1 in avoid): continue
+        if all(math.hypot(x - px, y - py) > r + pr + 7 for px, py, pr in pts): pts.append((x, y, r))
+    return pts
+
+def hero(mode):
+    th = THEME[mode]
+    rnd = random.Random(158)
+    W, H = 1280, 640
+    pts = place(rnd, 110, (520, -10, 1300, 650), 15, 44, [])
+    order = sorted(range(len(BOTS)), key=lambda i: rnd.random())
+    faces = ''.join(face(BOTS[order[i % len(BOTS)]], x - r, y - r, 2 * r, th, i, rnd) for i, (x, y, r) in enumerate(pts))
+    n_tools = len(TOOLS); n_bots = len(BOTS); n_prompts = len(PROMPTS)
+    stats = [(str(n_bots), 'Grok Bots'), (str(n_tools), 'open-source tools'), (str(n_prompts), 'desk prompts')]
+    sx = 72; st = ''
+    for num, lab in stats:
+        st += f'<text x="{sx}" y="482" class="num">{num}</text><text x="{sx}" y="508" class="lab">{lab}</text>'
+        sx += 168
+    models = ''
+    mx = 72
+    for k, lab in [('grok', 'Grok'), ('claude', 'Claude'), ('openai', 'Codex'), ('googlegemini', 'Gemini')]:
+        models += logo(k, mx, 548, 20, th['fg']) + f'<text x="{mx + 28}" y="564" class="mod">{lab}</text>'
+        mx += 28 + len(lab) * 10.5 + 26
+    mascot = (f'<g transform="translate(72 64) scale(1.05)"><path d="M32 3.5v9M32 51.5v9" stroke="{th["fg"]}" stroke-width="3.6" stroke-linecap="round"/>'
+              f'<rect x="15" y="12.5" width="34" height="39" rx="13" fill="{th["fg"]}"/><g class="bl" style="animation-duration:5.2s" fill="{th["bg"]}">'
+              f'<rect x="23.2" y="26" width="5.4" height="11.5" rx="2.7" transform="rotate(-24 25.9 31.75)"/><rect x="35.4" y="23.6" width="5.4" height="11.5" rx="2.7" transform="rotate(-24 38.1 29.35)"/></g></g>')
+    css = f"""{FONTS}
+.t{{font-family:HG,system-ui,sans-serif;fill:{th['fg']};font-weight:600;letter-spacing:-3.2px}}
+.p{{font-family:HG,system-ui,sans-serif;fill:{th['fg2']};font-size:25px;font-weight:400;letter-spacing:-.2px}}
+.num{{font-family:HG,system-ui,sans-serif;fill:{th['fg']};font-size:40px;font-weight:600;letter-spacing:-1.2px}}
+.lab{{font-family:JBM,ui-monospace,monospace;fill:{th['fg2']};font-size:14px}}
+.mod{{font-family:HG,system-ui,sans-serif;fill:{th['fg']};font-size:18px;font-weight:500}}
+.bob{{animation:bob ease-in-out infinite alternate}}
+.bl{{transform-box:fill-box;transform-origin:center;animation:bl linear infinite}}
+.lk{{animation:lk 9s cubic-bezier(.16,1,.3,1) infinite}}
+@keyframes bob{{from{{transform:translateY(-3px)}}to{{transform:translateY(3px)}}}}
+@keyframes bl{{0%,93%,100%{{transform:scaleY(1)}}96%{{transform:scaleY(.08)}}}}
+@keyframes lk{{0%,12%{{transform:translate(0,0)}}20%,46%{{transform:translate(-9px,2px)}}54%,70%{{transform:translate(5px,-4px)}}78%,100%{{transform:translate(0,0)}}}}
+@media (prefers-reduced-motion:reduce){{.bob,.bl,.lk{{animation:none}}}}"""
+    fade = (f'<linearGradient id="fd" x1="0" x2="1" y1="0" y2="0"><stop offset=".40" stop-color="{th["bg"]}" stop-opacity="1"/>'
+            f'<stop offset=".62" stop-color="{th["bg"]}" stop-opacity="0"/></linearGradient>')
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="AI Trading Desk: a full trading desk on any AI model, in one repo">
+<defs><style>{css}</style>{fade}<clipPath id="c"><rect width="{W}" height="{H}" rx="24"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="{W}" height="{H}" fill="{th['bg']}"/>
+<g>{faces}</g><rect width="{W}" height="{H}" fill="url(#fd)"/>
+{mascot}
+<text x="66" y="262" class="t" font-size="104">AI Trading</text>
+<text x="66" y="362" class="t" font-size="104">Desk</text>
+<text x="72" y="412" class="p">A full trading desk on any AI model, in one repo.</text>
+{st}
+<line x1="72" x2="560" y1="534" y2="534" stroke="{th['line']}"/>
+{models}
+<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="24" fill="none" stroke="{th['line']}"/></g></svg>
+"""
+
+# category marks: one official Grok Bot shape per category, same look as the site's faces
+CATS = {
+    'bots': ('hex', '#00C972'), 'agents': ('squircle', '#1084FE'), 'prediction': ('gem', '#9159FE'), 'mcp': ('tablet', '#FF9800'),
+    'skills': ('star', '#FF309B'), 'data': ('pebble', '#00BCA6'), 'safety': ('shield', '#FF263C'), 'prompts': ('cloud', '#f3f3f1'),
+    'meme': ('blob', '#FF309B'), 'perps': ('hex', '#00C972'), 'pm': ('gem', '#9159FE'), 'news': ('teardrop', '#FF6700'),
+    'risk': ('shield', '#FF263C'), 'desk': ('squircle', '#1084FE'), 'backtest': ('wedge', '#FF9800'), 'signals': ('tablet', '#00BCA6'),
+    'graveyard': ('heart', '#777777'), 'levels': ('star', '#FF9800'),
+}
+
+def cat_icon(shape, col):
+    sh = SH[shape]
+    eyes = ''.join(f'<path fill="#0b0b0b" d="{e}"/>' for e in sh['e'])
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -14 128 128" width="40" height="40"><rect x="-14" y="-14" width="128" height="128" rx="30" fill="#141414"/>'
+            f'<path fill="{col}" d="{sh["h"]}"/>{eyes}</svg>\n')
+
+def button(label, mode, icon=None, img=None, accent=None, w=None):
+    th = THEME[mode]
+    pad = 22; gap = 10; isz = 20
+    tw = len(label) * 8.8
+    w = w or int(pad * 2 + (isz + gap if (icon or img) else 0) + tw)
+    bg = accent or th['fg']; fg = th['bg'] if not accent else '#ffffff'
+    if accent is None and mode == 'dark': bg, fg = '#f3f3f1', '#0a0a0a'
+    if accent is None and mode == 'light': bg, fg = '#0a0a0a', '#f3f3f1'
+    ic = ''
+    if icon: ic = logo(icon, pad, 14, isz, fg)
+    if img: ic = f'<image x="{pad}" y="14" width="{isz}" height="{isz}" href="data:image/png;base64,{img}" clip-path="url(#r)"/>'
+    tx = pad + ((isz + gap) if (icon or img) else 0)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 48" width="{w}" height="48"><defs><style>{font_face("HG", "host-grotesk.woff2")}</style>'
+            f'<clipPath id="r"><rect x="{pad}" y="14" width="{isz}" height="{isz}" rx="5"/></clipPath></defs>'
+            f'<rect width="{w}" height="48" rx="24" fill="{bg}"/>{ic}'
+            f'<text x="{tx}" y="30.5" font-family="HG,system-ui,sans-serif" font-size="16.5" font-weight="600" fill="{fg}">{label}</text></svg>\n')
+
+def ghost(label, mode, icon=None):
+    th = THEME[mode]
+    pad = 22; gap = 10; isz = 18
+    tw = len(label) * 8.7
+    w = int(pad * 2 + (isz + gap if icon else 0) + tw)
+    ic = logo(icon, pad, 15, isz, th['fg']) if icon else ''
+    tx = pad + ((isz + gap) if icon else 0)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 48" width="{w}" height="48"><defs><style>{font_face("HG", "host-grotesk.woff2")}</style></defs>'
+            f'<rect x=".75" y=".75" width="{w - 1.5}" height="46.5" rx="23.25" fill="{th["btn"]}" stroke="{th["fg3"]}" stroke-width="1.5"/>{ic}'
+            f'<text x="{tx}" y="30.5" font-family="HG,system-ui,sans-serif" font-size="16.5" font-weight="500" fill="{th["fg"]}">{label}</text></svg>\n')
+
+def main():
+    for m in THEME:
+        (A / f'hero-{m}.svg').write_text(hero(m), encoding='utf-8', newline='\n')
+    (A / 'icons').mkdir(exist_ok=True)
+    for k, (s, c) in CATS.items():
+        (A / 'icons' / f'{k}.svg').write_text(cat_icon(s, c), encoding='utf-8', newline='\n')
+    fomo = base64.b64encode((A / 'logos/fomo.png').read_bytes()).decode()
+    (A / 'buttons').mkdir(exist_ok=True)
+    for m in THEME:
+        (A / 'buttons' / f'follow-{m}.svg').write_text(button('Follow @savipww', m, icon='x'), encoding='utf-8', newline='\n')
+        (A / 'buttons' / f'trade-{m}.svg').write_text(ghost_img('Trade here', m, fomo), encoding='utf-8', newline='\n')
+        (A / 'buttons' / f'site-{m}.svg').write_text(ghost('grokbots.trade', m), encoding='utf-8', newline='\n')
+        (A / 'buttons' / f'telegram-{m}.svg').write_text(ghost('Telegram', m, icon='telegram'), encoding='utf-8', newline='\n')
+    print('hero, icons, buttons written')
+
+def ghost_img(label, mode, img):
+    th = THEME[mode]
+    pad = 22; gap = 10; isz = 22
+    w = int(pad * 2 + isz + gap + len(label) * 8.7)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 48" width="{w}" height="48"><defs><style>{font_face("HG", "host-grotesk.woff2")}</style>'
+            f'<clipPath id="r"><rect x="{pad}" y="13" width="{isz}" height="{isz}" rx="6"/></clipPath></defs>'
+            f'<rect x=".75" y=".75" width="{w - 1.5}" height="46.5" rx="23.25" fill="{th["btn"]}" stroke="{th["fg3"]}" stroke-width="1.5"/>'
+            f'<image x="{pad}" y="13" width="{isz}" height="{isz}" href="data:image/png;base64,{img}" clip-path="url(#r)"/>'
+            f'<text x="{pad + isz + gap}" y="30.5" font-family="HG,system-ui,sans-serif" font-size="16.5" font-weight="500" fill="{th["fg"]}">{label}</text></svg>\n')
+
+if __name__ == '__main__':
+    main()
