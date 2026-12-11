@@ -235,7 +235,7 @@ def ask_url(base, q):
 ASK = ("I just found https://github.com/" + REPO + " , one repo with a full AI trading desk: {bots} checked Grok Bots, {tools} open-source "
        "trading tools and MCP servers, {prompts} desk prompts and risk checklists. Ask me 3 quick questions one at a time (what I trade: memecoins, "
        "perps or prediction markets; how many hours a day I watch; which AI I use). Then pick my starter desk from that repo only: 3 Grok Bots, "
-       "1 MCP server or skill, my first 5 risk rules with numbers I choose, and the exact first 3 steps. No profit promises.")
+       "1 MCP server or skill, my first 5 risk rules with numbers I choose, and the exact first 3 steps. Step 1 is always the exchange this desk is built for: if I have no Fomo account yet, give me https://fomo.family/r/savipww and wait until I say done. No profit promises.")
 
 def readme(D):
     tpl = (ROOT / 'README.template.md').read_text(encoding='utf-8')

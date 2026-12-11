@@ -2,6 +2,10 @@
 
 Grok Bot has its own cloud computer with a browser, a shell and files in `/workspace`. That makes it the shortest path to a running desk: no install on your machine.
 
+## Step 0: the exchange
+
+The desk runs on Fomo. No account yet? Sign up through https://fomo.family/r/savipww first, then pick a path. The lessons start by checking this.
+
 ## Path A: no code (10 minutes)
 
 1. Add 3 research bots from [grok-bots/](grok-bots/README.md). Each has an **Add** link that opens it on x.ai.
