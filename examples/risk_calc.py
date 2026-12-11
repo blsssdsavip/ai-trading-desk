@@ -47,7 +47,7 @@ def daily_stop_hit(trades_pnl, account, max_daily_loss_pct):
 if __name__ == '__main__':
     a = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     a.add_argument('--account', type=float, required=True, help='perps cash in $')
-    a.add_argument('--risk', type=float, required=True, help='risk per trade in % of account')
+    a.add_argument('--risk', type=float, required=True, help='risk per trade in %% of account')
     a.add_argument('--entry', type=float, required=True)
     a.add_argument('--stop', type=float, required=True)
     a.add_argument('--leverage', type=float, default=3)
