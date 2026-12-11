@@ -12,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 REPO = 'blsssdsavip/ai-trading-desk'
 FOMO = 'https://fomo.family/r/savipww'
+SITE = 'https://grokbots.trade'
 
 def load(name, key):
     return json.load(open(ROOT / 'data' / name, encoding='utf-8'))[key]
@@ -157,7 +158,9 @@ def bot_page(b):
     return (f'<img src="../../assets/faces/{b["id"]}.svg" width="72" height="72" alt="">\n\n# {b["name"]}\n\n'
             f'{e} **{lab}**: {txt}\n\n> {b["description"]}\n\n'
             f'| | |\n|---|---|\n| Made by | {who} |\n| Category | [{klab}](../{b["kind"]}.md) |\n| Link checked | {b["checked"]} |\n\n'
-            f'[![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)]({b["url"]})\n\n'
+            f'[![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)]({b["url"]}) '
+            f'[![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)]({SITE}/bot/{b["id"]})\n\n'
+            f'[Open on grokbots.trade]({SITE}/bot/{b["id"]}): the same bot with its face, its trading mode and similar bots.\n\n'
             f'Bots on x.ai are made by their authors, not by us. Read what it asks for before you connect an account.\n'
             + footer('../../'))
 

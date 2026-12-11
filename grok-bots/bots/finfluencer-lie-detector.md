@@ -12,7 +12,9 @@
 | Category | [Backtests and call checks](../backtest.md) |
 | Link checked | 2026-12-10 |
 
-[![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/CzZz-PdimGw8_Ep6Dt40P)
+[![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/CzZz-PdimGw8_Ep6Dt40P) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/finfluencer-lie-detector)
+
+[Open on grokbots.trade](https://grokbots.trade/bot/finfluencer-lie-detector): the same bot with its face, its trading mode and similar bots.
 
 Bots on x.ai are made by their authors, not by us. Read what it asks for before you connect an account.
 

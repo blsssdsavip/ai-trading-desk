@@ -30,7 +30,8 @@
 **[[[I:levels]] Levels](levels/README.md)** &nbsp;·&nbsp;
 **[[[I:quick]] 10-minute desk](checklists/desk-in-10-minutes.md)** &nbsp;·&nbsp;
 **[[[I:guides]] Guides](guides/README.md)** &nbsp;·&nbsp;
-**[[[I:graveyard]] Graveyard](graveyard.md)**
+**[[[I:graveyard]] Graveyard](graveyard.md)** &nbsp;·&nbsp;
+**[[[I:layers]] Desk on the site](https://grokbots.trade/desk)**
 
 <sub>Star it so you can find it again. New bots and tools land here every week, posted first on <a href="https://x.com/savipww">@savipww</a>.</sub>
 
@@ -56,6 +57,8 @@ Everything people sell as a "trading desk" in paid groups, laid out in the open:
 [![Ask Grok: build my trading desk](https://img.shields.io/badge/Ask_Grok:_build_my_trading_desk-→-0a0a0a?style=for-the-badge&logoColor=white)]({{ASK_GROK}})
 
 <sub>Opens a chat with the prompt filled in. It asks you 3 questions and picks your starter desk from this repo.</sub>
+
+[[I:layers]] **The whole desk on one page:** tools by category, every prompt with a Copy button, checklists and levels at [grokbots.trade/desk](https://grokbots.trade/desk).
 
 ---
 

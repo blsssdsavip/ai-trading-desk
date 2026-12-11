@@ -12,7 +12,9 @@
 | Category | [Memecoins and on-chain](../meme.md) |
 | Link checked | 2026-12-10 |
 
-[![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/hRr7T4JlbTqP8cER1fpma)
+[![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/hRr7T4JlbTqP8cER1fpma) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/rug-radar-by-chinu)
+
+[Open on grokbots.trade](https://grokbots.trade/bot/rug-radar-by-chinu): the same bot with its face, its trading mode and similar bots.
 
 Bots on x.ai are made by their authors, not by us. Read what it asks for before you connect an account.
 

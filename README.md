@@ -30,7 +30,8 @@
 **[<img src="assets/icons/ui/levels.svg" width="20" height="20" align="top" alt=""> Levels](levels/README.md)** &nbsp;·&nbsp;
 **[<img src="assets/icons/ui/quick.svg" width="20" height="20" align="top" alt=""> 10-minute desk](checklists/desk-in-10-minutes.md)** &nbsp;·&nbsp;
 **[<img src="assets/icons/ui/guides.svg" width="20" height="20" align="top" alt=""> Guides](guides/README.md)** &nbsp;·&nbsp;
-**[<img src="assets/icons/ui/graveyard.svg" width="20" height="20" align="top" alt=""> Graveyard](graveyard.md)**
+**[<img src="assets/icons/ui/graveyard.svg" width="20" height="20" align="top" alt=""> Graveyard](graveyard.md)** &nbsp;·&nbsp;
+**[<img src="assets/icons/ui/layers.svg" width="20" height="20" align="top" alt=""> Desk on the site](https://grokbots.trade/desk)**
 
 <sub>Star it so you can find it again. New bots and tools land here every week, posted first on <a href="https://x.com/savipww">@savipww</a>.</sub>
 
@@ -56,6 +57,8 @@ Everything people sell as a "trading desk" in paid groups, laid out in the open:
 [![Ask Grok: build my trading desk](https://img.shields.io/badge/Ask_Grok:_build_my_trading_desk-→-0a0a0a?style=for-the-badge&logoColor=white)](https://grok.com/?q=I%20just%20found%20https%3A%2F%2Fgithub.com%2Fblsssdsavip%2Fai-trading-desk%20%2C%20one%20repo%20with%20a%20full%20AI%20trading%20desk%3A%20157%20checked%20Grok%20Bots%2C%2084%20open-source%20trading%20tools%20and%20MCP%20servers%2C%2044%20desk%20prompts%20and%20risk%20checklists.%20Ask%20me%203%20quick%20questions%20one%20at%20a%20time%20%28what%20I%20trade%3A%20memecoins%2C%20perps%20or%20prediction%20markets%3B%20how%20many%20hours%20a%20day%20I%20watch%3B%20which%20AI%20I%20use%29.%20Then%20pick%20my%20starter%20desk%20from%20that%20repo%20only%3A%203%20Grok%20Bots%2C%201%20MCP%20server%20or%20skill%2C%20my%20first%205%20risk%20rules%20with%20numbers%20I%20choose%2C%20and%20the%20exact%20first%203%20steps.%20Step%201%20is%20always%20the%20exchange%20this%20desk%20is%20built%20for%3A%20if%20I%20have%20no%20Fomo%20account%20yet%2C%20give%20me%20https%3A%2F%2Ffomo.family%2Fr%2Fsavipww%20and%20wait%20until%20I%20say%20done.%20No%20profit%20promises.)
 
 <sub>Opens a chat with the prompt filled in. It asks you 3 questions and picks your starter desk from this repo.</sub>
+
+<img src="assets/icons/ui/layers.svg" width="20" height="20" align="top" alt=""> **The whole desk on one page:** tools by category, every prompt with a Copy button, checklists and levels at [grokbots.trade/desk](https://grokbots.trade/desk).
 
 ---
 
