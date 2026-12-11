@@ -69,6 +69,41 @@ def face(b, x, y, size, th, i, rnd):
     return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s:.3f})"><g class="bob" style="animation-duration:{bob:.1f}s;animation-delay:-{rnd.random() * bob:.1f}s">'
             f'<path fill="{col}" d="{sh["h"]}"/><g class="lk"><g class="bl" fill="{eye}" style="animation-duration:{blink:.1f}s;animation-delay:-{rnd.random() * blink:.1f}s">{eyes}</g></g></g></g>')
 
+# other AI agents in the same field: official Simple Icons marks on brand-colour tiles, plus Clawd,
+# the Claude Code mascot, drawn from the block characters Claude Code prints on start.
+AGENTS = [('claude', 'D97757'), ('anthropic', '191919'), ('openai', '000000'), ('googlegemini', '8E75B2'), ('cursor', '000000'),
+          ('perplexity', '1FB8CD'), ('mistralai', 'FA520F'), ('meta', '0467DF'), ('ollama', '000000'), ('huggingface', 'FFD21E'),
+          ('deepseek', '5786FE'), ('githubcopilot', '000000'), ('qwen', '6950EF'), ('windsurf', '0B100F'), ('openrouter', '94A3B8')]
+AGENT_PATH = {k: path_of((A / 'logos/agents' / f'{k}.svg').read_text(encoding='utf-8'))[0] for k, _ in AGENTS}
+CLAWD = [' ▐▛███▜▌', '▝▜█████▛▘', '  ▘▘ ▝▝']
+QUAD = {' ': '', '█': 'abcd', '▐': 'bd', '▌': 'ac', '▛': 'abc', '▜': 'abd', '▝': 'b', '▘': 'a', '▖': 'c', '▗': 'd'}
+
+def clawd(x, y, size, rnd):
+    # each character cell is 1 wide and 2 tall, split into 4 quadrants a b / c d
+    rects = ''
+    for row, line in enumerate(CLAWD):
+        for col, ch in enumerate(line):
+            for q in QUAD[ch]:
+                qx = col + (0.5 if q in 'bd' else 0); qy = row * 2 + (1 if q in 'cd' else 0)
+                rects += f'<rect x="{qx}" y="{qy}" width="0.56" height="1.06"/>'
+    k = size / 9
+    bob = 5.5 + rnd.random() * 4
+    return (f'<g transform="translate({x:.1f} {y + size * 0.17:.1f}) scale({k:.3f})"><g class="bob" style="animation-duration:{bob:.1f}s;animation-delay:-{rnd.random() * bob:.1f}s">'
+            f'<g fill="#D97757" shape-rendering="crispEdges">{rects}</g></g></g>')
+
+def agent_tile(name, hexcol, x, y, size, th, rnd):
+    col = '#' + hexcol
+    r, g, b_ = (int(col[i:i + 2], 16) / 255 for i in (1, 3, 5))
+    lum = 0.2126 * r + 0.7152 * g + 0.0722 * b_
+    glyph = '#0a0a0a' if lum > 0.55 else '#ffffff'
+    if lum < 0.12:  # black marks flip with the theme, like the black bot coats
+        col = th['black']; glyph = th['bg']
+    gs = size * 0.56; off = (size - gs) / 2
+    bob = 5.5 + rnd.random() * 4
+    return (f'<g transform="translate({x:.1f} {y:.1f})"><g class="bob" style="animation-duration:{bob:.1f}s;animation-delay:-{rnd.random() * bob:.1f}s">'
+            f'<rect width="{size:.1f}" height="{size:.1f}" rx="{size * 0.3:.1f}" fill="{col}"/>'
+            f'<g class="lk2"><path transform="translate({off:.1f} {off:.1f}) scale({gs / 24:.3f})" fill="{glyph}" d="{AGENT_PATH[name]}"/></g></g></g>')
+
 def place(rnd, n, box, rmin, rmax, avoid):
     pts = []
     tries = 0
@@ -87,7 +122,22 @@ def hero(mode):
     W, H = 1280, 640
     pts = place(rnd, 110, (520, -10, 1300, 650), 15, 44, [])
     order = sorted(range(len(BOTS)), key=lambda i: rnd.random())
-    faces = ''.join(face(BOTS[order[i % len(BOTS)]], x - r, y - r, 2 * r, th, i, rnd) for i, (x, y, r) in enumerate(pts))
+    # ~30% of the field: other agents, spread evenly; Grok Bots stay the majority
+    slots = [i for i in sorted(range(len(pts)), key=lambda i: rnd.random()) if 17 < pts[i][2] < 45][:33]
+    big = sorted(slots, key=lambda i: -pts[i][2])[:2]
+    slots = big + [i for i in slots if i not in big]
+    pick = {i: k for k, i in enumerate(slots)}
+    faces = ''
+    for i, (x, y, r) in enumerate(pts):
+        if i in pick:
+            k = pick[i]
+            if k in (0, 1): faces += clawd(x - r, y - r, 2 * r, rnd)
+            else:
+                name, hx = AGENTS[k % len(AGENTS)]
+                sz = 2 * r * 0.84
+                faces += agent_tile(name, hx, x - sz / 2, y - sz / 2, sz, th, rnd)
+        else:
+            faces += face(BOTS[order[i % len(BOTS)]], x - r, y - r, 2 * r, th, i, rnd)
     n_tools = len(TOOLS); n_bots = len(BOTS); n_prompts = len(PROMPTS)
     stats = [(str(n_bots), 'Grok Bots'), (str(n_tools), 'open-source tools'), (str(n_prompts), 'desk prompts')]
     sx = 72; st = ''
@@ -108,8 +158,10 @@ def hero(mode):
 .lk{{animation:lk 9s cubic-bezier(.16,1,.3,1) infinite}}
 @keyframes bob{{from{{transform:translateY(-3px)}}to{{transform:translateY(3px)}}}}
 @keyframes bl{{0%,93%,100%{{transform:scaleY(1)}}96%{{transform:scaleY(.08)}}}}
+@keyframes lk2{{0%,12%{{transform:translate(0,0)}}20%,46%{{transform:translate(-2px,1px)}}54%,70%{{transform:translate(1px,-1px)}}78%,100%{{transform:translate(0,0)}}}}
+.lk2{{animation:lk2 9s cubic-bezier(.16,1,.3,1) infinite}}
 @keyframes lk{{0%,12%{{transform:translate(0,0)}}20%,46%{{transform:translate(-9px,2px)}}54%,70%{{transform:translate(5px,-4px)}}78%,100%{{transform:translate(0,0)}}}}
-@media (prefers-reduced-motion:reduce){{.bob,.bl,.lk{{animation:none}}}}"""
+@media (prefers-reduced-motion:reduce){{.bob,.bl,.lk,.lk2{{animation:none}}}}"""
     fade = (f'<linearGradient id="fd" x1="0" x2="1" y1="0" y2="0"><stop offset=".40" stop-color="{th["bg"]}" stop-opacity="1"/>'
             f'<stop offset=".62" stop-color="{th["bg"]}" stop-opacity="0"/></linearGradient>')
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="AI Trading Desk: a full trading desk on any AI model, in one repo">
