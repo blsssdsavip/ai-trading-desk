@@ -191,7 +191,7 @@ Climb one step at a time. Each level has a gate: do not move up until you pass i
 ## Level 0 · Set up safely (day 1)
 
 - Read the [rug and scam checklist](../checklists/rug-and-scam.md) and the [fake bot checklist](../checklists/fake-bots-and-repos.md).
-- Write your own [risk rules](../checklists/risk-rules.md) on paper before any tool touches money.
+- Write down your own [risk rules](../checklists/risk-rules.md) before any tool touches money.
 - **Gate:** you can say your max loss per trade and per day in dollars, without looking.
 
 ## Level 1 · Beginner: watch and learn (week 1)
