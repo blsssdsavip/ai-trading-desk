@@ -27,4 +27,4 @@ def test_hero_shows_current_numbers():
         svg = (ROOT / f'assets/hero-{mode}.svg').read_text(encoding='utf-8')
         bots = json.load(open(ROOT / 'data/grok-bots.json', encoding='utf-8'))['bots']
         tools = json.load(open(ROOT / 'data/tools.json', encoding='utf-8'))['tools']
-        assert f'class="num">{len(bots)}<' in svg and f'class="num">{len(tools)}<' in svg
+        assert f'data-n="{len(bots)}"' in svg and f'data-n="{len(tools)}"' in svg

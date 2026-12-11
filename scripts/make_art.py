@@ -1,7 +1,8 @@
 """Draw the README art from data: animated hero (dark + light), category icons and buttons.
 
 Faces are the official Grok Bot shapes and colours from data/grok-bots.json, same as grokbots.trade.
-Run: python scripts/make_art.py   (pure Python, no dependencies)
+Text in the hero is drawn as outlines (GitHub serves SVG with a CSP that blocks embedded fonts).
+Run: python scripts/make_art.py   (needs: pip install fonttools brotli)
 """
 import base64, json, math, random
 from pathlib import Path
@@ -20,11 +21,29 @@ THEME = {
     'light': dict(bg='#f3f3f1', fg='#0a0a0a', fg2='#4a4a46', fg3='#8f8f8a', line='rgba(0,0,0,.10)', eye='#0b0b0b', black='#0a0a0a', btn='#ffffff'),
 }
 
-def font_face(name, file):
-    b = base64.b64encode((A / 'fonts' / file).read_bytes()).decode()
-    return f"@font-face{{font-family:'{name}';src:url(data:font/woff2;base64,{b}) format('woff2');font-weight:100 900}}"
+_FONTS = {}
 
-FONTS = font_face('HG', 'host-grotesk.woff2') + font_face('JBM', 'jetbrains-mono.woff2')
+def _font(name, wght):
+    from fontTools.ttLib import TTFont
+    from fontTools.varLib.instancer import instantiateVariableFont
+    if (name, wght) not in _FONTS:
+        _FONTS[(name, wght)] = instantiateVariableFont(TTFont(A / 'fonts' / f'{name}.woff2'), {'wght': wght})
+    return _FONTS[(name, wght)]
+
+def outline(txt, x, y, size, fill, name='host-grotesk', wght=400, ls=0.0):
+    """Text as one SVG path, with the font's kerning pairs ignored. Returns (svg, width)."""
+    from fontTools.pens.svgPathPen import SVGPathPen
+    from fontTools.pens.transformPen import TransformPen
+    f = _font(name, wght)
+    gs, cmap, hmtx = f.getGlyphSet(), f.getBestCmap(), f['hmtx']
+    k = size / f['head'].unitsPerEm
+    pen = SVGPathPen(gs, ntos=lambda v: f'{v:.1f}'.rstrip('0').rstrip('.'))
+    cx = 0.0
+    for ch in txt:
+        g = cmap.get(ord(ch), 'space')
+        gs[g].draw(TransformPen(pen, (k, 0, 0, -k, x + cx, y)))
+        cx += hmtx[g][0] * k + ls
+    return f'<path fill="{fill}" d="{pen.getCommands()}"/>', cx - ls
 
 def path_of(svg):
     import re
@@ -73,23 +92,18 @@ def hero(mode):
     stats = [(str(n_bots), 'Grok Bots'), (str(n_tools), 'open-source tools'), (str(n_prompts), 'desk prompts')]
     sx = 72; st = ''
     for num, lab in stats:
-        st += f'<text x="{sx}" y="482" class="num">{num}</text><text x="{sx}" y="508" class="lab">{lab}</text>'
+        st += f'<g class="num" data-n="{num}">' + outline(num, sx, 482, 40, th['fg'], wght=600, ls=-1.2)[0] + '</g>' + outline(lab, sx, 508, 14, th['fg2'], 'jetbrains-mono', 400)[0]
         sx += 168
     models = ''
     mx = 72
     for k, lab in [('grok', 'Grok'), ('claude', 'Claude'), ('openai', 'Codex'), ('googlegemini', 'Gemini')]:
-        models += logo(k, mx, 548, 20, th['fg']) + f'<text x="{mx + 28}" y="564" class="mod">{lab}</text>'
-        mx += 28 + len(lab) * 10.5 + 26
+        t, tw = outline(lab, mx + 28, 564, 18, th['fg'], wght=500)
+        models += logo(k, mx, 548, 20, th['fg']) + t
+        mx += 28 + tw + 26
     mascot = (f'<g transform="translate(72 64) scale(1.05)"><path d="M32 3.5v9M32 51.5v9" stroke="{th["fg"]}" stroke-width="3.6" stroke-linecap="round"/>'
               f'<rect x="15" y="12.5" width="34" height="39" rx="13" fill="{th["fg"]}"/><g class="bl" style="animation-duration:5.2s" fill="{th["bg"]}">'
               f'<rect x="23.2" y="26" width="5.4" height="11.5" rx="2.7" transform="rotate(-24 25.9 31.75)"/><rect x="35.4" y="23.6" width="5.4" height="11.5" rx="2.7" transform="rotate(-24 38.1 29.35)"/></g></g>')
-    css = f"""{FONTS}
-.t{{font-family:HG,system-ui,sans-serif;fill:{th['fg']};font-weight:600;letter-spacing:-3.2px}}
-.p{{font-family:HG,system-ui,sans-serif;fill:{th['fg2']};font-size:25px;font-weight:400;letter-spacing:-.2px}}
-.num{{font-family:HG,system-ui,sans-serif;fill:{th['fg']};font-size:40px;font-weight:600;letter-spacing:-1.2px}}
-.lab{{font-family:JBM,ui-monospace,monospace;fill:{th['fg2']};font-size:14px}}
-.mod{{font-family:HG,system-ui,sans-serif;fill:{th['fg']};font-size:18px;font-weight:500}}
-.bob{{animation:bob ease-in-out infinite alternate}}
+    css = f""".bob{{animation:bob ease-in-out infinite alternate}}
 .bl{{transform-box:fill-box;transform-origin:center;animation:bl linear infinite}}
 .lk{{animation:lk 9s cubic-bezier(.16,1,.3,1) infinite}}
 @keyframes bob{{from{{transform:translateY(-3px)}}to{{transform:translateY(3px)}}}}
@@ -103,9 +117,9 @@ def hero(mode):
 <g clip-path="url(#c)"><rect width="{W}" height="{H}" fill="{th['bg']}"/>
 <g>{faces}</g><rect width="{W}" height="{H}" fill="url(#fd)"/>
 {mascot}
-<text x="66" y="262" class="t" font-size="104">AI Trading</text>
-<text x="66" y="362" class="t" font-size="104">Desk</text>
-<text x="72" y="412" class="p">A full trading desk on any AI model, in one repo.</text>
+{outline('AI Trading', 66, 262, 104, th['fg'], wght=600, ls=-3.2)[0]}
+{outline('Desk', 66, 362, 104, th['fg'], wght=600, ls=-3.2)[0]}
+{outline('A full trading desk on any AI model, in one repo.', 72, 412, 25, th['fg2'], wght=400, ls=-0.2)[0]}
 {st}
 <line x1="72" x2="560" y1="534" y2="534" stroke="{th['line']}"/>
 {models}
@@ -130,8 +144,8 @@ def cat_icon(shape, col):
 def button(label, mode, icon=None, img=None, accent=None, w=None):
     th = THEME[mode]
     pad = 22; gap = 10; isz = 20
-    tw = len(label) * 8.8
-    w = w or int(pad * 2 + (isz + gap if (icon or img) else 0) + tw)
+    tw = outline(label, 0, 0, 16.5, '#000', wght=600)[1]
+    w = w or int(pad * 2 + (isz + gap if (icon or img) else 0) + tw + 2)
     bg = accent or th['fg']; fg = th['bg'] if not accent else '#ffffff'
     if accent is None and mode == 'dark': bg, fg = '#f3f3f1', '#0a0a0a'
     if accent is None and mode == 'light': bg, fg = '#0a0a0a', '#f3f3f1'
@@ -139,21 +153,21 @@ def button(label, mode, icon=None, img=None, accent=None, w=None):
     if icon: ic = logo(icon, pad, 14, isz, fg)
     if img: ic = f'<image x="{pad}" y="14" width="{isz}" height="{isz}" href="data:image/png;base64,{img}" clip-path="url(#r)"/>'
     tx = pad + ((isz + gap) if (icon or img) else 0)
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 48" width="{w}" height="48"><defs><style>{font_face("HG", "host-grotesk.woff2")}</style>'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 48" width="{w}" height="48"><defs>'
             f'<clipPath id="r"><rect x="{pad}" y="14" width="{isz}" height="{isz}" rx="5"/></clipPath></defs>'
             f'<rect width="{w}" height="48" rx="24" fill="{bg}"/>{ic}'
-            f'<text x="{tx}" y="30.5" font-family="HG,system-ui,sans-serif" font-size="16.5" font-weight="600" fill="{fg}">{label}</text></svg>\n')
+            + outline(label, tx, 30.5, 16.5, fg, wght=600)[0] + '</svg>\n')
 
 def ghost(label, mode, icon=None):
     th = THEME[mode]
     pad = 22; gap = 10; isz = 18
-    tw = len(label) * 8.7
-    w = int(pad * 2 + (isz + gap if icon else 0) + tw)
+    tw = outline(label, 0, 0, 16.5, '#000', wght=500)[1]
+    w = int(pad * 2 + (isz + gap if icon else 0) + tw + 2)
     ic = logo(icon, pad, 15, isz, th['fg']) if icon else ''
     tx = pad + ((isz + gap) if icon else 0)
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 48" width="{w}" height="48"><defs><style>{font_face("HG", "host-grotesk.woff2")}</style></defs>'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 48" width="{w}" height="48"><defs></defs>'
             f'<rect x=".75" y=".75" width="{w - 1.5}" height="46.5" rx="23.25" fill="{th["btn"]}" stroke="{th["fg3"]}" stroke-width="1.5"/>{ic}'
-            f'<text x="{tx}" y="30.5" font-family="HG,system-ui,sans-serif" font-size="16.5" font-weight="500" fill="{th["fg"]}">{label}</text></svg>\n')
+            + outline(label, tx, 30.5, 16.5, th['fg'], wght=500)[0] + '</svg>\n')
 
 def main():
     for m in THEME:
@@ -173,12 +187,12 @@ def main():
 def ghost_img(label, mode, img):
     th = THEME[mode]
     pad = 22; gap = 10; isz = 22
-    w = int(pad * 2 + isz + gap + len(label) * 8.7)
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 48" width="{w}" height="48"><defs><style>{font_face("HG", "host-grotesk.woff2")}</style>'
+    w = int(pad * 2 + isz + gap + outline(label, 0, 0, 16.5, '#000', wght=500)[1] + 2)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 48" width="{w}" height="48"><defs>'
             f'<clipPath id="r"><rect x="{pad}" y="13" width="{isz}" height="{isz}" rx="6"/></clipPath></defs>'
             f'<rect x=".75" y=".75" width="{w - 1.5}" height="46.5" rx="23.25" fill="{th["btn"]}" stroke="{th["fg3"]}" stroke-width="1.5"/>'
             f'<image x="{pad}" y="13" width="{isz}" height="{isz}" href="data:image/png;base64,{img}" clip-path="url(#r)"/>'
-            f'<text x="{pad + isz + gap}" y="30.5" font-family="HG,system-ui,sans-serif" font-size="16.5" font-weight="500" fill="{th["fg"]}">{label}</text></svg>\n')
+            + outline(label, pad + isz + gap, 30.5, 16.5, th['fg'], wght=500)[0] + '</svg>\n')
 
 if __name__ == '__main__':
     main()

@@ -18,10 +18,10 @@
 [![Checks](https://img.shields.io/github/actions/workflow/status/blsssdsavip/ai-trading-desk/checks.yml?branch=main&style=flat-square&label=checks&labelColor=0a0a0a&logo=github)](https://github.com/blsssdsavip/ai-trading-desk/actions/workflows/checks.yml)
 [![License](https://img.shields.io/badge/license-MIT_+_CC_BY_4.0-f3f3f1?style=flat-square&labelColor=0a0a0a)](LICENSE)
 
-<a href="https://x.com/intent/follow?screen_name=savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/follow-dark.svg"><img alt="Follow @savipww on X" src="assets/buttons/follow-light.svg" height="48"></picture></a>&nbsp;
-<a href="https://fomo.family/r/savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/trade-dark.svg"><img alt="Trade here on Fomo" src="assets/buttons/trade-light.svg" height="48"></picture></a>&nbsp;
-<a href="https://grokbots.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/site-dark.svg"><img alt="grokbots.trade" src="assets/buttons/site-light.svg" height="48"></picture></a>&nbsp;
-<a href="https://t.me/+GrPfolvACZg2OTMy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/telegram-dark.svg"><img alt="Telegram" src="assets/buttons/telegram-light.svg" height="48"></picture></a>
+<a href="https://x.com/intent/follow?screen_name=savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/follow-dark.png"><img alt="Follow @savipww on X" src="assets/buttons/follow-light.png" height="48"></picture></a>&nbsp;
+<a href="https://fomo.family/r/savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/trade-dark.png"><img alt="Trade here on Fomo" src="assets/buttons/trade-light.png" height="48"></picture></a>&nbsp;
+<a href="https://grokbots.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/site-dark.png"><img alt="grokbots.trade" src="assets/buttons/site-light.png" height="48"></picture></a>&nbsp;
+<a href="https://t.me/+GrPfolvACZg2OTMy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/telegram-dark.png"><img alt="Telegram" src="assets/buttons/telegram-light.png" height="48"></picture></a>
 
 **[🤖 Grok Bots](grok-bots/README.md)** &nbsp;·&nbsp;
 **[🧰 Tools](tools/README.md)** &nbsp;·&nbsp;
@@ -282,10 +282,10 @@ Code MIT, written content and data CC BY 4.0. Each linked tool keeps its own lic
 
 **New bots, tools and desk setups almost every day on X.**
 
-<a href="https://x.com/intent/follow?screen_name=savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/follow-dark.svg"><img alt="Follow @savipww on X" src="assets/buttons/follow-light.svg" height="48"></picture></a>&nbsp;
-<a href="https://fomo.family/r/savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/trade-dark.svg"><img alt="Trade here on Fomo" src="assets/buttons/trade-light.svg" height="48"></picture></a>&nbsp;
-<a href="https://grokbots.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/site-dark.svg"><img alt="grokbots.trade" src="assets/buttons/site-light.svg" height="48"></picture></a>&nbsp;
-<a href="https://t.me/+GrPfolvACZg2OTMy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/telegram-dark.svg"><img alt="Telegram" src="assets/buttons/telegram-light.svg" height="48"></picture></a>
+<a href="https://x.com/intent/follow?screen_name=savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/follow-dark.png"><img alt="Follow @savipww on X" src="assets/buttons/follow-light.png" height="48"></picture></a>&nbsp;
+<a href="https://fomo.family/r/savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/trade-dark.png"><img alt="Trade here on Fomo" src="assets/buttons/trade-light.png" height="48"></picture></a>&nbsp;
+<a href="https://grokbots.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/site-dark.png"><img alt="grokbots.trade" src="assets/buttons/site-light.png" height="48"></picture></a>&nbsp;
+<a href="https://t.me/+GrPfolvACZg2OTMy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/telegram-dark.png"><img alt="Telegram" src="assets/buttons/telegram-light.png" height="48"></picture></a>
 
 <sub>Made by <a href="https://x.com/savipww">@savipww</a> · <a href="https://grokbots.trade">grokbots.trade</a> · Last verified 2026-12-11 · Not affiliated with xAI, Anthropic, OpenAI, Google or any project listed</sub>
 
