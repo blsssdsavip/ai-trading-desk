@@ -280,11 +280,13 @@ def main():
     for k, (s, c) in CATS.items():
         (A / 'icons' / f'{k}.svg').write_text(cat_icon(s, c), encoding='utf-8', newline='\n')
     fomo = base64.b64encode((A / 'logos/fomo.png').read_bytes()).decode()
+    poly = base64.b64encode((A / 'logos/polymarket.png').read_bytes()).decode()
     (A / 'buttons').mkdir(exist_ok=True)
     for m in THEME:
         (A / 'buttons' / f'follow-{m}.svg').write_text(button('Follow @savipww', m, icon='x'), encoding='utf-8', newline='\n')
         (A / 'buttons' / f'trade-{m}.svg').write_text(ghost_img('Trade here', m, fomo), encoding='utf-8', newline='\n')
-        (A / 'buttons' / f'site-{m}.svg').write_text(ghost('grokbots.trade', m), encoding='utf-8', newline='\n')
+        (A / 'buttons' / f'predict-{m}.svg').write_text(poly_img('Predict here', poly), encoding='utf-8', newline='\n')
+        (A / 'buttons' / f'site-{m}.svg').write_text(site_btn('grokbots.trade', m), encoding='utf-8', newline='\n')
         (A / 'buttons' / f'telegram-{m}.svg').write_text(ghost('Telegram', m, icon='telegram'), encoding='utf-8', newline='\n')
     print('hero, icons, buttons written')
 
@@ -296,6 +298,34 @@ def ghost_img(label, mode, img):
             f'<clipPath id="r"><rect x="{pad}" y="13" width="{isz}" height="{isz}" rx="6"/></clipPath></defs>'
             f'<rect x=".75" y=".75" width="{w - 1.5}" height="46.5" rx="23.25" fill="{th["btn"]}" stroke="{th["fg3"]}" stroke-width="1.5"/>'
             f'<image x="{pad}" y="13" width="{isz}" height="{isz}" href="data:image/png;base64,{img}" clip-path="url(#r)"/>'
+            + outline(label, pad + isz + gap, 30.5, 16.5, th['fg'], wght=500)[0] + '</svg>\n')
+
+def poly_img(label, img):
+    # Polymarket blue in both themes, so prediction markets read as a separate venue next to Trade here
+    pad = 22; gap = 10; isz = 22
+    w = int(pad * 2 + isz + gap + outline(label, 0, 0, 16.5, '#000', wght=600)[1] + 2)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 48" width="{w}" height="48"><defs>'
+            f'<clipPath id="r"><rect x="{pad}" y="13" width="{isz}" height="{isz}" rx="6"/></clipPath></defs>'
+            f'<rect width="{w}" height="48" rx="24" fill="#1652f0"/>'
+            f'<image x="{pad}" y="13" width="{isz}" height="{isz}" href="data:image/png;base64,{img}" clip-path="url(#r)"/>'
+            f'<rect x="{pad}" y="13" width="{isz}" height="{isz}" rx="6" fill="none" stroke="#ffffff" stroke-opacity=".35"/>'
+            + outline(label, pad + isz + gap, 30.5, 16.5, '#ffffff', wght=600)[0] + '</svg>\n')
+
+# grokbots.trade mascot (same as the site header), drawn in the button text colour; eyes keep the button fill
+MASCOT = ('<path d="M32 3.5v9" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/>'
+          '<path d="M32 51.5v9" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/>'
+          '<rect x="15" y="12.5" width="34" height="39" rx="13" fill="currentColor"/>'
+          '<g fill="{eye}"><rect x="23.2" y="26" width="5.4" height="11.5" rx="2.7" transform="rotate(-24 25.9 31.75)"/>'
+          '<rect x="35.4" y="23.6" width="5.4" height="11.5" rx="2.7" transform="rotate(-24 38.1 29.35)"/></g>')
+
+def site_btn(label, mode):
+    th = THEME[mode]
+    pad = 20; gap = 9; isz = 22
+    w = int(pad * 2 + isz + gap + outline(label, 0, 0, 16.5, '#000', wght=500)[1] + 2)
+    icon = (f'<svg x="{pad}" y="13" width="{isz}" height="{isz}" viewBox="0 0 64 64" color="{th["fg"]}">'
+            + MASCOT.format(eye=th['btn']) + '</svg>')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 48" width="{w}" height="48">'
+            f'<rect x=".75" y=".75" width="{w - 1.5}" height="46.5" rx="23.25" fill="{th["btn"]}" stroke="{th["fg3"]}" stroke-width="1.5"/>{icon}'
             + outline(label, pad + isz + gap, 30.5, 16.5, th['fg'], wght=500)[0] + '</svg>\n')
 
 if __name__ == '__main__':

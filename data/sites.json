@@ -82,6 +82,14 @@
    "checked": "2026-12-11"
   },
   {
+   "id": "polymarket",
+   "name": "Polymarket",
+   "url": "https://polymarket.com/?r=grokbots",
+   "category": "venue",
+   "what": "Prediction markets: contracts on real events, priced in cents. The prediction market bots and tools here work with it.",
+   "checked": "2026-12-11"
+  },
+  {
    "id": "grokbots-trade",
    "name": "grokbots.trade",
    "url": "https://grokbots.trade",

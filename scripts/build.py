@@ -11,7 +11,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO = 'blsssdsavip/ai-trading-desk'
-FOMO = 'https://fomo.family/r/savipww'
+FOMO = 'https://fomo.family/r/savipww'      # memecoins and perps
+POLY = 'https://polymarket.com/?r=grokbots'  # prediction markets. Change a referral here only: tests/test_referrals.py fails on any stale copy
+PUMP = 'https://pump.fun/join/savipww'       # only on tools built for pump.fun. Same rule: change it here, the test catches stale copies
 SITE = 'https://grokbots.trade'
 
 def load(name, key):
@@ -81,6 +83,7 @@ def footer(rel):
     return (f'\n---\n\n{FOOT_NAV.format(r=rel)}\n\n'
             f'[![Follow @savipww](https://img.shields.io/badge/Follow-@savipww-0a0a0a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=savipww) '
             f'[![Trade here](https://img.shields.io/badge/Trade_here-Fomo-0a0a0a?style=for-the-badge)]({FOMO}) '
+            f'[![Predict here](https://img.shields.io/badge/Predict_here-Polymarket-1652f0?style=for-the-badge)]({POLY}) '
             f'[![grokbots.trade](https://img.shields.io/badge/site-grokbots.trade-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://grokbots.trade)\n')
 
 # ---------- tools
@@ -107,6 +110,8 @@ def tools_index(D):
     out += ['## Websites worth a bookmark', '', 'Not repos, so no stars. Each answered on ' + D['checked'] + '.', '', '| Site | What it is for |\n|---|---|', site_rows, '']
     return '\n'.join(out) + footer('../')
 
+PUMP_RE = __import__('re').compile(r'pump\.?fun|pumpswap', __import__('re').I)
+
 def tool_page(t):
     lic = t['license'] or 'no license file (look, do not copy)'
     via = f'\n- **Found via:** {t["found_via"]}' if t.get('found_via') else ''
@@ -118,6 +123,8 @@ def tool_page(t):
             f'## Before you plug it in\n\n- Read the README and the install script before running anything.\n'
             f'- Give it a read-only or trade-only API key. Never a withdrawal key, never a seed phrase.\n'
             f'- Start with the smallest size it allows and the [risk rules](../checklists/risk-rules.md) next to you.{via}\n'
+            + (f'\n## Where to trade\n\nIt works with pump.fun coins. No Pump.fun account yet? [Sign up through this link]({PUMP}) (the author\'s referral).\n'
+               if PUMP_RE.search(t['name'] + ' ' + t['what'] + ' ' + t['why']) else '')
             + footer('../'))
 
 # ---------- grok bots
@@ -237,8 +244,8 @@ def ask_url(base, q):
 
 ASK = ("I just found https://github.com/" + REPO + " , one repo with a full AI trading desk: {bots} checked Grok Bots, {tools} open-source "
        "trading tools and MCP servers, {prompts} desk prompts and risk checklists. Ask me 3 quick questions one at a time (what I trade: memecoins, "
-       "perps or prediction markets; how many hours a day I watch; which AI I use). Then pick my starter desk from that repo only: 3 Grok Bots, "
-       "1 MCP server or skill, my first 5 risk rules with numbers I choose, and the exact first 3 steps. Step 1 is always the exchange this desk is built for: if I have no Fomo account yet, give me https://fomo.family/r/savipww and wait until I say done. No profit promises.")
+       "perps or prediction markets; how many hours a day I watch; which AI I use). Then pick my starter desk from that repo only, for the app I use (AGENTS.md step 2: Grok Bots on Grok Bot; MCP servers, skills and a safety scan on "
+       "Claude Code, Codex or Gemini CLI), my first 5 risk rules with numbers I choose, and the exact first 3 steps. Step 1 is always the exchange for what I trade: memecoins and perps run on Fomo, prediction markets on Polymarket. If I have no account there yet, give me the link (Fomo: " + FOMO + " , Polymarket: " + POLY + " ) and wait until I say done. No profit promises.")
 
 def readme(D):
     tpl = (ROOT / 'README.template.md').read_text(encoding='utf-8')
@@ -278,7 +285,7 @@ def readme(D):
         'SAFETY_ROWS': '\n'.join(tool_row(x, '') for x in by(t, 'category', 'safety')),
         'SITE_ROWS': '\n'.join(f'| **[{md(s["name"])}]({s["url"]})** | {md(s["what"])} |' for s in D['sites'] if s['category'] == 'safety'),
         'GRAVE_TOP': ', '.join(f'**{g["repo"].split("/")[1]}** ({GKIND[g["kind"]].split(" ", 1)[1].lower()})' for g in grave[:6]),
-        'REPO': REPO, 'FOMO': FOMO,
+        'REPO': REPO, 'FOMO': FOMO, 'POLY': POLY,
     }
     for k, v in vals.items():
         tpl = tpl.replace('{{' + k + '}}', str(v))

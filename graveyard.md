@@ -1,6 +1,6 @@
 # <img src="assets/icons/ui/graveyard.svg" width="28" height="28" align="top" alt=""> The graveyard
 
-Things you will find in other lists that we left out, and why. Checked with the GitHub API on 2026-12-11. Dead is not the same as bad: an archived repo can still be a good read. It just should not sit under your money. Red-flag repos are named but not linked, on purpose.
+Things you will find in other lists that we left out, and why. Checked with the GitHub API on 2026-12-12. Dead is not the same as bad: an archived repo can still be a good read. It just should not sit under your money. Red-flag repos are named but not linked, on purpose.
 
 | Repo | Status | Why it is out | Stars | Last push |
 |---|---|---|--:|---|
@@ -45,4 +45,4 @@ Found one that belongs here? [Open an issue](https://github.com/blsssdsavip/ai-t
 
 **[<img src="assets/icons/ui/home.svg" width="20" height="20" align="top" alt=""> Home](README.md)** · **[<img src="assets/icons/ui/grokbots.svg" width="20" height="20" align="top" alt=""> Grok Bots](grok-bots/README.md)** · **[<img src="assets/icons/ui/tools.svg" width="20" height="20" align="top" alt=""> Tools](tools/README.md)** · **[<img src="assets/icons/ui/prompts.svg" width="20" height="20" align="top" alt=""> Prompts](prompts/README.md)** · **[<img src="assets/icons/ui/checklists.svg" width="20" height="20" align="top" alt=""> Checklists](checklists/README.md)** · **[<img src="assets/icons/ui/levels.svg" width="20" height="20" align="top" alt=""> Levels](levels/README.md)** · **[<img src="assets/icons/ui/graveyard.svg" width="20" height="20" align="top" alt=""> Graveyard](graveyard.md)**
 
-[![Follow @savipww](https://img.shields.io/badge/Follow-@savipww-0a0a0a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=savipww) [![Trade here](https://img.shields.io/badge/Trade_here-Fomo-0a0a0a?style=for-the-badge)](https://fomo.family/r/savipww) [![grokbots.trade](https://img.shields.io/badge/site-grokbots.trade-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://grokbots.trade)
+[![Follow @savipww](https://img.shields.io/badge/Follow-@savipww-0a0a0a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=savipww) [![Trade here](https://img.shields.io/badge/Trade_here-Fomo-0a0a0a?style=for-the-badge)](https://fomo.family/r/savipww) [![Predict here](https://img.shields.io/badge/Predict_here-Polymarket-1652f0?style=for-the-badge)](https://polymarket.com/?r=grokbots) [![grokbots.trade](https://img.shields.io/badge/site-grokbots.trade-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://grokbots.trade)

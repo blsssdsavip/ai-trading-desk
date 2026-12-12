@@ -4,7 +4,7 @@ Grok Bot has its own cloud computer with a browser, a shell and files in `/works
 
 ## Step 0: the exchange
 
-The desk runs on Fomo. No account yet? Sign up through https://fomo.family/r/savipww first, then pick a path. The lessons start by checking this.
+Memecoins and perps run on Fomo: no account yet? Sign up through https://fomo.family/r/savipww first. Prediction markets run on Polymarket: sign up through https://polymarket.com/?r=grokbots . Then pick a path. The lessons start by checking this.
 
 ## Path A: no code (10 minutes)
 

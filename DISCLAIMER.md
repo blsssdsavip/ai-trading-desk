@@ -7,4 +7,4 @@ This repo is a list, a set of prompts and some small scripts, shared for learnin
 - Grok Bots are made by their authors on x.ai, not by us.
 - Never share a seed phrase or a private key with any bot, agent, site or person.
 - Use only money you can afford to lose, and follow the laws where you live.
-- Not affiliated with xAI, Anthropic, OpenAI, Google, or any project listed. Names and logos belong to their owners. Fomo links are the author's referral link.
+- Not affiliated with xAI, Anthropic, OpenAI, Google, or any project listed. Names and logos belong to their owners. Fomo, Polymarket and Pump.fun links are the author's referral links.
