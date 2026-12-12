@@ -2,8 +2,8 @@
 
 <a href="https://github.com/blsssdsavip/ai-trading-desk">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img alt="AI Trading Desk: a full trading desk on any AI model, in one repo. 375 Grok Bots, 271 open-source tools, 44 desk prompts." src="assets/hero-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=0c059070">
+    <img alt="AI Trading Desk: a full trading desk on any AI model, in one repo. 375 Grok Bots, 271 open-source tools, 44 desk prompts." src="assets/hero-light.svg?v=4388b9e7" width="100%">
   </picture>
 </a>
 
@@ -18,11 +18,11 @@
 [![Checks](https://img.shields.io/github/actions/workflow/status/blsssdsavip/ai-trading-desk/checks.yml?branch=main&style=flat-square&label=checks&labelColor=0a0a0a&logo=github)](https://github.com/blsssdsavip/ai-trading-desk/actions/workflows/checks.yml)
 [![License](https://img.shields.io/badge/license-MIT_+_CC_BY_4.0-f3f3f1?style=flat-square&labelColor=0a0a0a)](LICENSE)
 
-<a href="https://x.com/intent/follow?screen_name=savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/follow-dark.png"><img alt="Follow @savipww on X" src="assets/buttons/follow-light.png" height="48"></picture></a>&nbsp;
-<a href="https://fomo.family/r/savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/trade-dark.png"><img alt="Trade here on Fomo" src="assets/buttons/trade-light.png" height="48"></picture></a>&nbsp;
-<a href="https://polymarket.com/?r=grokbots"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/predict-dark.png"><img alt="Predict here on Polymarket" src="assets/buttons/predict-light.png" height="48"></picture></a>&nbsp;
-<a href="https://grokbots.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/site-dark.png"><img alt="grokbots.trade" src="assets/buttons/site-light.png" height="48"></picture></a>&nbsp;
-<a href="https://t.me/+GrPfolvACZg2OTMy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/telegram-dark.png"><img alt="Telegram" src="assets/buttons/telegram-light.png" height="48"></picture></a>
+<a href="https://x.com/intent/follow?screen_name=savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/follow-dark.png?v=ebae8a0f"><img alt="Follow @savipww on X" src="assets/buttons/follow-light.png?v=1329decc" height="48"></picture></a>&nbsp;
+<a href="https://fomo.family/r/savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/trade-dark.png?v=2612d307"><img alt="Trade here on Fomo" src="assets/buttons/trade-light.png?v=e99bff3a" height="48"></picture></a>&nbsp;
+<a href="https://polymarket.com/?r=grokbots"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/predict-dark.png?v=9b69d8ac"><img alt="Predict here on Polymarket" src="assets/buttons/predict-light.png?v=9b69d8ac" height="48"></picture></a>&nbsp;
+<a href="https://grokbots.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/site-dark.png?v=8acd67ad"><img alt="grokbots.trade" src="assets/buttons/site-light.png?v=9c2e8f2d" height="48"></picture></a>&nbsp;
+<a href="https://t.me/+GrPfolvACZg2OTMy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/telegram-dark.png?v=4c5f0aee"><img alt="Telegram" src="assets/buttons/telegram-light.png?v=ded197bd" height="48"></picture></a>
 
 **[<img src="assets/icons/ui/grokbots.svg" width="20" height="20" align="top" alt=""> Grok Bots](grok-bots/README.md)** &nbsp;·&nbsp;
 **[<img src="assets/icons/ui/tools.svg" width="20" height="20" align="top" alt=""> Tools](tools/README.md)** &nbsp;·&nbsp;
@@ -69,7 +69,7 @@ Everything people sell as a "trading desk" in paid groups, laid out in the open:
 |---|---|---|
 | <img src="assets/icons/ui/learn.svg" width="20" height="20" align="top" alt=""> **To learn without risking money** | [Lessons 1 to 4](prompts/README.md#lessons) | [Level 1](levels/README.md#level-1--beginner-watch-and-learn-week-1) |
 | <img src="assets/icons/meme.svg" width="20" height="20" align="top" alt=""> **An edge on memecoins** | [52 memecoin Grok Bots](grok-bots/meme.md) | [Rug and scam checklist](checklists/rug-and-scam.md) |
-| <img src="assets/icons/perps.svg" width="20" height="20" align="top" alt=""> **To trade perps with an AI co-pilot** | [59 perps Grok Bots](grok-bots/perps.md) | [Master prompt](prompts/master/ALL.txt) on <img src="assets/logos/fomo.png" width="20" height="20" align="top" alt=""> [Fomo](https://fomo.family/r/savipww) |
+| <img src="assets/icons/perps.svg" width="20" height="20" align="top" alt=""> **To trade perps with an AI co-pilot** | [59 perps Grok Bots](grok-bots/perps.md) | [Master prompt](prompts/master/ALL.txt) on <img src="assets/logos/fomo.png?v=65ca452b" width="20" height="20" align="top" alt=""> [Fomo](https://fomo.family/r/savipww) |
 | <img src="assets/icons/pm.svg" width="20" height="20" align="top" alt=""> **Prediction markets** | [65 bots and tools](tools/README.md#prediction-markets) | <img src="https://github.com/Kalshi.png?size=40" width="20" height="20" align="top" alt=""> <img src="https://github.com/Polymarket.png?size=40" width="20" height="20" align="top" alt=""> [Kalshi and Polymarket bots](grok-bots/pm.md) |
 | <img src="assets/icons/ui/terminal.svg" width="20" height="20" align="top" alt=""> **Claude Code or Codex to run my desk** | [AGENTS.md](AGENTS.md) + [skills/trading-desk](skills/trading-desk/SKILL.md) | [MCP servers](tools/README.md#mcp-servers-and-clis) |
 | <img src="assets/icons/ui/server.svg" width="20" height="20" align="top" alt=""> **My own bot on my own server** | [Open trading bots](tools/README.md#open-trading-bots) | [Before you go live](checklists/before-you-go-live.md) |
@@ -89,7 +89,7 @@ Everything people sell as a "trading desk" in paid groups, laid out in the open:
 | <img src="assets/icons/ui/engine.svg" width="20" height="20" align="top" alt=""> **Engine** | Open bots and agent desks that run your rules 24/7 | [Bots](tools/README.md#open-trading-bots) · [Agents](tools/README.md#ai-agent-desks) |
 | <img src="assets/icons/ui/playbook.svg" width="20" height="20" align="top" alt=""> **Playbook** | Prompts that interview you, build, test and report | [Prompts](prompts/README.md) |
 | <img src="assets/icons/ui/brakes.svg" width="20" height="20" align="top" alt=""> **Brakes** | Risk rules, kill switch, scam checks | [Checklists](checklists/README.md) |
-| <img src="assets/icons/ui/venue.svg" width="20" height="20" align="top" alt=""> **Venue** | Where the orders go. Memecoins and perps: <img src="assets/logos/fomo.png" width="20" height="20" align="top" alt=""> Fomo, where savipww trades. Prediction markets: <img src="assets/logos/polymarket.png" width="20" height="20" align="top" alt=""> Polymarket | [Trade here](https://fomo.family/r/savipww) · [Predict here](https://polymarket.com/?r=grokbots) |
+| <img src="assets/icons/ui/venue.svg" width="20" height="20" align="top" alt=""> **Venue** | Where the orders go. Memecoins and perps: <img src="assets/logos/fomo.png?v=65ca452b" width="20" height="20" align="top" alt=""> Fomo, where savipww trades. Prediction markets: <img src="assets/logos/polymarket.png?v=c22f4768" width="20" height="20" align="top" alt=""> Polymarket | [Trade here](https://fomo.family/r/savipww) · [Predict here](https://polymarket.com/?r=grokbots) |
 
 ### <img src="assets/icons/ui/compare.svg" width="20" height="20" align="top" alt=""> How this compares
 
@@ -309,11 +309,11 @@ Code MIT, written content and data CC BY 4.0. Each linked tool keeps its own lic
 
 **New bots, tools and desk setups almost every day on X.**
 
-<a href="https://x.com/intent/follow?screen_name=savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/follow-dark.png"><img alt="Follow @savipww on X" src="assets/buttons/follow-light.png" height="48"></picture></a>&nbsp;
-<a href="https://fomo.family/r/savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/trade-dark.png"><img alt="Trade here on Fomo" src="assets/buttons/trade-light.png" height="48"></picture></a>&nbsp;
-<a href="https://polymarket.com/?r=grokbots"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/predict-dark.png"><img alt="Predict here on Polymarket" src="assets/buttons/predict-light.png" height="48"></picture></a>&nbsp;
-<a href="https://grokbots.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/site-dark.png"><img alt="grokbots.trade" src="assets/buttons/site-light.png" height="48"></picture></a>&nbsp;
-<a href="https://t.me/+GrPfolvACZg2OTMy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/telegram-dark.png"><img alt="Telegram" src="assets/buttons/telegram-light.png" height="48"></picture></a>
+<a href="https://x.com/intent/follow?screen_name=savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/follow-dark.png?v=ebae8a0f"><img alt="Follow @savipww on X" src="assets/buttons/follow-light.png?v=1329decc" height="48"></picture></a>&nbsp;
+<a href="https://fomo.family/r/savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/trade-dark.png?v=2612d307"><img alt="Trade here on Fomo" src="assets/buttons/trade-light.png?v=e99bff3a" height="48"></picture></a>&nbsp;
+<a href="https://polymarket.com/?r=grokbots"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/predict-dark.png?v=9b69d8ac"><img alt="Predict here on Polymarket" src="assets/buttons/predict-light.png?v=9b69d8ac" height="48"></picture></a>&nbsp;
+<a href="https://grokbots.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/site-dark.png?v=8acd67ad"><img alt="grokbots.trade" src="assets/buttons/site-light.png?v=9c2e8f2d" height="48"></picture></a>&nbsp;
+<a href="https://t.me/+GrPfolvACZg2OTMy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/telegram-dark.png?v=4c5f0aee"><img alt="Telegram" src="assets/buttons/telegram-light.png?v=ded197bd" height="48"></picture></a>
 
 <sub>Made by <a href="https://x.com/savipww">@savipww</a> · <a href="https://grokbots.trade">grokbots.trade</a> · Last verified 2026-12-12 · Not affiliated with xAI, Anthropic, OpenAI, Google or any project listed</sub>
 

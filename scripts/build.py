@@ -289,9 +289,17 @@ def readme(D):
     }
     for k, v in vals.items():
         tpl = tpl.replace('{{' + k + '}}', str(v))
-    tpl = iconize(tpl, '')
+    tpl = bust(iconize(tpl, ''))
     if '{{' in tpl: raise SystemExit('unfilled placeholder in README.template.md: ' + tpl[tpl.index('{{'):tpl.index('{{') + 40])
     return tpl
+
+def bust(text):
+    """Add ?v=<hash of the file> to the banner, button and logo images, so a redrawn image shows up at once instead of a cached one."""
+    import hashlib, re as _re
+    def v(m):
+        f = ROOT / m.group(1)
+        return m.group(0) if not f.exists() else f'{m.group(1)}?v={hashlib.sha1(f.read_bytes()).hexdigest()[:8]}"'
+    return _re.sub(r'(assets/(?:hero-[a-z]+\.svg|buttons/[a-z-]+\.png|logos/[a-z]+\.png))"', v, text)
 
 def outputs():
     D = load_all()

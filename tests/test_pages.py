@@ -13,7 +13,7 @@ def test_relative_links_resolve():
         for target in re.findall(r'\]\(([^)\s]+)\)|(?:src|srcset|href)="([^"]+)"', p.read_text(encoding='utf-8')):
             t = target[0] or target[1]
             if re.match(r'^(https?:|mailto:|#|\{\{)', t): continue
-            path = unquote(t.split('#')[0])
+            path = unquote(t.split('#')[0].split('?')[0])  # ?v=<hash> on images only busts caches
             if path and not (p.parent / path).exists(): broken.append(f'{p.relative_to(ROOT)} -> {t}')
     assert broken == []
 
