@@ -1,4 +1,4 @@
-<img src="../../assets/faces/x.svg" width="72" height="72" alt="">
+<img src="../../assets/faces/bot-jvm9xcsiy8.svg" width="72" height="72" alt="">
 
 # X 投资情报助手
 
@@ -12,9 +12,9 @@
 | Category | [News and sentiment](../news.md) |
 | Link checked | 2026-12-12 |
 
-[![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/Jvm9xCsIY8CtTReKdytvk) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/x)
+[![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/Jvm9xCsIY8CtTReKdytvk) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/bot-jvm9xcsiy8)
 
-[Open on grokbots.trade](https://grokbots.trade/bot/x): the same bot with its face, its trading mode and similar bots.
+[Open on grokbots.trade](https://grokbots.trade/bot/bot-jvm9xcsiy8): the same bot with its face, its trading mode and similar bots.
 
 Bots on x.ai are made by their authors, not by us. Read what it asks for before you connect an account.
 

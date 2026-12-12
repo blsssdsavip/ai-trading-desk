@@ -19,11 +19,7 @@
 - Read the README and the install script before running anything.
 - Give it a read-only or trade-only API key. Never a withdrawal key, never a seed phrase.
 - Start with the smallest size it allows and the [risk rules](../checklists/risk-rules.md) next to you.
-- **Found via:** https://github.com/search?type=repositories&q=pumpfun+pushed%3A%3E2026-10-13+stars%3A%3E30
-
-## Where to trade
-
-It works with pump.fun coins. No Pump.fun account yet? [Sign up through this link](https://pump.fun/join/savipww) (the author's referral).
+- **Found via:** GitHub search: pumpfun
 
 ---
 

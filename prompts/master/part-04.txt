@@ -1,5 +1,5 @@
 MASTER PROMPT · PART 4 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 4, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 4, send the next".
 
 ===== CHANNELS (notify.py, my answer to Q6) =====
 What each channel does:

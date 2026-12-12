@@ -19,7 +19,7 @@
 - Read the README and the install script before running anything.
 - Give it a read-only or trade-only API key. Never a withdrawal key, never a seed phrase.
 - Start with the smallest size it allows and the [risk rules](../checklists/risk-rules.md) next to you.
-- **Found via:** checked by name (known project), GitHub API
+- **Found via:** a known project, checked with the GitHub API
 
 ## Where to trade
 

@@ -11,7 +11,7 @@ Thanks for helping. One entry per PR is easiest to review.
 
 ## Add a Grok Bot
 
-Send a PR to [blsssdsavip/grok-trading-bots](https://github.com/blsssdsavip/grok-trading-bots). This repo pulls from that dataset.
+[Open an issue in blsssdsavip/grok-trading-bots](https://github.com/blsssdsavip/grok-trading-bots/issues/new) with the bot's x.ai link. The dataset is built from the checked list, so we add it there and this repo picks it up.
 
 ## Report a dead link, a scam or a change
 

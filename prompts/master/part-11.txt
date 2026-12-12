@@ -1,5 +1,5 @@
 MASTER PROMPT · PART 11 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 11, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 11, send the next".
 
 ===== THE AGENTS (agents/*.py, 1 module each, 1 job each) =====
 Every agent writes a signal row or a "no" with its number ("funding +0.014%/h", never "looks

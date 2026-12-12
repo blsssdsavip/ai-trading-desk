@@ -1,6 +1,6 @@
 ---
-name: Add a tool or bot
-about: Suggest a repo, MCP server, skill or Grok Bot
+name: Add a tool
+about: Suggest a repo, MCP server or skill (Grok Bots go to blsssdsavip/grok-trading-bots)
 title: "Add: "
 ---
 

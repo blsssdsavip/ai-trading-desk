@@ -1,7 +1,7 @@
 # Add to ~/.codex/config.toml
 [mcp_servers.dexpaprika]
 command = "npx"
-args = ["dexpaprika-mcp@latest"]
+args = ["-y", "dexpaprika-mcp@latest"]
 
 [mcp_servers.web3-research-mcp]
 command = "npx"

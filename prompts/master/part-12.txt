@@ -1,5 +1,5 @@
 MASTER PROMPT · PART 12 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 12, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 12, send the next".
 
 ===== TREND (trend.py) pullbacks in a TREND regime, 1h chart =====
 WHEN    CHIEF says TREND for this market (PART 10), and the trend direction = the side.

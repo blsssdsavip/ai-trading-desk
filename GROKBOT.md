@@ -12,6 +12,12 @@ Memecoins and perps run on Fomo: no account yet? Sign up through https://fomo.fa
 2. Paste [lesson 1](prompts/lessons/lesson-01-read-the-fomo-perps-screen.txt). Grok Bot opens the real exchange screen and teaches you on it, then quizzes you.
 3. Do lessons 2 to 4 before any order screen.
 
+## Path P: prediction markets (research only)
+
+1. Add research bots from [grok-bots/pm.md](grok-bots/pm.md). Each has an **Add** link that opens it on x.ai.
+2. No Polymarket account yet? Sign up through https://polymarket.com/?r=grokbots .
+3. The master prompt and the lessons run on Fomo for memecoins and perps; they do not trade prediction markets. Use the bots for research and place any trade on Polymarket yourself.
+
 ## Path B: the full desk
 
 1. Open [prompts/master/ALL.txt](prompts/master/ALL.txt). It is 21 parts. Paste them in order, one message each. Grok Bot replies "got part N" until part 21.

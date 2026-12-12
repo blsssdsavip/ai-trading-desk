@@ -32,7 +32,7 @@ Ask one at a time, with numbered answers:
 
 Read `data/grok-bots.json`, `data/tools.json` and `data/sites.json`. What you pick depends on the app from question 3: each app runs different things.
 
-Grok Bot bots, by `kind` and mode: for answer 2.1 use `mode: research` only. For 2.2 allow `approve`. Only for 2.3 allow `auto`.
+Grok Bots, by `kind` and mode: for answer 2.1 use `mode: research` and `practice` only. For 2.2 also allow `approve`. Only for 2.3 also allow `auto`. For answer 1.4 (a mix), pick one bot per market kind: one `meme`, one `perps`, one `pm`.
 
 MCP servers by market (all `category: mcp`, one line in the config):
 

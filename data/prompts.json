@@ -14,8 +14,8 @@
    "group": "master",
    "title": "Master prompt, part 2 of 21",
    "file": "prompts/master/part-02.txt",
-   "chars": 6710,
-   "about": "",
+   "chars": 6705,
+   "about": "The interview: the questions it asks you, and what it builds from your answers.",
    "author": "savipww"
   },
   {
@@ -23,8 +23,8 @@
    "group": "master",
    "title": "Master prompt, part 3 of 21",
    "file": "prompts/master/part-03.txt",
-   "chars": 5841,
-   "about": "",
+   "chars": 5836,
+   "about": "Strategy builder: turns your own strategy into rules, or changes a preset later.",
    "author": "savipww"
   },
   {
@@ -32,8 +32,8 @@
    "group": "master",
    "title": "Master prompt, part 4 of 21",
    "file": "prompts/master/part-04.txt",
-   "chars": 5043,
-   "about": "",
+   "chars": 5038,
+   "about": "Channels: where the desk messages you (its chat, Slack, Telegram or Discord).",
    "author": "savipww"
   },
   {
@@ -41,8 +41,8 @@
    "group": "master",
    "title": "Master prompt, part 5 of 21",
    "file": "prompts/master/part-05.txt",
-   "chars": 6659,
-   "about": "",
+   "chars": 6654,
+   "about": "Your browser and your login, perps unlocked, custom rules and autonomy levels.",
    "author": "savipww"
   },
   {
@@ -50,8 +50,8 @@
    "group": "master",
    "title": "Master prompt, part 6 of 21",
    "file": "prompts/master/part-06.txt",
-   "chars": 5516,
-   "about": "",
+   "chars": 5511,
+   "about": "Stack, files, links, the data model and a first smoke test.",
    "author": "savipww"
   },
   {
@@ -59,8 +59,8 @@
    "group": "master",
    "title": "Master prompt, part 7 of 21",
    "file": "prompts/master/part-07.txt",
-   "chars": 4835,
-   "about": "",
+   "chars": 4830,
+   "about": "Market data and indicators, closed candles only.",
    "author": "savipww"
   },
   {
@@ -68,8 +68,8 @@
    "group": "master",
    "title": "Master prompt, part 8 of 21",
    "file": "prompts/master/part-08.txt",
-   "chars": 5573,
-   "about": "",
+   "chars": 5568,
+   "about": "Risk rules, part 1: every number is a setting and lives in code.",
    "author": "savipww"
   },
   {
@@ -77,8 +77,8 @@
    "group": "master",
    "title": "Master prompt, part 9 of 21",
    "file": "prompts/master/part-09.txt",
-   "chars": 6806,
-   "about": "",
+   "chars": 6801,
+   "about": "Risk rules, part 2, the paper model and the sizer that sizes from the stop.",
    "author": "savipww"
   },
   {
@@ -86,8 +86,8 @@
    "group": "master",
    "title": "Master prompt, part 10 of 21",
    "file": "prompts/master/part-10.txt",
-   "chars": 4110,
-   "about": "",
+   "chars": 4105,
+   "about": "The guard that owns every open position, and the chief that talks to you and never trades.",
    "author": "savipww"
   },
   {
@@ -95,8 +95,8 @@
    "group": "master",
    "title": "Master prompt, part 11 of 21",
    "file": "prompts/master/part-11.txt",
-   "chars": 4678,
-   "about": "",
+   "chars": 4673,
+   "about": "The agents, one job each, starting with the news agent.",
    "author": "savipww"
   },
   {
@@ -104,8 +104,8 @@
    "group": "master",
    "title": "Master prompt, part 12 of 21",
    "file": "prompts/master/part-12.txt",
-   "chars": 3505,
-   "about": "",
+   "chars": 3500,
+   "about": "Trend pullbacks and range fades, and why the two never run together.",
    "author": "savipww"
   },
   {
@@ -113,8 +113,8 @@
    "group": "master",
    "title": "Master prompt, part 13 of 21",
    "file": "prompts/master/part-13.txt",
-   "chars": 4209,
-   "about": "",
+   "chars": 4204,
+   "about": "Funding watcher, flush reversals, memes switch, presets and signals mode.",
    "author": "savipww"
   },
   {
@@ -122,8 +122,8 @@
    "group": "master",
    "title": "Master prompt, part 14 of 21",
    "file": "prompts/master/part-14.txt",
-   "chars": 3463,
-   "about": "",
+   "chars": 3458,
+   "about": "Executor and browser lane: how an order is placed and checked after the click.",
    "author": "savipww"
   },
   {
@@ -131,8 +131,8 @@
    "group": "master",
    "title": "Master prompt, part 15 of 21",
    "file": "prompts/master/part-15.txt",
-   "chars": 6186,
-   "about": "",
+   "chars": 6181,
+   "about": "Fomo web lessons for perps, part 1: the screens and buttons.",
    "author": "savipww"
   },
   {
@@ -140,8 +140,8 @@
    "group": "master",
    "title": "Master prompt, part 16 of 21",
    "file": "prompts/master/part-16.txt",
-   "chars": 4642,
-   "about": "",
+   "chars": 4637,
+   "about": "Fomo web lessons for perps, part 2, and what to do when a page goes wrong.",
    "author": "savipww"
   },
   {
@@ -149,8 +149,8 @@
    "group": "master",
    "title": "Master prompt, part 17 of 21",
    "file": "prompts/master/part-17.txt",
-   "chars": 6131,
-   "about": "",
+   "chars": 6126,
+   "about": "Memes: scanner, auditor and dip entry, sharing the guard and executor.",
    "author": "savipww"
   },
   {
@@ -158,8 +158,8 @@
    "group": "master",
    "title": "Master prompt, part 18 of 21",
    "file": "prompts/master/part-18.txt",
-   "chars": 4859,
-   "about": "",
+   "chars": 4854,
+   "about": "Fomo web lessons for memecoins.",
    "author": "savipww"
   },
   {
@@ -167,8 +167,8 @@
    "group": "master",
    "title": "Master prompt, part 19 of 21",
    "file": "prompts/master/part-19.txt",
-   "chars": 4983,
-   "about": "",
+   "chars": 4978,
+   "about": "The journal that notes every trade, and recovery for every incident.",
    "author": "savipww"
   },
   {
@@ -176,8 +176,8 @@
    "group": "master",
    "title": "Master prompt, part 20 of 21",
    "file": "prompts/master/part-20.txt",
-   "chars": 4694,
-   "about": "",
+   "chars": 4689,
+   "about": "Paper first, then your mode: acceptance tests and what you see before going live.",
    "author": "savipww"
   },
   {
@@ -186,7 +186,7 @@
    "title": "Master prompt, part 21 of 21",
    "file": "prompts/master/part-21.txt",
    "chars": 4877,
-   "about": "",
+   "about": "Routines, the morning report, the weekly review and the commands.",
    "author": "savipww"
   },
   {

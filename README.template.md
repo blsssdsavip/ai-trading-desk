@@ -34,7 +34,7 @@
 **[[[I:graveyard]] Graveyard](graveyard.md)** &nbsp;·&nbsp;
 **[[[I:layers]] Desk on the site](https://grokbots.trade/desk)**
 
-<sub>Star it so you can find it again. New bots and tools land here every week, posted first on <a href="https://x.com/savipww">@savipww</a>.</sub>
+<sub>Star it so you can find it again. New bots and tools land here as they are checked, posted first on <a href="https://x.com/savipww">@savipww</a>.</sub>
 
 </div>
 
@@ -52,7 +52,7 @@ Everything people sell as a "trading desk" in paid groups, laid out in the open:
 - [[I:graveyard]] **A graveyard of {{N_GRAVE}}**: archived repos, stale wrappers and the volume-bot spam that fills other lists.
 
 > [!TIP]
-> **Fastest path:** add 3 research bots from [Grok Bots](grok-bots/README.md) (nothing there can place an order), then paste [lesson 1](prompts/lessons/lesson-01-read-the-fomo-perps-screen.txt) into Grok Bot. Ten minutes, no code, no money at risk. The full path is in [desk in 10 minutes](checklists/desk-in-10-minutes.md).
+> **Fastest path:** add 3 research bots from [Grok Bots](grok-bots/README.md) (research bots can't place an order), then paste [lesson 1](prompts/lessons/lesson-01-read-the-fomo-perps-screen.txt) into Grok Bot. Ten minutes, no code, no money at risk. The full path is in [desk in 10 minutes](checklists/desk-in-10-minutes.md).
 
 [![Ask Claude: build my trading desk](https://img.shields.io/badge/Ask_Claude:_build_my_trading_desk-→-D97757?style=for-the-badge&logo=claude&logoColor=white)]({{ASK_CLAUDE}})
 [![Ask Grok: build my trading desk](https://img.shields.io/badge/Ask_Grok:_build_my_trading_desk-→-0a0a0a?style=for-the-badge&logoColor=white)]({{ASK_GROK}})
@@ -175,13 +175,13 @@ Found a bot, a tool or a dead link? [Open an issue](https://github.com/{{REPO}}/
 
 ## [[I:license]] License and disclaimer
 
-Code MIT, written content and data CC BY 4.0. Each linked tool keeps its own license. This is not financial advice: bots lose money too, leverage can take the whole margin, and nobody here will ask for your keys. Full text in [DISCLAIMER.md](DISCLAIMER.md).
+Code MIT, written content and data CC BY 4.0. Bot names, descriptions and faces belong to their authors and to xAI, quoted to identify each bot, and are not covered by that license. Each linked tool keeps its own license, logos belong to their owners. This is not financial advice: bots lose money too, leverage can take the whole margin, and nobody here will ask for your keys. Full text in [DISCLAIMER.md](DISCLAIMER.md).
 
 ---
 
 <div align="center">
 
-**New bots, tools and desk setups almost every day on X.**
+**New bots, tools and desk setups, posted first on X.**
 
 <a href="https://x.com/intent/follow?screen_name=savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/follow-dark.png"><img alt="Follow @savipww on X" src="assets/buttons/follow-light.png" height="48"></picture></a>&nbsp;
 <a href="{{FOMO}}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/trade-dark.png"><img alt="Trade here on Fomo" src="assets/buttons/trade-light.png" height="48"></picture></a>&nbsp;

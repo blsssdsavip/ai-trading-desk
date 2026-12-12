@@ -102,7 +102,7 @@ commands.
 END OF PART 1 of 21. Wait for the next part.
 
 MASTER PROMPT · PART 2 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 2, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 2, send the next".
 
 ===== STEP 2 · THE INTERVIEW (you build my desk from my answers) =====
 1 question at a time, numbered options, 1 line why you ask. Show my answer back in 1 line.
@@ -199,7 +199,7 @@ to STEP 3".
 END OF PART 2 of 21. Wait for the next part.
 
 MASTER PROMPT · PART 3 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 3, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 3, send the next".
 
 ===== STRATEGY BUILDER (Q4 = 2, and every "change strategy") =====
 Goal: my own strategy from my answers, written as rules with numbers, tested before PAPER,
@@ -289,7 +289,7 @@ S7 CHANGING IT LATER
 END OF PART 3 of 21. Wait for the next part.
 
 MASTER PROMPT · PART 4 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 4, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 4, send the next".
 
 ===== CHANNELS (notify.py, my answer to Q6) =====
 What each channel does:
@@ -369,7 +369,7 @@ Quiet hours: none for URGENT. Everything else follows "mute HH-HH" if I set it.
 END OF PART 4 of 21. Wait for the next part.
 
 MASTER PROMPT · PART 5 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 5, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 5, send the next".
 
 ===== STEP 3 · YOUR BROWSER, MY LOGIN, PERPS UNLOCKED (blocking) =====
 A) From your command line start 1 dedicated Chrome on your screen through Playwright, so Take
@@ -458,7 +458,7 @@ LEVEL RULES IN CODE
 END OF PART 5 of 21. Wait for the next part.
 
 MASTER PROMPT · PART 6 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 6, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 6, send the next".
 
 ===== STEP 5 · STACK, FILES, LINKS, DATA MODEL, SMOKE TEST =====
 Python 3.12, ONE supervised always-on process (asyncio): agents, the browser lane, the notifier
@@ -542,7 +542,7 @@ Map every key from the raw answer, never guess one.
 END OF PART 6 of 21. Wait for the next part.
 
 MASTER PROMPT · PART 7 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 7, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 7, send the next".
 
 ===== DATA (data.py) =====
 FOMO PAGE, the source of truth for perps. 3 "watch" tabs, 1 per market, stay open on
@@ -606,7 +606,7 @@ Every indicator has a unit test on a fixed series with hand-computed values to 2
 END OF PART 7 of 21. Wait for the next part.
 
 MASTER PROMPT · PART 8 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 8, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 8, send the next".
 
 ===== RISK RULES 1 (rules.py + guard.py, in code, every number a setting) =====
 These sit above every agent. An agent can only say no more often, never less. Every rule
@@ -698,7 +698,7 @@ R10 SLIPPAGE
 END OF PART 8 of 21. Wait for the next part.
 
 MASTER PROMPT · PART 9 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 9, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 9, send the next".
 
 ===== RISK RULES 2 =====
 R11 FUNDING
@@ -808,7 +808,7 @@ EXAMPLE 5 ($100) risk 1% = $1: stop 0.8% -> $101.01 at 4x (margin $25.25); stop 
 END OF PART 9 of 21. Wait for the next part.
 
 MASTER PROMPT · PART 10 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 10, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 10, send the next".
 
 ===== GUARD (guard.py) owns every open position, from verified entry to verified close =====
 Loop every [10]s per open position, checks in this order; the first that fires acts:
@@ -870,7 +870,7 @@ funding +0.0013%/h were live on Dec 6)
 END OF PART 10 of 21. Wait for the next part.
 
 MASTER PROMPT · PART 11 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 11, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 11, send the next".
 
 ===== THE AGENTS (agents/*.py, 1 module each, 1 job each) =====
 Every agent writes a signal row or a "no" with its number ("funding +0.014%/h", never "looks
@@ -934,7 +934,7 @@ OUTPUT  {"agent":"news","market","side","entry","stop","tp1","trail":"5m swing",
 END OF PART 11 of 21. Wait for the next part.
 
 MASTER PROMPT · PART 12 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 12, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 12, send the next".
 
 ===== TREND (trend.py) pullbacks in a TREND regime, 1h chart =====
 WHEN    CHIEF says TREND for this market (PART 10), and the trend direction = the side.
@@ -991,7 +991,7 @@ entries.
 END OF PART 12 of 21. Wait for the next part.
 
 MASTER PROMPT · PART 13 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 13, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 13, send the next".
 
 ===== FUNDING (funding.py) crowd watcher: vetoes for everybody (R11) and 1 play =====
 VETOES (always on, for every agent)
@@ -1056,7 +1056,7 @@ message: don't chase it.
 END OF PART 13 of 21. Wait for the next part.
 
 MASTER PROMPT · PART 14 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 14, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 14, send the next".
 
 ===== EXECUTOR + BROWSER LANE (executor.py, browser.py) =====
 THE LANE
@@ -1115,7 +1115,7 @@ ABORT REASONS (exact strings, so the report can count them)
 END OF PART 14 of 21. Wait for the next part.
 
 MASTER PROMPT · PART 15 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 15, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 15, send the next".
 
 ===== FOMO WEB LESSONS · PERPS 1 of 2 (save as fomo_web.md, section P) =====
 These are the real texts of FOMO web, read from the live screen on Dec 6.
@@ -1202,7 +1202,7 @@ P7 STOP AND TAKE ON FOMO
 END OF PART 15 of 21. Wait for the next part.
 
 MASTER PROMPT · PART 16 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 16, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 16, send the next".
 
 ===== FOMO WEB LESSONS · PERPS 2 of 2 =====
 P8 READ THE ROWS (under the TP/SL block)
@@ -1271,7 +1271,7 @@ WHEN THINGS GO WRONG ON A PERPS PAGE
 END OF PART 16 of 21. Wait for the next part.
 
 MASTER PROMPT · PART 17 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 17, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 17, send the next".
 Keep parts 17 and 18 even if you don't need them yet: they apply only when Q3 = 2 or 3.
 
 ===== MEMES (memes.py: scanner, auditor, dip entry; guard and executor shared) =====
@@ -1354,7 +1354,7 @@ OUTPUT {"agent":"memes","mint","symbol","pool","layers":[...],"score_line","dip_
 END OF PART 17 of 21. Wait for the next part.
 
 MASTER PROMPT · PART 18 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 18, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 18, send the next".
 
 ===== FOMO WEB LESSONS · MEMES (save into fomo_web.md, section M) =====
 Clickable on coin pages, nothing else: "Buy", "Sell", the "$" amount field, the 4 presets,
@@ -1425,7 +1425,7 @@ M7 PAPER FOR MEMES
 END OF PART 18 of 21. Wait for the next part.
 
 MASTER PROMPT · PART 19 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 19, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 19, send the next".
 
 ===== JOURNAL (journal.py) every trade, PAPER and LIVE, gets a note =====
 OPEN (at the verified entry, or the paper fill)
@@ -1499,7 +1499,7 @@ report counts them; the weekly review lists the repeats.
 END OF PART 19 of 21. Wait for the next part.
 
 MASTER PROMPT · PART 20 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 20, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 20, send the next".
 
 ===== STEP 6 · PAPER, THEN YOUR MODE =====
 Every new desk, and every new strategy, runs [3] days in PAPER first, whatever mode I picked

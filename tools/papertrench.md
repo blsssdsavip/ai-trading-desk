@@ -21,10 +21,6 @@
 - Start with the smallest size it allows and the [risk rules](../checklists/risk-rules.md) next to you.
 - **Found via:** GitHub search: memecoin
 
-## Where to trade
-
-It works with pump.fun coins. No Pump.fun account yet? [Sign up through this link](https://pump.fun/join/savipww) (the author's referral).
-
 ---
 
 **[<img src="../assets/icons/ui/home.svg" width="20" height="20" align="top" alt=""> Home](../README.md)** · **[<img src="../assets/icons/ui/grokbots.svg" width="20" height="20" align="top" alt=""> Grok Bots](../grok-bots/README.md)** · **[<img src="../assets/icons/ui/tools.svg" width="20" height="20" align="top" alt=""> Tools](../tools/README.md)** · **[<img src="../assets/icons/ui/prompts.svg" width="20" height="20" align="top" alt=""> Prompts](../prompts/README.md)** · **[<img src="../assets/icons/ui/checklists.svg" width="20" height="20" align="top" alt=""> Checklists](../checklists/README.md)** · **[<img src="../assets/icons/ui/levels.svg" width="20" height="20" align="top" alt=""> Levels](../levels/README.md)** · **[<img src="../assets/icons/ui/graveyard.svg" width="20" height="20" align="top" alt=""> Graveyard](../graveyard.md)**

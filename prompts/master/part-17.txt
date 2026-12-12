@@ -1,5 +1,5 @@
 MASTER PROMPT · PART 17 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 17, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 17, send the next".
 Keep parts 17 and 18 even if you don't need them yet: they apply only when Q3 = 2 or 3.
 
 ===== MEMES (memes.py: scanner, auditor, dip entry; guard and executor shared) =====

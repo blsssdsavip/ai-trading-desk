@@ -19,7 +19,7 @@
 - Read the README and the install script before running anything.
 - Give it a read-only or trade-only API key. Never a withdrawal key, never a seed phrase.
 - Start with the smallest size it allows and the [risk rules](../checklists/risk-rules.md) next to you.
-- **Found via:** GitHub org repo scan (gh api orgs/<org>/repos)
+- **Found via:** a scan of the project's GitHub organization
 
 ---
 

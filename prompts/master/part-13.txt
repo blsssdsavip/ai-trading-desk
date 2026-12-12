@@ -1,5 +1,5 @@
 MASTER PROMPT · PART 13 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 13, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 13, send the next".
 
 ===== FUNDING (funding.py) crowd watcher: vetoes for everybody (R11) and 1 play =====
 VETOES (always on, for every agent)

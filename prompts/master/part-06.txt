@@ -1,5 +1,5 @@
 MASTER PROMPT · PART 6 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 6, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 6, send the next".
 
 ===== STEP 5 · STACK, FILES, LINKS, DATA MODEL, SMOKE TEST =====
 Python 3.12, ONE supervised always-on process (asyncio): agents, the browser lane, the notifier

@@ -1,5 +1,5 @@
 MASTER PROMPT · PART 10 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 10, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 10, send the next".
 
 ===== GUARD (guard.py) owns every open position, from verified entry to verified close =====
 Loop every [10]s per open position, checks in this order; the first that fires acts:

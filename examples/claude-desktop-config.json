@@ -2,7 +2,7 @@
   "mcpServers": {
     "dexpaprika": {
       "command": "npx",
-      "args": ["dexpaprika-mcp@latest"]
+      "args": ["-y", "dexpaprika-mcp@latest"]
     },
     "web3-research-mcp": {
       "command": "npx",

@@ -19,7 +19,7 @@
 - Read the README and the install script before running anything.
 - Give it a read-only or trade-only API key. Never a withdrawal key, never a seed phrase.
 - Start with the smallest size it allows and the [risk rules](../checklists/risk-rules.md) next to you.
-- **Found via:** https://github.com/search?type=repositories&q=agent+wallet+policy+pushed%3A%3E2026-10-12+stars%3A%3E50
+- **Found via:** GitHub search: agent wallet policy
 
 ---
 

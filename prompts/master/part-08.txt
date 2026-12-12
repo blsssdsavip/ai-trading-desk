@@ -1,5 +1,5 @@
 MASTER PROMPT · PART 8 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 8, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 8, send the next".
 
 ===== RISK RULES 1 (rules.py + guard.py, in code, every number a setting) =====
 These sit above every agent. An agent can only say no more often, never less. Every rule

@@ -88,7 +88,7 @@ def footer(rel):
 
 # ---------- tools
 def tool_row(t, rel):
-    return (f'| [[GH:{t["repo"].split("/")[0]}]] **[{md(t["name"])}]({rel}tools/{t["id"]}.md)** <sub>[repo]({t["url"]})</sub> | {kstars(t["stars"])} | {LEVELS[t["level"]]} | '
+    return (f'| [[GH:{t["repo"].split("/")[0]}]] **[{md(t["name"])}]({rel}tools/{t["id"]}.md)** | <a href="{t["url"]}" title="Open the repo on GitHub"><img src="https://img.shields.io/badge/-{kstars(t["stars"]).replace("-", "--")}-161b22?style=flat-square&logo=github&logoColor=white" alt="{kstars(t["stars"])} stars on GitHub"></a> | {LEVELS[t["level"]]} | '
             f'{md(t["what"])} |')
 
 def tool_table(ts, rel):
@@ -110,11 +110,26 @@ def tools_index(D):
     out += ['## Websites worth a bookmark', '', 'Not repos, so no stars. Each answered on ' + D['checked'] + '.', '', '| Site | What it is for |\n|---|---|', site_rows, '']
     return '\n'.join(out) + footer('../')
 
-PUMP_RE = __import__('re').compile(r'pump\.?fun|pumpswap', __import__('re').I)
+# tools built for trading on pump.fun / PumpSwap: only these pages carry the Pump.fun referral (an explicit list, not a word match)
+PUMP_TOOLS = {'pumpfun-bonkfun-bot', 'kaiser-charon', 'pumpfun-cli', 'pumpclaw', 'sol-trade-sdk', 'pumpgrok'}
+
+def found_via(s):
+    """Plain words for how a tool was found: no raw search URLs or <tags> on the page."""
+    import re as _re
+    s = s.strip()
+    if s.startswith('GitHub org repo scan'): return "a scan of the project's GitHub organization"
+    if s.startswith('checked by name'): return 'a known project, checked with the GitHub API'
+    if _re.match(r'https://github\.com/search\?', s):
+        q = urllib.parse.parse_qs(urllib.parse.urlparse(s).query).get('q', [''])[0]
+        q = ' '.join(w for w in q.split() if ':' not in w)
+        return f'GitHub search: {q}' if q else 'GitHub search'
+    m = _re.match(r'https://github\.com/([\w.-]+(?:/[\w.-]+)?)/?$', s)
+    if m: return f'[{m.group(1)}]({s})'
+    return s.replace('<', '').replace('>', '')
 
 def tool_page(t):
     lic = t['license'] or 'no license file (look, do not copy)'
-    via = f'\n- **Found via:** {t["found_via"]}' if t.get('found_via') else ''
+    via = f'\n- **Found via:** {found_via(t["found_via"])}' if t.get('found_via') else ''
     cat = dict((c, l) for c, l, _ in TOOL_CATS)[t['category']]
     return (f'# {t["name"]}\n\n{icon(t["category"], "../", 24)} **{cat}** · {LEVELS[t["level"]]} level\n\n'
             f'> {t["what"]}\n\n**Why it is here:** {t["why"]}\n\n'
@@ -124,7 +139,7 @@ def tool_page(t):
             f'- Give it a read-only or trade-only API key. Never a withdrawal key, never a seed phrase.\n'
             f'- Start with the smallest size it allows and the [risk rules](../checklists/risk-rules.md) next to you.{via}\n'
             + (f'\n## Where to trade\n\nIt works with pump.fun coins. No Pump.fun account yet? [Sign up through this link]({PUMP}) (the author\'s referral).\n'
-               if PUMP_RE.search(t['name'] + ' ' + t['what'] + ' ' + t['why']) else '')
+               if t['id'] in PUMP_TOOLS else '')
             + footer('../'))
 
 # ---------- grok bots
@@ -244,8 +259,8 @@ def ask_url(base, q):
 
 ASK = ("I just found https://github.com/" + REPO + " , one repo with a full AI trading desk: {bots} checked Grok Bots, {tools} open-source "
        "trading tools and MCP servers, {prompts} desk prompts and risk checklists. Ask me 3 quick questions one at a time (what I trade: memecoins, "
-       "perps or prediction markets; how many hours a day I watch; which AI I use). Then pick my starter desk from that repo only, for the app I use (AGENTS.md step 2: Grok Bots on Grok Bot; MCP servers, skills and a safety scan on "
-       "Claude Code, Codex or Gemini CLI), my first 5 risk rules with numbers I choose, and the exact first 3 steps. Step 1 is always the exchange for what I trade: memecoins and perps run on Fomo, prediction markets on Polymarket. If I have no account there yet, give me the link (Fomo: " + FOMO + " , Polymarket: " + POLY + " ) and wait until I say done. No profit promises.")
+       "perps or prediction markets; how hands-on I want it: research only, I click, or it trades inside my limits; which AI I use). Then pick my starter desk from that repo only, for the app I use (AGENTS.md step 2: Grok Bots on Grok Bot; MCP servers, skills and a safety scan on "
+       "Claude Code, Codex or Gemini CLI), my first 5 risk rules with numbers I choose, and the exact first 3 steps. Step 0 is always the exchange for what I trade: memecoins and perps run on Fomo, prediction markets on Polymarket. If I have no account there yet, give me the link (Fomo: " + FOMO + " , Polymarket: " + POLY + " ) and wait until I say done. No profit promises.")
 
 def readme(D):
     tpl = (ROOT / 'README.template.md').read_text(encoding='utf-8')

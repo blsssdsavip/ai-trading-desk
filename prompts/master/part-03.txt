@@ -1,5 +1,5 @@
 MASTER PROMPT · PART 3 of 21
-Continue of the same prompt. Don't start yet. Reply only: "got part 3, send the next".
+Same prompt, continued. Don't start yet. Reply only: "got part 3, send the next".
 
 ===== STRATEGY BUILDER (Q4 = 2, and every "change strategy") =====
 Goal: my own strategy from my answers, written as rules with numbers, tested before PAPER,

@@ -14,26 +14,26 @@ Builds the whole desk: interview, rules, agents, tests, routines.
 | Prompt | What it does | Size |
 |---|---|--:|
 | [Master prompt, part 1 of 21](../prompts/master/part-01.txt) | Your answers pick everything: beginner, trader or pro path, signals, semi-auto or auto, perps, memes or both, a preset or your own strategy, and where it messages you (its chat, Slack, Telegram or Discord). Change any of it later with 1 command. | 6,936 |
-| [Master prompt, part 2 of 21](../prompts/master/part-02.txt) | &nbsp; | 6,710 |
-| [Master prompt, part 3 of 21](../prompts/master/part-03.txt) | &nbsp; | 5,841 |
-| [Master prompt, part 4 of 21](../prompts/master/part-04.txt) | &nbsp; | 5,043 |
-| [Master prompt, part 5 of 21](../prompts/master/part-05.txt) | &nbsp; | 6,659 |
-| [Master prompt, part 6 of 21](../prompts/master/part-06.txt) | &nbsp; | 5,516 |
-| [Master prompt, part 7 of 21](../prompts/master/part-07.txt) | &nbsp; | 4,835 |
-| [Master prompt, part 8 of 21](../prompts/master/part-08.txt) | &nbsp; | 5,573 |
-| [Master prompt, part 9 of 21](../prompts/master/part-09.txt) | &nbsp; | 6,806 |
-| [Master prompt, part 10 of 21](../prompts/master/part-10.txt) | &nbsp; | 4,110 |
-| [Master prompt, part 11 of 21](../prompts/master/part-11.txt) | &nbsp; | 4,678 |
-| [Master prompt, part 12 of 21](../prompts/master/part-12.txt) | &nbsp; | 3,505 |
-| [Master prompt, part 13 of 21](../prompts/master/part-13.txt) | &nbsp; | 4,209 |
-| [Master prompt, part 14 of 21](../prompts/master/part-14.txt) | &nbsp; | 3,463 |
-| [Master prompt, part 15 of 21](../prompts/master/part-15.txt) | &nbsp; | 6,186 |
-| [Master prompt, part 16 of 21](../prompts/master/part-16.txt) | &nbsp; | 4,642 |
-| [Master prompt, part 17 of 21](../prompts/master/part-17.txt) | &nbsp; | 6,131 |
-| [Master prompt, part 18 of 21](../prompts/master/part-18.txt) | &nbsp; | 4,859 |
-| [Master prompt, part 19 of 21](../prompts/master/part-19.txt) | &nbsp; | 4,983 |
-| [Master prompt, part 20 of 21](../prompts/master/part-20.txt) | &nbsp; | 4,694 |
-| [Master prompt, part 21 of 21](../prompts/master/part-21.txt) | &nbsp; | 4,877 |
+| [Master prompt, part 2 of 21](../prompts/master/part-02.txt) | The interview: the questions it asks you, and what it builds from your answers. | 6,705 |
+| [Master prompt, part 3 of 21](../prompts/master/part-03.txt) | Strategy builder: turns your own strategy into rules, or changes a preset later. | 5,836 |
+| [Master prompt, part 4 of 21](../prompts/master/part-04.txt) | Channels: where the desk messages you (its chat, Slack, Telegram or Discord). | 5,038 |
+| [Master prompt, part 5 of 21](../prompts/master/part-05.txt) | Your browser and your login, perps unlocked, custom rules and autonomy levels. | 6,654 |
+| [Master prompt, part 6 of 21](../prompts/master/part-06.txt) | Stack, files, links, the data model and a first smoke test. | 5,511 |
+| [Master prompt, part 7 of 21](../prompts/master/part-07.txt) | Market data and indicators, closed candles only. | 4,830 |
+| [Master prompt, part 8 of 21](../prompts/master/part-08.txt) | Risk rules, part 1: every number is a setting and lives in code. | 5,568 |
+| [Master prompt, part 9 of 21](../prompts/master/part-09.txt) | Risk rules, part 2, the paper model and the sizer that sizes from the stop. | 6,801 |
+| [Master prompt, part 10 of 21](../prompts/master/part-10.txt) | The guard that owns every open position, and the chief that talks to you and never trades. | 4,105 |
+| [Master prompt, part 11 of 21](../prompts/master/part-11.txt) | The agents, one job each, starting with the news agent. | 4,673 |
+| [Master prompt, part 12 of 21](../prompts/master/part-12.txt) | Trend pullbacks and range fades, and why the two never run together. | 3,500 |
+| [Master prompt, part 13 of 21](../prompts/master/part-13.txt) | Funding watcher, flush reversals, memes switch, presets and signals mode. | 4,204 |
+| [Master prompt, part 14 of 21](../prompts/master/part-14.txt) | Executor and browser lane: how an order is placed and checked after the click. | 3,458 |
+| [Master prompt, part 15 of 21](../prompts/master/part-15.txt) | Fomo web lessons for perps, part 1: the screens and buttons. | 6,181 |
+| [Master prompt, part 16 of 21](../prompts/master/part-16.txt) | Fomo web lessons for perps, part 2, and what to do when a page goes wrong. | 4,637 |
+| [Master prompt, part 17 of 21](../prompts/master/part-17.txt) | Memes: scanner, auditor and dip entry, sharing the guard and executor. | 6,126 |
+| [Master prompt, part 18 of 21](../prompts/master/part-18.txt) | Fomo web lessons for memecoins. | 4,854 |
+| [Master prompt, part 19 of 21](../prompts/master/part-19.txt) | The journal that notes every trade, and recovery for every incident. | 4,978 |
+| [Master prompt, part 20 of 21](../prompts/master/part-20.txt) | Paper first, then your mode: acceptance tests and what you see before going live. | 4,689 |
+| [Master prompt, part 21 of 21](../prompts/master/part-21.txt) | Routines, the morning report, the weekly review and the commands. | 4,877 |
 
 ## Lessons
 
