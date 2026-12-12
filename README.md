@@ -149,7 +149,7 @@ Run them on your own machine or server. You own the keys and the code.
 | <img src="https://github.com/hummingbot.png?size=40" width="20" height="20" align="top" alt=""> **[hummingbot](tools/hummingbot.md)** <sub>[repo](https://github.com/hummingbot/hummingbot)</sub> | 21.7k | Pro | Market-making and arbitrage bot framework that connects to CEX and DEX venues. |
 | <img src="https://github.com/jesse-ai.png?size=40" width="20" height="20" align="top" alt=""> **[jesse](tools/jesse.md)** <sub>[repo](https://github.com/jesse-ai/jesse)</sub> | 8.9k | Trader | Python framework to research, backtest and run crypto strategies with a clean API. |
 
-<sub>+28 more in [tools/README.md](tools/README.md#open-trading-bots)</sub>
+[![See all 33 Open trading bots](https://img.shields.io/badge/See_all_33-Open_trading_bots_%E2%86%92-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](tools/README.md#open-trading-bots)
 
 ### <img src="assets/icons/agents.svg" width="22" height="22" align="top" alt=""> AI agent desks
 
@@ -163,7 +163,7 @@ Teams of LLM agents that research, debate and size trades.
 | <img src="https://github.com/elizaOS.png?size=40" width="20" height="20" align="top" alt=""> **[eliza](tools/eliza.md)** <sub>[repo](https://github.com/elizaOS/eliza)</sub> | 20k | Pro | Agent framework and runtime with plugins for wallets, chains and social accounts. |
 | <img src="https://github.com/AI4Finance-Foundation.png?size=40" width="20" height="20" align="top" alt=""> **[FinRL](tools/finrl.md)** <sub>[repo](https://github.com/AI4Finance-Foundation/FinRL)</sub> | 17.3k | Pro | Reinforcement learning for trading: environments, agents and tutorials. |
 
-<sub>+32 more in [tools/README.md](tools/README.md#ai-agent-desks)</sub>
+[![See all 37 AI agent desks](https://img.shields.io/badge/See_all_37-AI_agent_desks_%E2%86%92-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](tools/README.md#ai-agent-desks)
 
 ### <img src="assets/icons/prediction.svg" width="22" height="22" align="top" alt=""> Prediction markets
 
@@ -177,7 +177,7 @@ Polymarket and Kalshi agents, data and engines.
 | <img src="https://github.com/ryanfrigo.png?size=40" width="20" height="20" align="top" alt=""> **[kalshi-ai-trading-bot](tools/kalshi-ai-trading-bot.md)** <sub>[repo](https://github.com/ryanfrigo/kalshi-ai-trading-bot)</sub> | 675 | Trader | Kalshi toolkit with a CLI, MCP server and Claude skill that measures whether you actually beat the book. |
 | <img src="https://github.com/yorkeccak.png?size=40" width="20" height="20" align="top" alt=""> **[Polyseer](tools/polyseer.md)** <sub>[repo](https://github.com/yorkeccak/Polyseer)</sub> | 670 | Trader | Paste any Polymarket or Kalshi market URL and it runs a deep research pass that returns a calibrated probability versus the market price, with evidence, catalysts and risks. |
 
-<sub>+26 more in [tools/README.md](tools/README.md#prediction-markets)</sub>
+[![See all 31 Prediction markets](https://img.shields.io/badge/See_all_31-Prediction_markets_%E2%86%92-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](tools/README.md#prediction-markets)
 
 ### <img src="assets/icons/mcp.svg" width="22" height="22" align="top" alt=""> MCP servers and CLIs
 
@@ -191,7 +191,7 @@ Plug exchanges and market data into Claude, Codex, Gemini or any MCP client.
 | <img src="https://github.com/alpacahq.png?size=40" width="20" height="20" align="top" alt=""> **[alpaca-mcp-server](tools/alpaca-mcp-server.md)** <sub>[repo](https://github.com/alpacahq/alpaca-mcp-server)</sub> | 1.2k | Beginner | Official Alpaca MCP server: trade stocks, ETFs, crypto and options in plain English from your AI tool. |
 | <img src="https://github.com/marc-shade.png?size=40" width="20" height="20" align="top" alt=""> **[world-intel-mcp](tools/world-intel-mcp.md)** <sub>[repo](https://github.com/marc-shade/world-intel-mcp)</sub> | 1.1k | Trader | A 160-tool MCP server that pulls real-time global intelligence from free public APIs: markets, liquidity, prediction markets, SEC filings, conflicts and more. |
 
-<sub>+36 more in [tools/README.md](tools/README.md#mcp-servers-and-clis)</sub>
+[![See all 41 MCP servers and CLIs](https://img.shields.io/badge/See_all_41-MCP_servers_and_CLIs_%E2%86%92-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](tools/README.md#mcp-servers-and-clis)
 
 ### <img src="assets/icons/skills.svg" width="22" height="22" align="top" alt=""> Skills for Claude Code and Codex
 
@@ -205,7 +205,7 @@ Drop-in SKILL.md packs that teach your coding agent a trading job.
 | <img src="https://github.com/tradermonty.png?size=40" width="20" height="20" align="top" alt=""> **[claude-trading-skills](tools/claude-trading-skills.md)** <sub>[repo](https://github.com/tradermonty/claude-trading-skills)</sub> | 10.7k | Beginner | Claude Code skills for traders: market analysis, charting, economic calendars, screeners, strategy development. |
 | <img src="https://github.com/himself65.png?size=40" width="20" height="20" align="top" alt=""> **[finance-skills](tools/himself65-finance-skills.md)** <sub>[repo](https://github.com/himself65/finance-skills)</sub> | 3.7k | Beginner | Collection of skills for AI financial analysis. |
 
-<sub>+40 more in [tools/README.md](tools/README.md#skills-for-claude-code-and-codex)</sub>
+[![See all 45 Skills for Claude Code and Codex](https://img.shields.io/badge/See_all_45-Skills_for_Claude_Code_and_Codex_%E2%86%92-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](tools/README.md#skills-for-claude-code-and-codex)
 
 ### <img src="assets/icons/data.svg" width="22" height="22" align="top" alt=""> Data, models and journals
 
@@ -219,7 +219,7 @@ Feeds, forecasting models, backtest engines and your trade journal.
 | <img src="https://github.com/Fincept-Corporation.png?size=40" width="20" height="20" align="top" alt=""> **[FinceptTerminal](tools/finceptterminal.md)** <sub>[repo](https://github.com/Fincept-Corporation/FinceptTerminal)</sub> | 34.7k | Beginner | Open finance terminal with analytics, research and data tools, built as a native desktop app. |
 | <img src="https://github.com/ranaroussi.png?size=40" width="20" height="20" align="top" alt=""> **[yfinance](tools/yfinance.md)** <sub>[repo](https://github.com/ranaroussi/yfinance)</sub> | 26.1k | Beginner | Download market data from Yahoo Finance. |
 
-<sub>+52 more in [tools/README.md](tools/README.md#data-models-and-journals)</sub>
+[![See all 57 Data, models and journals](https://img.shields.io/badge/See_all_57-Data%2C_models_and_journals_%E2%86%92-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](tools/README.md#data-models-and-journals)
 
 ---
 

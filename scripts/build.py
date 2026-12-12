@@ -268,7 +268,9 @@ def readme(D):
         if c == 'safety' or not by(t, 'category', c): continue
         tool_sections += f'### {icon(c, "", 22)} {lab}\n\n{sub}\n\n| Tool | Stars | Level | What it does |\n|---|--:|---|---|\n{feat(c, 5)}\n\n'
         rest = len(by(t, 'category', c)) - 5
-        if rest > 0: tool_sections += f'<sub>+{rest} more in [tools/README.md](tools/README.md#{anchor(lab)})</sub>\n\n'
+        if rest > 0:  # a real button, not small print: the full list is where most tools live
+            n_all = len(by(t, 'category', c))
+            tool_sections += f'[![See all {n_all} {lab}]({see_all(n_all, lab)})](tools/README.md#{anchor(lab)})\n\n'
     grave = D['grave']
     vals = {
         'N_BOTS': len(b), 'N_TOOLS': len(t), 'N_PROMPTS': len(D['prompts']), 'N_MCP': len(by(t, 'category', 'mcp')),
@@ -300,6 +302,12 @@ def bust(text):
         f = ROOT / m.group(1)
         return m.group(0) if not f.exists() else f'{m.group(1)}?v={hashlib.sha1(f.read_bytes()).hexdigest()[:8]}"'
     return _re.sub(r'(assets/(?:hero-[a-z]+\.svg|buttons/[a-z-]+\.png|logos/[a-z]+\.png))"', v, text)
+
+def see_all(n, lab):
+    """shields.io for-the-badge button: dark 'See all N' on the left, light '<kind> ->' on the right."""
+    from urllib.parse import quote
+    esc = lambda x: quote(x.replace('-', '--').replace('_', '__').replace(' ', '_'), safe='_')
+    return f'https://img.shields.io/badge/{esc(f"See all {n}")}-{esc(lab + " →")}-f3f3f1?style=for-the-badge&labelColor=0a0a0a'
 
 def outputs():
     D = load_all()
