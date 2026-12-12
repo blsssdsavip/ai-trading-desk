@@ -21,7 +21,7 @@
 <a href="https://x.com/intent/follow?screen_name=savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/follow-dark.png"><img alt="Follow @savipww on X" src="assets/buttons/follow-light.png" height="48"></picture></a>&nbsp;
 <a href="{{FOMO}}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/trade-dark.png"><img alt="Trade here on Fomo" src="assets/buttons/trade-light.png" height="48"></picture></a>&nbsp;
 <a href="{{POLY}}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/predict-dark.png"><img alt="Predict here on Polymarket" src="assets/buttons/predict-light.png" height="48"></picture></a>&nbsp;
-<a href="https://grokbots.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/site-dark.png"><img alt="grokbots.trade" src="assets/buttons/site-light.png" height="48"></picture></a>&nbsp;
+<a href="https://grokbots.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/site-dark.png"><img alt="grokbots.trade" src="assets/buttons/site-light.png" height="48"></picture></a>&nbsp;<a href="https://aidesk.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/desk-dark.png"><img alt="aidesk.trade" src="assets/buttons/desk-light.png" height="48"></picture></a>&nbsp;
 <a href="https://t.me/+GrPfolvACZg2OTMy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/telegram-dark.png"><img alt="Telegram" src="assets/buttons/telegram-light.png" height="48"></picture></a>
 
 **[[[I:grokbots]] Grok Bots](grok-bots/README.md)** &nbsp;·&nbsp;
@@ -32,7 +32,7 @@
 **[[[I:quick]] 10-minute desk](checklists/desk-in-10-minutes.md)** &nbsp;·&nbsp;
 **[[[I:guides]] Guides](guides/README.md)** &nbsp;·&nbsp;
 **[[[I:graveyard]] Graveyard](graveyard.md)** &nbsp;·&nbsp;
-**[[[I:layers]] Desk on the site](https://grokbots.trade/desk)**
+**[[[I:layers]] Desk on aidesk.trade](https://aidesk.trade)**
 
 <sub>Star it so you can find it again. New bots and tools land here as they are checked, posted first on <a href="https://x.com/savipww">@savipww</a>.</sub>
 
@@ -59,7 +59,7 @@ Everything people sell as a "trading desk" in paid groups, laid out in the open:
 
 <sub>Opens a chat with the prompt filled in. It asks you 3 questions and picks your starter desk from this repo.</sub>
 
-[[I:layers]] **The whole desk on one page:** tools by category, every prompt with a Copy button, checklists and levels at [grokbots.trade/desk](https://grokbots.trade/desk).
+[[I:layers]] **The whole desk on one page:** tools by category, every prompt with a Copy button, checklists and levels at [aidesk.trade](https://aidesk.trade).
 
 ---
 
@@ -186,7 +186,7 @@ Code MIT, written content and data CC BY 4.0. Bot names, descriptions and faces 
 <a href="https://x.com/intent/follow?screen_name=savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/follow-dark.png"><img alt="Follow @savipww on X" src="assets/buttons/follow-light.png" height="48"></picture></a>&nbsp;
 <a href="{{FOMO}}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/trade-dark.png"><img alt="Trade here on Fomo" src="assets/buttons/trade-light.png" height="48"></picture></a>&nbsp;
 <a href="{{POLY}}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/predict-dark.png"><img alt="Predict here on Polymarket" src="assets/buttons/predict-light.png" height="48"></picture></a>&nbsp;
-<a href="https://grokbots.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/site-dark.png"><img alt="grokbots.trade" src="assets/buttons/site-light.png" height="48"></picture></a>&nbsp;
+<a href="https://grokbots.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/site-dark.png"><img alt="grokbots.trade" src="assets/buttons/site-light.png" height="48"></picture></a>&nbsp;<a href="https://aidesk.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/desk-dark.png"><img alt="aidesk.trade" src="assets/buttons/desk-light.png" height="48"></picture></a>&nbsp;
 <a href="https://t.me/+GrPfolvACZg2OTMy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/telegram-dark.png"><img alt="Telegram" src="assets/buttons/telegram-light.png" height="48"></picture></a>
 
 <sub>Made by <a href="https://x.com/savipww">@savipww</a> · <a href="https://grokbots.trade">grokbots.trade</a> · Last verified {{CHECKED}} · Not affiliated with xAI, Anthropic, OpenAI, Google or any project listed</sub>

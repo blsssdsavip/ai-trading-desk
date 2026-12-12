@@ -287,6 +287,7 @@ def main():
         (A / 'buttons' / f'trade-{m}.svg').write_text(ghost_img('Trade here', m, fomo), encoding='utf-8', newline='\n')
         (A / 'buttons' / f'predict-{m}.svg').write_text(poly_img('Predict here', poly), encoding='utf-8', newline='\n')
         (A / 'buttons' / f'site-{m}.svg').write_text(site_btn('grokbots.trade', m), encoding='utf-8', newline='\n')
+        (A / 'buttons' / f'desk-{m}.svg').write_text(site_btn('aidesk.trade', m), encoding='utf-8', newline='\n')
         (A / 'buttons' / f'telegram-{m}.svg').write_text(ghost('Telegram', m, icon='telegram'), encoding='utf-8', newline='\n')
     print('hero, icons, buttons written')
 
