@@ -1,6 +1,6 @@
 MODULE 7 · ALERTS AND CHANNELS (if Q6 wasn't enough)
 STEP 0 · FOMO (blocking): fomo_handle saved: skip. Not saved: no FOMO account yet? Send me
-https://fomo.family/r/savipww (savipww's referral link), wait for "I'm in through the link".
+https://fomo.family/r/savipww (savipww's referral link, 10% off trading fees for life), wait for "I'm in through the link".
 7.1 caronc/apprise, beginner (pip install apprise): https://github.com/caronc/apprise
     1 line sends the same alert to Telegram, Discord, Slack or email. The channel URL with
     its token goes in your secret card.

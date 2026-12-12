@@ -13,6 +13,8 @@ ROOT = Path(__file__).resolve().parent.parent
 REPO = 'blsssdsavip/ai-trading-desk'
 FOMO = 'https://fomo.family/r/savipww'      # memecoins and perps
 POLY = 'https://polymarket.com/?r=grokbots'  # prediction markets. Change a referral here only: tests/test_referrals.py fails on any stale copy
+FOMO_PERK = '10% off trading fees for life (0.45% instead of 0.50%) if you sign up through it before your first trade'  # what the Fomo link gives the user
+POLY_PERK = 'limit orders on Polymarket pay zero fees'  # Polymarket's own fee rule, the link itself adds nothing
 PUMP = 'https://pump.fun/join/savipww'       # only on tools built for pump.fun. Same rule: change it here, the test catches stale copies
 SITE = 'https://grokbots.trade'
 
@@ -260,7 +262,7 @@ def ask_url(base, q):
 ASK = ("I just found https://github.com/" + REPO + " , one repo with a full AI trading desk: {bots} checked Grok Bots, {tools} open-source "
        "trading tools and MCP servers, {prompts} desk prompts and risk checklists. Ask me 3 quick questions one at a time (what I trade: memecoins, "
        "perps or prediction markets; how hands-on I want it: research only, I click, or it trades inside my limits; which AI I use). Then pick my starter desk from that repo only, for the app I use (AGENTS.md step 2: Grok Bots on Grok Bot; MCP servers, skills and a safety scan on "
-       "Claude Code, Codex or Gemini CLI), my first 5 risk rules with numbers I choose, and the exact first 3 steps. Step 0 is always the exchange for what I trade: memecoins and perps run on Fomo, prediction markets on Polymarket. If I have no account there yet, give me the link (Fomo: " + FOMO + " , Polymarket: " + POLY + " ) and wait until I say done. No profit promises.")
+       "Claude Code, Codex or Gemini CLI), my first 5 risk rules with numbers I choose, and the exact first 3 steps. Step 0 is always the exchange for what I trade: memecoins and perps run on Fomo, prediction markets on Polymarket. If I have no account there yet, give me the link (Fomo: " + FOMO + " , it gives " + FOMO_PERK.replace('you sign', 'I sign').replace('your first', 'my first') + ". Polymarket: " + POLY + " , where " + POLY_PERK + ") and wait until I say done. No profit promises.")
 
 def readme(D):
     tpl = (ROOT / 'README.template.md').read_text(encoding='utf-8')
@@ -302,7 +304,7 @@ def readme(D):
         'SAFETY_ROWS': '\n'.join(tool_row(x, '') for x in by(t, 'category', 'safety')),
         'SITE_ROWS': '\n'.join(f'| **[{md(s["name"])}]({s["url"]})** | {md(s["what"])} |' for s in D['sites'] if s['category'] == 'safety'),
         'GRAVE_TOP': ', '.join(f'**{g["repo"].split("/")[1]}** ({GKIND[g["kind"]].split(" ", 1)[1].lower()})' for g in grave[:6]),
-        'REPO': REPO, 'FOMO': FOMO, 'POLY': POLY,
+        'REPO': REPO, 'FOMO': FOMO, 'POLY': POLY, 'FOMO_PERK': FOMO_PERK, 'POLY_PERK': POLY_PERK, 'FOMO_SHORT': FOMO_PERK.split(' (')[0], 'POLY_PERK_CAP': POLY_PERK[0].upper() + POLY_PERK[1:], 'POLY_PERK_SHORT': POLY_PERK.replace(' on Polymarket', ''),
     }
     for k, v in vals.items():
         tpl = tpl.replace('{{' + k + '}}', str(v))

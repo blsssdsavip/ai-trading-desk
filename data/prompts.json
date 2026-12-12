@@ -5,7 +5,7 @@
    "group": "master",
    "title": "Master prompt, part 1 of 21",
    "file": "prompts/master/part-01.txt",
-   "chars": 6936,
+   "chars": 7040,
    "about": "Your answers pick everything: beginner, trader or pro path, signals, semi-auto or auto, perps, memes or both, a preset or your own strategy, and where it messages you (its chat, Slack, Telegram or Discord). Change any of it later with 1 command.",
    "author": "savipww"
   },
@@ -194,7 +194,7 @@
    "group": "lessons",
    "title": "Read the Fomo perps screen",
    "file": "prompts/lessons/lesson-01-read-the-fomo-perps-screen.txt",
-   "chars": 2218,
+   "chars": 2261,
    "about": "Every screen on the FOMO perps page, what each number means, then 4 questions.",
    "author": "savipww"
   },
@@ -329,7 +329,7 @@
    "group": "modules",
    "title": "Menu",
    "file": "prompts/modules/menu.txt",
-   "chars": 2748,
+   "chars": 2791,
    "about": "Paste this first. It lists the shelves and installs nothing until you pick.",
    "author": "savipww"
   },
@@ -338,7 +338,7 @@
    "group": "modules",
    "title": "Memecoin tracking (only with memes on)",
    "file": "prompts/modules/module-1-memecoin-tracking.txt",
-   "chars": 1568,
+   "chars": 1599,
    "about": "New pools, wallets and smart money for the meme agent.",
    "author": "savipww"
   },
@@ -347,7 +347,7 @@
    "group": "modules",
    "title": "Token safety (only with memes on)",
    "file": "prompts/modules/module-2-token-safety.txt",
-   "chars": 1184,
+   "chars": 1215,
    "about": "Extra rug checks on every coin before a buy.",
    "author": "savipww"
   },
@@ -356,7 +356,7 @@
    "group": "modules",
    "title": "Backtest and tear sheet",
    "file": "prompts/modules/module-3-backtest-and-tear-sheet.txt",
-   "chars": 1882,
+   "chars": 1913,
    "about": "Backtests and a tear sheet of your own journal.",
    "author": "savipww"
   },
@@ -365,7 +365,7 @@
    "group": "modules",
    "title": "Analyst agents (need an llm key of mine and any data key its readme names, each",
    "file": "prompts/modules/module-4-analyst-agents.txt",
-   "chars": 1955,
+   "chars": 1986,
    "about": "LLM analyst teams that write a verdict next to the desk's own numbers.",
    "author": "savipww"
   },
@@ -374,7 +374,7 @@
    "group": "modules",
    "title": "Perps data",
    "file": "prompts/modules/module-5-perps-data.txt",
-   "chars": 1409,
+   "chars": 1440,
    "about": "Funding, open interest and liquidations from the big venues.",
    "author": "savipww"
   },
@@ -383,7 +383,7 @@
    "group": "modules",
    "title": "News and sentiment",
    "file": "prompts/modules/module-6-news-and-sentiment.txt",
-   "chars": 1067,
+   "chars": 1098,
    "about": "Cleaner headlines, real publish times, a mood number.",
    "author": "savipww"
   },
@@ -392,7 +392,7 @@
    "group": "modules",
    "title": "Alerts and channels (if q6 wasn't enough)",
    "file": "prompts/modules/module-7-alerts-and-channels.txt",
-   "chars": 1315,
+   "chars": 1346,
    "about": "Alerts on any channel you use.",
    "author": "savipww"
   }

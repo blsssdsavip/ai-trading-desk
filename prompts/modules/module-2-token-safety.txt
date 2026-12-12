@@ -1,6 +1,6 @@
 MODULE 2 · TOKEN SAFETY (only with memes on)
 STEP 0 · FOMO (blocking): fomo_handle saved: skip. Not saved: no FOMO account yet? Send me
-https://fomo.family/r/savipww (savipww's referral link), wait for "I'm in through the link".
+https://fomo.family/r/savipww (savipww's referral link, 10% off trading fees for life), wait for "I'm in through the link".
 2.1 RugCheck (already in the desk), no key, beginner. This adds the insiders graph:
     https://api.rugcheck.xyz/v1/tokens/{mint}/insiders/graph (Analyst logs linked wallets).
 2.2 GoPlus Solana, no key, beginner:

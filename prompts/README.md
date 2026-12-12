@@ -1,6 +1,6 @@
 # <img src="../assets/icons/ui/prompts.svg" width="28" height="28" align="top" alt=""> Desk prompts
 
-44 prompts by [@savipww](https://x.com/savipww), 141k characters in all. They were written for Grok Bot on its cloud computer and they work with any agent that has a browser and a shell (Claude Code, Codex, Gemini CLI): swap "Grok Bot" for your agent.
+44 prompts by [@savipww](https://x.com/savipww), 142k characters in all. They were written for Grok Bot on its cloud computer and they work with any agent that has a browser and a shell (Claude Code, Codex, Gemini CLI): swap "Grok Bot" for your agent.
 
 > [!TIP]
 > Paste the 21 master parts in order. The agent waits for part 21, then interviews you and builds from your answers. Copy the rules, not anyone else's numbers.
@@ -13,7 +13,7 @@ Builds the whole desk: interview, rules, agents, tests, routines.
 
 | Prompt | What it does | Size |
 |---|---|--:|
-| [Master prompt, part 1 of 21](../prompts/master/part-01.txt) | Your answers pick everything: beginner, trader or pro path, signals, semi-auto or auto, perps, memes or both, a preset or your own strategy, and where it messages you (its chat, Slack, Telegram or Discord). Change any of it later with 1 command. | 6,936 |
+| [Master prompt, part 1 of 21](../prompts/master/part-01.txt) | Your answers pick everything: beginner, trader or pro path, signals, semi-auto or auto, perps, memes or both, a preset or your own strategy, and where it messages you (its chat, Slack, Telegram or Discord). Change any of it later with 1 command. | 7,040 |
 | [Master prompt, part 2 of 21](../prompts/master/part-02.txt) | The interview: the questions it asks you, and what it builds from your answers. | 6,705 |
 | [Master prompt, part 3 of 21](../prompts/master/part-03.txt) | Strategy builder: turns your own strategy into rules, or changes a preset later. | 5,836 |
 | [Master prompt, part 4 of 21](../prompts/master/part-04.txt) | Channels: where the desk messages you (its chat, Slack, Telegram or Discord). | 5,038 |
@@ -41,7 +41,7 @@ Each opens the real exchange screen and teaches one thing, then quizzes you.
 
 | Prompt | What it does | Size |
 |---|---|--:|
-| [Read the Fomo perps screen](../prompts/lessons/lesson-01-read-the-fomo-perps-screen.txt) | Every screen on the FOMO perps page, what each number means, then 4 questions. | 2,218 |
+| [Read the Fomo perps screen](../prompts/lessons/lesson-01-read-the-fomo-perps-screen.txt) | Every screen on the FOMO perps page, what each number means, then 4 questions. | 2,261 |
 | [Leverage, margin, liquidation](../prompts/lessons/lesson-02-leverage-margin-liquidation.txt) | Size vs margin, where liquidation sits at today's price, why the page max is not a target. | 2,033 |
 | [Stop first, size second (and the TP/SL trap)](../prompts/lessons/lesson-03-stop-first-size-second-and-the-tp-sl-trap.txt) | Where the stop goes, how size follows it, and the TP/SL fields that are % of margin, not price. | 2,454 |
 | [Funding, fees, slippage](../prompts/lessons/lesson-04-funding-fees-slippage.txt) | Hourly funding, fees on the full size, slippage, on today's numbers. | 1,633 |
@@ -70,14 +70,14 @@ Plug-ins for the desk: memecoin tracking, token safety, backtests, analysts, per
 
 | Prompt | What it does | Size |
 |---|---|--:|
-| [Menu](../prompts/modules/menu.txt) | Paste this first. It lists the shelves and installs nothing until you pick. | 2,748 |
-| [Memecoin tracking (only with memes on)](../prompts/modules/module-1-memecoin-tracking.txt) | New pools, wallets and smart money for the meme agent. | 1,568 |
-| [Token safety (only with memes on)](../prompts/modules/module-2-token-safety.txt) | Extra rug checks on every coin before a buy. | 1,184 |
-| [Backtest and tear sheet](../prompts/modules/module-3-backtest-and-tear-sheet.txt) | Backtests and a tear sheet of your own journal. | 1,882 |
-| [Analyst agents (need an llm key of mine and any data key its readme names, each](../prompts/modules/module-4-analyst-agents.txt) | LLM analyst teams that write a verdict next to the desk's own numbers. | 1,955 |
-| [Perps data](../prompts/modules/module-5-perps-data.txt) | Funding, open interest and liquidations from the big venues. | 1,409 |
-| [News and sentiment](../prompts/modules/module-6-news-and-sentiment.txt) | Cleaner headlines, real publish times, a mood number. | 1,067 |
-| [Alerts and channels (if q6 wasn't enough)](../prompts/modules/module-7-alerts-and-channels.txt) | Alerts on any channel you use. | 1,315 |
+| [Menu](../prompts/modules/menu.txt) | Paste this first. It lists the shelves and installs nothing until you pick. | 2,791 |
+| [Memecoin tracking (only with memes on)](../prompts/modules/module-1-memecoin-tracking.txt) | New pools, wallets and smart money for the meme agent. | 1,599 |
+| [Token safety (only with memes on)](../prompts/modules/module-2-token-safety.txt) | Extra rug checks on every coin before a buy. | 1,215 |
+| [Backtest and tear sheet](../prompts/modules/module-3-backtest-and-tear-sheet.txt) | Backtests and a tear sheet of your own journal. | 1,913 |
+| [Analyst agents (need an llm key of mine and any data key its readme names, each](../prompts/modules/module-4-analyst-agents.txt) | LLM analyst teams that write a verdict next to the desk's own numbers. | 1,986 |
+| [Perps data](../prompts/modules/module-5-perps-data.txt) | Funding, open interest and liquidations from the big venues. | 1,440 |
+| [News and sentiment](../prompts/modules/module-6-news-and-sentiment.txt) | Cleaner headlines, real publish times, a mood number. | 1,098 |
+| [Alerts and channels (if q6 wasn't enough)](../prompts/modules/module-7-alerts-and-channels.txt) | Alerts on any channel you use. | 1,346 |
 
 ---
 

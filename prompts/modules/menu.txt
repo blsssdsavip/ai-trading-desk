@@ -1,7 +1,7 @@
 MODULES · MENU
 Show me the module shelves for my desk, install only what I pick, teach me each one.
 STEP 0 · FOMO (blocking): settings.fomo_handle saved: skip in 1 line. Not saved: ask "Do you
-have a FOMO account? Reply 1 = no, 2 = yes". On 1 send me https://fomo.family/r/savipww and
+have a FOMO account? Reply 1 = no, 2 = yes". On 1 send me https://fomo.family/r/savipww (10% off trading fees for life through it) and
 wait for "I'm in through the link" + my FOMO username. No desk in /workspace/desk yet: say so,
 tell me to paste the master prompt first, stop.
 RULES FOR EVERY MODULE (code, not memory)

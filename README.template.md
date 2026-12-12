@@ -24,6 +24,8 @@
 <a href="https://grokbots.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/site-dark.png"><img alt="grokbots.trade" src="assets/buttons/site-light.png" height="48"></picture></a>&nbsp;<a href="https://aidesk.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/desk-dark.png"><img alt="aidesk.trade" src="assets/buttons/desk-light.png" height="48"></picture></a>&nbsp;
 <a href="https://t.me/+GrPfolvACZg2OTMy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/telegram-dark.png"><img alt="Telegram" src="assets/buttons/telegram-light.png" height="48"></picture></a>
 
+<sub>Fomo through the Trade here link: {{FOMO_PERK}}. {{POLY_PERK_CAP}}.</sub>
+
 **[[[I:grokbots]] Grok Bots](grok-bots/README.md)** &nbsp;·&nbsp;
 **[[[I:tools]] Tools](tools/README.md)** &nbsp;·&nbsp;
 **[[[I:prompts]] Prompts](prompts/README.md)** &nbsp;·&nbsp;
@@ -89,7 +91,7 @@ Everything people sell as a "trading desk" in paid groups, laid out in the open:
 | [[I:engine]] **Engine** | Open bots and agent desks that run your rules 24/7 | [Bots](tools/README.md#open-trading-bots) · [Agents](tools/README.md#ai-agent-desks) |
 | [[I:playbook]] **Playbook** | Prompts that interview you, build, test and report | [Prompts](prompts/README.md) |
 | [[I:brakes]] **Brakes** | Risk rules, kill switch, scam checks | [Checklists](checklists/README.md) |
-| [[I:venue]] **Venue** | Where the orders go. Memecoins and perps: <img src="assets/logos/fomo.png" width="20" height="20" align="top" alt=""> Fomo, where savipww trades. Prediction markets: <img src="assets/logos/polymarket.png" width="20" height="20" align="top" alt=""> Polymarket | [Trade here]({{FOMO}}) · [Predict here]({{POLY}}) |
+| [[I:venue]] **Venue** | Where the orders go. Memecoins and perps: <img src="assets/logos/fomo.png" width="20" height="20" align="top" alt=""> Fomo, where savipww trades ({{FOMO_SHORT}} through the link). Prediction markets: <img src="assets/logos/polymarket.png" width="20" height="20" align="top" alt=""> Polymarket, where {{POLY_PERK_SHORT}} | [Trade here]({{FOMO}}) · [Predict here]({{POLY}}) |
 
 ### [[I:compare]] How this compares
 
