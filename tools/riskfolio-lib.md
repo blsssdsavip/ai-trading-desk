@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [dcajasn/Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib) |
-| Stars | 4,661 (on 2026-12-12) |
+| Stars | 4,663 (on 2026-12-13) |
 | Last code push | 2026-11-04 |
 | License | BSD-3-Clause |
 | Built with | C++ |

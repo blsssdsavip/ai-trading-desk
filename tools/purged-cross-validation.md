@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [eslazarev/purged-cross-validation](https://github.com/eslazarev/purged-cross-validation) |
-| Stars | 64 (on 2026-12-12) |
+| Stars | 65 (on 2026-12-13) |
 | Last code push | 2026-12-05 |
 | License | MIT |
 | Built with | Python |

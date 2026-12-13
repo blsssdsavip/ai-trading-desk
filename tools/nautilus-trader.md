@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader) |
-| Stars | 32,218 (on 2026-12-12) |
-| Last code push | 2026-12-12 |
+| Stars | 32,263 (on 2026-12-13) |
+| Last code push | 2026-12-13 |
 | License | LGPL-3.0 |
 | Built with | Rust + Python |
 

@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [tradoor-terminal/tradoor](https://github.com/tradoor-terminal/tradoor) |
-| Stars | 531 (on 2026-12-12) |
-| Last code push | 2026-12-12 |
+| Stars | 536 (on 2026-12-13) |
+| Last code push | 2026-12-13 |
 | License | AGPL-3.0 |
 | Built with | Rust |
 

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [jackson-cmd/risk-aware-trading-agents](https://github.com/jackson-cmd/risk-aware-trading-agents) |
-| Stars | 550 (on 2026-12-12) |
+| Stars | 552 (on 2026-12-13) |
 | Last code push | 2026-12-04 |
 | License | MIT |
 | Built with | Python |

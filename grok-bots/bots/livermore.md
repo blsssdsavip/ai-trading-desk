@@ -10,7 +10,7 @@
 |---|---|
 | Made by | Screaming Chicken |
 | Category | [Chart setups](../signals.md) |
-| Link checked | 2026-12-12 |
+| Link checked | 2026-12-13 |
 
 [![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/CB02Bgg8ZEI1fT9H2GJtM) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/livermore)
 

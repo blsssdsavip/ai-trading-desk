@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [rpcpool/yellowstone-grpc](https://github.com/rpcpool/yellowstone-grpc) |
-| Stars | 1,029 (on 2026-12-12) |
+| Stars | 1,028 (on 2026-12-13) |
 | Last code push | 2026-12-11 |
 | License | AGPL-3.0 |
 | Built with | Rust |

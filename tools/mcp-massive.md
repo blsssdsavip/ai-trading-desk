@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [massive-com/mcp_massive](https://github.com/massive-com/mcp_massive) |
-| Stars | 404 (on 2026-12-12) |
+| Stars | 404 (on 2026-12-13) |
 | Last code push | 2026-11-20 |
 | License | MIT |
 | Built with | Python |

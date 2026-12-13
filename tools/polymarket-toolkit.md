@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [runesleo/polymarket-toolkit](https://github.com/runesleo/polymarket-toolkit) |
-| Stars | 204 (on 2026-12-12) |
+| Stars | 204 (on 2026-12-13) |
 | Last code push | 2026-11-18 |
 | License | MIT |
 | Built with | TypeScript |

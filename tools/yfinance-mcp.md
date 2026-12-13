@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [narumiruna/yfinance-mcp](https://github.com/narumiruna/yfinance-mcp) |
-| Stars | 214 (on 2026-12-12) |
+| Stars | 214 (on 2026-12-13) |
 | Last code push | 2026-12-06 |
 | License | MIT |
 | Built with | Python |

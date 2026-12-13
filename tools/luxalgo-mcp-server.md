@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [LuxAlgo/luxalgo-mcp-server](https://github.com/LuxAlgo/luxalgo-mcp-server) |
-| Stars | 133 (on 2026-12-12) |
+| Stars | 134 (on 2026-12-13) |
 | Last code push | 2026-11-19 |
 | License | MIT |
 | Built with | TypeScript |

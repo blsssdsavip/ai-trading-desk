@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [elizaOS/eliza](https://github.com/elizaOS/eliza) |
-| Stars | 19,979 (on 2026-12-12) |
-| Last code push | 2026-12-12 |
+| Stars | 19,982 (on 2026-12-13) |
+| Last code push | 2026-12-13 |
 | License | MIT |
 | Built with | TypeScript |
 

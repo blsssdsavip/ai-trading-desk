@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [agent-next/polymarket-paper-trader](https://github.com/agent-next/polymarket-paper-trader) |
-| Stars | 510 (on 2026-12-12) |
+| Stars | 512 (on 2026-12-13) |
 | Last code push | 2026-12-01 |
 | License | MIT |
 | Built with | Python |

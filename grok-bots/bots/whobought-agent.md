@@ -10,7 +10,7 @@
 |---|---|
 | Made by | feels_good_man ss |
 | Category | [Memecoins and on-chain](../meme.md) |
-| Link checked | 2026-12-12 |
+| Link checked | 2026-12-13 |
 
 [![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/hXcLFYI8KfsU8r18uK-ey) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/whobought-agent)
 

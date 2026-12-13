@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [chrisleekr/binance-trading-bot](https://github.com/chrisleekr/binance-trading-bot) |
-| Stars | 5,639 (on 2026-12-12) |
-| Last code push | 2026-12-11 |
+| Stars | 5,639 (on 2026-12-13) |
+| Last code push | 2026-12-13 |
 | License | Apache-2.0 |
 | Built with | TypeScript |
 

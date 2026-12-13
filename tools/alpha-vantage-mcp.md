@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [alphavantage/alpha_vantage_mcp](https://github.com/alphavantage/alpha_vantage_mcp) |
-| Stars | 231 (on 2026-12-12) |
+| Stars | 231 (on 2026-12-13) |
 | Last code push | 2026-12-02 |
 | License | MIT |
 | Built with | Python |

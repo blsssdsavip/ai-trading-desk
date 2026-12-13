@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [duneanalytics/skills](https://github.com/duneanalytics/skills) |
-| Stars | 58 (on 2026-12-12) |
+| Stars | 58 (on 2026-12-13) |
 | Last code push | 2026-11-30 |
 | License | MIT |
 | Built with | Markdown |

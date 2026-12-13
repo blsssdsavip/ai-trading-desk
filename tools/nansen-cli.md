@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [nansen-ai/nansen-cli](https://github.com/nansen-ai/nansen-cli) |
-| Stars | 153 (on 2026-12-12) |
+| Stars | 153 (on 2026-12-13) |
 | Last code push | 2026-12-10 |
 | License | MIT |
 | Built with | JavaScript |

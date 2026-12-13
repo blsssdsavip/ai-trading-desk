@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [duneanalytics/dune-client](https://github.com/duneanalytics/dune-client) |
-| Stars | 141 (on 2026-12-12) |
+| Stars | 141 (on 2026-12-13) |
 | Last code push | 2026-12-01 |
 | License | Apache-2.0 |
 | Built with | Python |

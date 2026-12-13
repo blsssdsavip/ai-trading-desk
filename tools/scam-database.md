@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [scamsniffer/scam-database](https://github.com/scamsniffer/scam-database) |
-| Stars | 274 (on 2026-12-12) |
-| Last code push | 2026-12-12 |
+| Stars | 274 (on 2026-12-13) |
+| Last code push | 2026-12-13 |
 | License | GPL-3.0 |
 | Built with | Markdown |
 

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [jordantete/grid_trading_bot](https://github.com/jordantete/grid_trading_bot) |
-| Stars | 155 (on 2026-12-12) |
+| Stars | 155 (on 2026-12-13) |
 | Last code push | 2026-12-09 |
 | License | MIT |
 | Built with | Python |

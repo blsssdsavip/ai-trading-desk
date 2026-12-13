@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [man-group/ArcticDB](https://github.com/man-group/ArcticDB) |
-| Stars | 2,936 (on 2026-12-12) |
-| Last code push | 2026-12-12 |
+| Stars | 2,962 (on 2026-12-13) |
+| Last code push | 2026-12-13 |
 | License | NOASSERTION |
 | Built with | C++ |
 

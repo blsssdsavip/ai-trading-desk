@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [paperswithbacktest/pwb-toolbox](https://github.com/paperswithbacktest/pwb-toolbox) |
-| Stars | 86 (on 2026-12-12) |
-| Last code push | 2026-12-11 |
+| Stars | 86 (on 2026-12-13) |
+| Last code push | 2026-12-13 |
 | License | Apache-2.0 |
 | Built with | Python |
 

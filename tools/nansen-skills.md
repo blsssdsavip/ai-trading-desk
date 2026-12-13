@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [nansen-ai/nansen-skills](https://github.com/nansen-ai/nansen-skills) |
-| Stars | 11 (on 2026-12-12) |
+| Stars | 11 (on 2026-12-13) |
 | Last code push | 2026-11-13 |
 | License | MIT |
 | Built with | Markdown |

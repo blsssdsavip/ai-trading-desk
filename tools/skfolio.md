@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [skfolio/skfolio](https://github.com/skfolio/skfolio) |
-| Stars | 2,756 (on 2026-12-12) |
-| Last code push | 2026-12-11 |
+| Stars | 2,761 (on 2026-12-13) |
+| Last code push | 2026-12-12 |
 | License | BSD-3-Clause |
 | Built with | Python |
 

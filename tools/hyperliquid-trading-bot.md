@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [chainstacklabs/hyperliquid-trading-bot](https://github.com/chainstacklabs/hyperliquid-trading-bot) |
-| Stars | 88 (on 2026-12-12) |
+| Stars | 89 (on 2026-12-13) |
 | Last code push | 2026-12-11 |
 | License | Apache-2.0 |
 | Built with | Python |

@@ -10,7 +10,7 @@
 |---|---|
 | Made by | Grace Clarke |
 | Category | [News and sentiment](../news.md) |
-| Link checked | 2026-12-12 |
+| Link checked | 2026-12-13 |
 
 [![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/O3Egi46yuoheU_7h1pSt-) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/the-morning-light-newspaper)
 

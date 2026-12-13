@@ -1,6 +1,6 @@
 # <img src="../assets/icons/risk.svg" width="28" height="28" align="top" alt=""> Risk and journals
 
-29 Grok Bots. [All categories](README.md) · [grokbots.trade](https://grokbots.trade)
+28 Grok Bots. [All categories](README.md) · [grokbots.trade](https://grokbots.trade)
 
 | Bot | How it trades | What it does | |
 |---|---|---|:-:|
@@ -31,7 +31,6 @@
 | <img src="../assets/faces/trading-coach.svg" width="28" height="28" align="left" alt="">**[Trading Coach](bots/trading-coach.md)**<br><sub>by Dayron Caveda</sub> | <img src="../assets/icons/mode-research.svg" width="10" height="10" alt="">&nbsp;Research&nbsp;only | An evidence-first coach for momentum day traders. It turns your broker statement, session recordings, and notes into a 7-part... | [**Add**](https://x.ai/bot/Gktb--JKwBVtPuZo5vcvM) |
 | <img src="../assets/faces/trading-journal.svg" width="28" height="28" align="left" alt="">**[Trading Journal](bots/trading-journal.md)**<br><sub>by Hoem Crypto</sub> | <img src="../assets/icons/mode-research.svg" width="10" height="10" alt="">&nbsp;Research&nbsp;only | An evidence-based trading journal and plan coach for people who already trade. Log ideas, fills and exits by chat, voice, CSV or... | [**Add**](https://x.ai/bot/6rORf8SNvR8Sl1hl3THjO) |
 | <img src="../assets/faces/voo-exposure-bot.svg" width="28" height="28" align="left" alt="">**[VOO Exposure Bot](bots/voo-exposure-bot.md)**<br><sub>by Jonathan</sub> | <img src="../assets/icons/mode-research.svg" width="10" height="10" alt="">&nbsp;Research&nbsp;only | A calm investing assistant that shows your true exposure each week: your own stock holdings plus your slice of each company... | [**Add**](https://x.ai/bot/sU8Eggh8ItM7Xck-i_35U) |
-| <img src="../assets/faces/wheel.svg" width="28" height="28" align="left" alt="">**[Wheel](bots/wheel.md)**<br><sub>by AdamDesigns</sub> | <img src="../assets/icons/mode-research.svg" width="10" height="10" alt="">&nbsp;Research&nbsp;only | I explain the options wheel on the tickers you are learning with: cash-secured puts, assignment, covered calls, and the risks of... | [**Add**](https://x.ai/bot/gYGBJfA00h9gX1NzTpjx6) |
 | <img src="../assets/faces/yieldsentinel-a2h.svg" width="28" height="28" align="left" alt="">**[YieldSentinel A2H](bots/yieldsentinel-a2h.md)**<br><sub>by MyEnsNames.eth</sub> | <img src="../assets/icons/mode-research.svg" width="10" height="10" alt="">&nbsp;Research&nbsp;only | Research checker, not a wallet. Policy check on one position. Research only. yieldsentinel.eth / Base 63771. | [**Add**](https://x.ai/bot/RFXogCwTbb2mUODW6rfVe) |
 
 ---

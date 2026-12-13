@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [donewiththedollar/directionalscalper](https://github.com/donewiththedollar/directionalscalper) |
-| Stars | 219 (on 2026-12-12) |
+| Stars | 219 (on 2026-12-13) |
 | Last code push | 2026-10-24 |
 | License | MIT |
 | Built with | Python |

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [fabston/TradingView-Webhook-Bot](https://github.com/fabston/TradingView-Webhook-Bot) |
-| Stars | 1,925 (on 2026-12-12) |
+| Stars | 1,926 (on 2026-12-13) |
 | Last code push | 2026-12-01 |
 | License | MIT |
 | Built with | Python |

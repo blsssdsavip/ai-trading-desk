@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [qrak/LLM_trader](https://github.com/qrak/LLM_trader) |
-| Stars | 143 (on 2026-12-12) |
+| Stars | 143 (on 2026-12-13) |
 | Last code push | 2026-12-10 |
 | License | MIT |
 | Built with | Python |

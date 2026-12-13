@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11",
+ "checked": "2026-12-13",
  "entries": [
   {
    "repo": "Polymarket/agents",
@@ -9,7 +9,7 @@
    "stars": 3818,
    "pushed": "2024-11-05",
    "archived": true,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "Polymarket/py-clob-client",
@@ -19,17 +19,17 @@
    "stars": 1227,
    "pushed": "2026-05-25",
    "archived": true,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "deepentropy/tvscreener",
    "url": "https://github.com/deepentropy/tvscreener",
    "kind": "dead",
    "why": "Discontinued after a legal notice from TradingView. The repo now holds only that notice.",
-   "stars": 0,
+   "stars": 1,
    "pushed": "2026-12-02",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "Niceck/hhxg-top-hhxg-python",
@@ -39,7 +39,7 @@
    "stars": 77,
    "pushed": "2026-11-08",
    "archived": true,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "Polymarket/rs-clob-client",
@@ -49,7 +49,7 @@
    "stars": 677,
    "pushed": "2026-05-11",
    "archived": true,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "goat-sdk/goat",
@@ -59,7 +59,7 @@
    "stars": 1017,
    "pushed": "2026-07-02",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "hummingbot/mcp",
@@ -69,7 +69,7 @@
    "stars": 58,
    "pushed": "2026-03-23",
    "archived": true,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "Grok Bot: Mangrove",
@@ -79,27 +79,47 @@
    "stars": null,
    "pushed": null,
    "archived": null,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
+  },
+  {
+   "repo": "Grok Bot: Breaker · Breaking News Watch",
+   "url": "https://x.ai/bot/Cah1qfdUdy6OWxtE1yNol",
+   "kind": "dead",
+   "why": "Removed on x.ai: the bot link returns 404 on 2026-12-13.",
+   "stars": null,
+   "pushed": null,
+   "archived": null,
+   "checked": "2026-12-13"
+  },
+  {
+   "repo": "Grok Bot: Wheel",
+   "url": "https://x.ai/bot/gYGBJfA00h9gX1NzTpjx6",
+   "kind": "dead",
+   "why": "Removed on x.ai: the bot link returns 404 on 2026-12-13.",
+   "stars": null,
+   "pushed": null,
+   "archived": null,
+   "checked": "2026-12-13"
   },
   {
    "repo": "HKUDS/AI-Trader",
    "url": "https://github.com/HKUDS/AI-Trader",
    "kind": "quiet",
    "why": "No code pushed since June 2026 and no license file.",
-   "stars": 23559,
+   "stars": 23580,
    "pushed": "2026-06-11",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "shiyu-coder/Kronos",
    "url": "https://github.com/shiyu-coder/Kronos",
    "kind": "quiet",
    "why": "No code pushed since April 2026. Still a good paper to read, not a dependency to bet on.",
-   "stars": 48761,
+   "stars": 48885,
    "pushed": "2026-04-13",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "sendaifun/solana-agent-kit",
@@ -109,17 +129,17 @@
    "stars": 1785,
    "pushed": "2026-05-14",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "kukapay/crypto-feargreed-mcp",
    "url": "https://github.com/kukapay/crypto-feargreed-mcp",
    "kind": "quiet",
    "why": "Last push May 2025.",
-   "stars": 52,
+   "stars": 53,
    "pushed": "2025-05-10",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "kukapay/whale-tracker-mcp",
@@ -129,57 +149,57 @@
    "stars": 59,
    "pushed": "2025-05-07",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "nkaz001/hftbacktest",
    "url": "https://github.com/nkaz001/hftbacktest",
    "kind": "quiet",
    "why": "Excellent but last push 2025-12-23, outside the 60 day window",
-   "stars": 5217,
+   "stars": 5223,
    "pushed": "2025-12-23",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "pmxt-dev/pmxt",
    "url": "https://github.com/pmxt-dev/pmxt",
    "kind": "quiet",
    "why": "Good CCXT-style prediction market API but last push 2026-09-30, outside 60 days",
-   "stars": 2237,
+   "stars": 2240,
    "pushed": "2026-09-30",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "warproxxx/poly-maker",
    "url": "https://github.com/warproxxx/poly-maker",
    "kind": "quiet",
    "why": "Last push 2026-07-09, stale",
-   "stars": 1549,
+   "stars": 1550,
    "pushed": "2026-07-09",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "warproxxx/poly_data",
    "url": "https://github.com/warproxxx/poly_data",
    "kind": "quiet",
    "why": "Last push 2026-09-08, stale",
-   "stars": 2366,
+   "stars": 2368,
    "pushed": "2026-09-08",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "virattt/dexter",
    "url": "https://github.com/virattt/dexter",
    "kind": "quiet",
    "why": "Last push 2026-09-23, stale",
-   "stars": 28072,
+   "stars": 28082,
    "pushed": "2026-09-23",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "Polymarket/polymarket-cli",
@@ -189,7 +209,7 @@
    "stars": 2925,
    "pushed": "2026-05-26",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "GoPlusSecurity/goplus-mcp",
@@ -199,7 +219,7 @@
    "stars": 7,
    "pushed": "2025-05-29",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "openSVM/dexscreener-mcp-server",
@@ -209,7 +229,17 @@
    "stars": 25,
    "pushed": "2025-01-06",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
+  },
+  {
+   "repo": "jarrodwatts/jev-trader",
+   "url": "https://github.com/jarrodwatts/jev-trader",
+   "kind": "quiet",
+   "why": "Last code push 2026-10-13, 61 days before the 2026-12-13 check: past the 60-day line. Back on the list after its next push.",
+   "stars": 3171,
+   "pushed": "2026-10-13",
+   "archived": false,
+   "checked": "2026-12-13"
   },
   {
    "repo": "OpenBB-finance/OpenBB",
@@ -219,7 +249,7 @@
    "stars": 76271,
    "pushed": "2026-11-29",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
@@ -229,7 +259,7 @@
    "stars": 176,
    "pushed": "2026-12-11",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "gpt-trade-bot/chatgpt-trading-agent",
@@ -239,7 +269,7 @@
    "stars": 26,
    "pushed": "2026-12-04",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "Rudiwahrudi/pump-fun-volume-bump-bot-debelen",
@@ -249,7 +279,7 @@
    "stars": 173,
    "pushed": "2026-12-11",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "iyasminaktar64-a11y/pump-fun-volume-bump-bot-2026",
@@ -259,7 +289,7 @@
    "stars": 109,
    "pushed": "2026-12-11",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "taarunyadav/pump-fun-volume-bump-bot-fakaven",
@@ -269,7 +299,7 @@
    "stars": 109,
    "pushed": "2026-12-11",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "samrasmail681-sys/solana-pump-fun-sniper-bot",
@@ -279,7 +309,7 @@
    "stars": 164,
    "pushed": "2026-12-11",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "ChainSoundStrike/PumpFun-Sniper-Windows",
@@ -289,7 +319,7 @@
    "stars": 81,
    "pushed": "2026-12-09",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "Semiwave03/hyperliquid-perp-market-maker-bot-detaron",
@@ -299,7 +329,7 @@
    "stars": 108,
    "pushed": "2026-12-11",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "eduard3576/polymarket-perp-dex-hyperliquid-vault-market-maker-nolan",
@@ -309,7 +339,7 @@
    "stars": 107,
    "pushed": "2026-12-11",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "radioman/polymarket-arbitrage-trading-bot",
@@ -319,7 +349,7 @@
    "stars": 664,
    "pushed": "2026-11-16",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "dexoryn-china/polymarket-copy-trading-bot",
@@ -329,7 +359,7 @@
    "stars": 26,
    "pushed": "2026-11-19",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   },
   {
    "repo": "TickDB/tickdb-unified-realtime-marketdata-api",
@@ -339,7 +369,7 @@
    "stars": 966,
    "pushed": "2026-11-06",
    "archived": false,
-   "checked": "2026-12-11"
+   "checked": "2026-12-13"
   }
  ]
 }

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [cklose2000/pinescript-mcp-server](https://github.com/cklose2000/pinescript-mcp-server) |
-| Stars | 106 (on 2026-12-12) |
+| Stars | 106 (on 2026-12-13) |
 | Last code push | 2026-11-29 |
 | License | no license file (look, do not copy) |
 | Built with | JavaScript |

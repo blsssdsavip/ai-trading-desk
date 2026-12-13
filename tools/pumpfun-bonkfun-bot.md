@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [chainstacklabs/pumpfun-bonkfun-bot](https://github.com/chainstacklabs/pumpfun-bonkfun-bot) |
-| Stars | 1,112 (on 2026-12-12) |
-| Last code push | 2026-12-11 |
+| Stars | 1,111 (on 2026-12-13) |
+| Last code push | 2026-12-12 |
 | License | Apache-2.0 |
 | Built with | Python |
 
