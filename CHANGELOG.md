@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-13
+
+- Fresh check of everything on 2026-12-13: every repo with the GitHub API (stars, last push, archived), every Grok Bot link, every external link.
+- 373 Grok Bots: Breaker · Breaking News Watch and Wheel were removed on x.ai (their links return 404) and moved to the graveyard.
+- 270 open-source tools: jev-trader's last code push is 61 days old, past the 60-day line, so it waits in the graveyard until its next push.
+- Graveyard: 37 entries, numbers refreshed.
+
 ## 2026-12-12
 
 - 375 Grok Bots and 271 open-source tools. Every bot link and every repo re-checked on 2026-12-12.
