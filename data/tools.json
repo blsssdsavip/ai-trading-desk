@@ -4336,6 +4336,22 @@
    "license": "MIT",
    "checked": "2026-12-12",
    "found_via": "https://github.com/search?type=repositories&q=pumpfun+pushed%3A%3E2026-10-13+stars%3A%3E30"
+  },
+  {
+   "id": "mcp-server-feraterra",
+   "name": "mcp-server-feraterra",
+   "repo": "FeraTerra/mcp-server-feraterra",
+   "url": "https://github.com/FeraTerra/mcp-server-feraterra",
+   "category": "mcp",
+   "level": 2,
+   "stack": "Python / Node.js / C++23",
+   "what": "19-tool MCP server and local C++23 Price-Time FIFO order-book simulator for Polymarket and Hyperliquid whale copy-lag rankings, wallet execution audits, and L2 arbitrage scans.",
+   "why": "Measures resting FIFO queue priority, maker-to-taker fee flips, live L2 book-walk slippage, and reaction-delay decay locally on 127.0.0.1 without touching private keys.",
+   "stars": 0,
+   "pushed": "2026-12-13",
+   "license": "MIT",
+   "checked": "2026-12-12",
+   "found_via": "Official MCP Registry"
   }
  ]
 }
