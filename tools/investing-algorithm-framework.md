@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [coding-kitties/investing-algorithm-framework](https://github.com/coding-kitties/investing-algorithm-framework) |
-| Stars | 2,293 (on 2026-12-13) |
+| Stars | 2,297 (on 2026-12-14) |
 | Last code push | 2026-12-11 |
 | License | Apache-2.0 |
 | Built with | Python |

@@ -10,7 +10,7 @@
 |---|---|
 | Made by | being invested team |
 | Category | [Perps and crypto](../perps.md) |
-| Link checked | 2026-12-13 |
+| Link checked | 2026-12-14 |
 
 [![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/zUyruK1UtFab0t02U14uF) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/degen-desk)
 

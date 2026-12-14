@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [paperswithbacktest/pwb-alphaevolve](https://github.com/paperswithbacktest/pwb-alphaevolve) |
-| Stars | 134 (on 2026-12-13) |
+| Stars | 134 (on 2026-12-14) |
 | Last code push | 2026-12-11 |
 | License | no license file (look, do not copy) |
 | Built with | Python |

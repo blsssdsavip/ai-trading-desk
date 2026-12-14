@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [TypeThe0ry/BinanceClaw](https://github.com/TypeThe0ry/BinanceClaw) |
-| Stars | 33 (on 2026-12-13) |
+| Stars | 33 (on 2026-12-14) |
 | Last code push | 2026-11-28 |
 | License | MIT |
 | Built with | Python |

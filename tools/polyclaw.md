@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [chainstacklabs/polyclaw](https://github.com/chainstacklabs/polyclaw) |
-| Stars | 366 (on 2026-12-13) |
+| Stars | 366 (on 2026-12-14) |
 | Last code push | 2026-12-11 |
 | License | Apache-2.0 |
 | Built with | Python |

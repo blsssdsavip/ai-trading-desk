@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [jesse-ai/jesse](https://github.com/jesse-ai/jesse) |
-| Stars | 8,902 (on 2026-12-13) |
-| Last code push | 2026-12-03 |
+| Stars | 8,909 (on 2026-12-14) |
+| Last code push | 2026-12-14 |
 | License | MIT |
 | Built with | Python |
 

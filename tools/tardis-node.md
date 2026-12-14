@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [tardis-dev/tardis-node](https://github.com/tardis-dev/tardis-node) |
-| Stars | 367 (on 2026-12-13) |
-| Last code push | 2026-12-08 |
+| Stars | 367 (on 2026-12-14) |
+| Last code push | 2026-12-14 |
 | License | MPL-2.0 |
 | Built with | TypeScript |
 

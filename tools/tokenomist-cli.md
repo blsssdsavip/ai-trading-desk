@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [tokenomist-ai/tokenomist-cli](https://github.com/tokenomist-ai/tokenomist-cli) |
-| Stars | 25 (on 2026-12-13) |
+| Stars | 25 (on 2026-12-14) |
 | Last code push | 2026-11-12 |
 | License | MIT |
 | Built with | TypeScript |

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Codex-Data/codex-mcp](https://github.com/Codex-Data/codex-mcp) |
-| Stars | 25 (on 2026-12-13) |
+| Stars | 25 (on 2026-12-14) |
 | Last code push | 2026-12-11 |
 | License | no license file (look, do not copy) |
 | Built with | TypeScript |

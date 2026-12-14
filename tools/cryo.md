@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [paradigmxyz/cryo](https://github.com/paradigmxyz/cryo) |
-| Stars | 1,600 (on 2026-12-13) |
+| Stars | 1,601 (on 2026-12-14) |
 | Last code push | 2026-10-20 |
 | License | Apache-2.0 |
 | Built with | Rust |

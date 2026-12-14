@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [chainstacklabs/pumpfun-cli](https://github.com/chainstacklabs/pumpfun-cli) |
-| Stars | 26 (on 2026-12-13) |
+| Stars | 26 (on 2026-12-14) |
 | Last code push | 2026-12-11 |
 | License | Apache-2.0 |
 | Built with | Python |

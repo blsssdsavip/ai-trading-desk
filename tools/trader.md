@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [valory-xyz/trader](https://github.com/valory-xyz/trader) |
-| Stars | 88 (on 2026-12-13) |
+| Stars | 87 (on 2026-12-14) |
 | Last code push | 2026-12-11 |
 | License | Apache-2.0 |
 | Built with | Python |

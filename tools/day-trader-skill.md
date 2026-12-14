@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) |
-| Stars | 11,917 (on 2026-12-13) |
+| Stars | 12,072 (on 2026-12-14) |
 | Last code push | 2026-10-20 |
 | License | MIT |
 | Built with | Python |

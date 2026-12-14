@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [noditlabs/nodit-mcp-server](https://github.com/noditlabs/nodit-mcp-server) |
-| Stars | 23 (on 2026-12-13) |
+| Stars | 23 (on 2026-12-14) |
 | Last code push | 2026-12-08 |
 | License | Apache-2.0 |
 | Built with | TypeScript |

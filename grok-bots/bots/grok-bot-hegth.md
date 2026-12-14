@@ -10,7 +10,7 @@
 |---|---|
 | Made by | [Mohammed Khan](https://x.com/MohammedKh91211) |
 | Category | [Perps and crypto](../perps.md) |
-| Link checked | 2026-12-13 |
+| Link checked | 2026-12-14 |
 
 [![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/Heg_thcKkDuc4bsaBCNBK) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/grok-bot-hegth)
 

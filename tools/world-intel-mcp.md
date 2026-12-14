@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [marc-shade/world-intel-mcp](https://github.com/marc-shade/world-intel-mcp) |
-| Stars | 1,106 (on 2026-12-13) |
+| Stars | 1,109 (on 2026-12-14) |
 | Last code push | 2026-10-18 |
 | License | MIT |
 | Built with | Python |

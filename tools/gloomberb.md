@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [gloom-sh/gloomberb](https://github.com/gloom-sh/gloomberb) |
-| Stars | 2,918 (on 2026-12-13) |
-| Last code push | 2026-12-13 |
+| Stars | 2,921 (on 2026-12-14) |
+| Last code push | 2026-12-14 |
 | License | MIT |
 | Built with | TypeScript |
 

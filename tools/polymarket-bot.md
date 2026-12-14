@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [skharchikov/polymarket-bot](https://github.com/skharchikov/polymarket-bot) |
-| Stars | 41 (on 2026-12-13) |
-| Last code push | 2026-12-10 |
+| Stars | 41 (on 2026-12-14) |
+| Last code push | 2026-12-13 |
 | License | no license file (look, do not copy) |
 | Built with | Rust |
 

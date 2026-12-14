@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [solana-foundation/solana-dev-skill](https://github.com/solana-foundation/solana-dev-skill) |
-| Stars | 602 (on 2026-12-13) |
+| Stars | 603 (on 2026-12-14) |
 | Last code push | 2026-12-06 |
 | License | MIT |
 | Built with | TypeScript |

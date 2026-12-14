@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [tradermonty/hermes-trading-agent](https://github.com/tradermonty/hermes-trading-agent) |
-| Stars | 68 (on 2026-12-13) |
-| Last code push | 2026-12-07 |
+| Stars | 68 (on 2026-12-14) |
+| Last code push | 2026-12-14 |
 | License | MIT |
 | Built with | Python |
 

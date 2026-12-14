@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Metaculus/metac-bot-template](https://github.com/Metaculus/metac-bot-template) |
-| Stars | 70 (on 2026-12-13) |
+| Stars | 70 (on 2026-12-14) |
 | Last code push | 2026-12-03 |
 | License | no license file (look, do not copy) |
 | Built with | Python |

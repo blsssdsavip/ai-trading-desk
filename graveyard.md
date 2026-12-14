@@ -1,6 +1,6 @@
 # <img src="assets/icons/ui/graveyard.svg" width="28" height="28" align="top" alt=""> The graveyard
 
-Things you will find in other lists that we left out, and why. Checked with the GitHub API on 2026-12-13. Dead is not the same as bad: an archived repo can still be a good read. It just should not sit under your money. Red-flag repos are named but not linked, on purpose.
+Things you will find in other lists that we left out, and why. Checked with the GitHub API on 2026-12-14. Dead is not the same as bad: an archived repo can still be a good read. It just should not sit under your money. Red-flag repos are named but not linked, on purpose.
 
 | Repo | Status | Why it is out | Stars | Last push |
 |---|---|---|--:|---|
@@ -14,8 +14,9 @@ Things you will find in other lists that we left out, and why. Checked with the 
 | [Grok Bot: Mangrove](https://x.ai/bot/VOfh5y4jlFGbZQMxbGsyh) | <img src="assets/icons/ui/dead.svg" width="20" height="20" align="top" alt=""> Dead | Removed by its author on x.ai after Dec 10: the bot link now returns 404. | - | - |
 | [Grok Bot: Breaker · Breaking News Watch](https://x.ai/bot/Cah1qfdUdy6OWxtE1yNol) | <img src="assets/icons/ui/dead.svg" width="20" height="20" align="top" alt=""> Dead | Removed on x.ai: the bot link returns 404 on 2026-12-13. | - | - |
 | [Grok Bot: Wheel](https://x.ai/bot/gYGBJfA00h9gX1NzTpjx6) | <img src="assets/icons/ui/dead.svg" width="20" height="20" align="top" alt=""> Dead | Removed on x.ai: the bot link returns 404 on 2026-12-13. | - | - |
+| [Grok Bot: Crypto Briefing](https://x.ai/bot/C8Y1l3d8fZ_9xvqnT_aXT) | <img src="assets/icons/ui/dead.svg" width="20" height="20" align="top" alt=""> Dead | Removed on x.ai: the bot link returns 404 on 2026-12-14. | - | - |
 | [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) | <img src="assets/icons/ui/quiet.svg" width="20" height="20" align="top" alt=""> Gone quiet | No code pushed since June 2026 and no license file. | 23.6k | 2026-06-11 |
-| [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | <img src="assets/icons/ui/quiet.svg" width="20" height="20" align="top" alt=""> Gone quiet | No code pushed since April 2026. Still a good paper to read, not a dependency to bet on. | 48.9k | 2026-04-13 |
+| [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | <img src="assets/icons/ui/quiet.svg" width="20" height="20" align="top" alt=""> Gone quiet | No code pushed since April 2026. Still a good paper to read, not a dependency to bet on. | 49.3k | 2026-04-13 |
 | [sendaifun/solana-agent-kit](https://github.com/sendaifun/solana-agent-kit) | <img src="assets/icons/ui/quiet.svg" width="20" height="20" align="top" alt=""> Gone quiet | No code pushed since May 2026. Solana moves fast, stale wrappers break. | 1.8k | 2026-05-14 |
 | [kukapay/crypto-feargreed-mcp](https://github.com/kukapay/crypto-feargreed-mcp) | <img src="assets/icons/ui/quiet.svg" width="20" height="20" align="top" alt=""> Gone quiet | Last push May 2025. | 53 | 2025-05-10 |
 | [kukapay/whale-tracker-mcp](https://github.com/kukapay/whale-tracker-mcp) | <img src="assets/icons/ui/quiet.svg" width="20" height="20" align="top" alt=""> Gone quiet | Last push May 2025. | 59 | 2025-05-07 |
@@ -28,6 +29,9 @@ Things you will find in other lists that we left out, and why. Checked with the 
 | [GoPlusSecurity/goplus-mcp](https://github.com/GoPlusSecurity/goplus-mcp) | <img src="assets/icons/ui/quiet.svg" width="20" height="20" align="top" alt=""> Gone quiet | Last push 2025-05-29, abandoned | 7 | 2025-05-29 |
 | [openSVM/dexscreener-mcp-server](https://github.com/openSVM/dexscreener-mcp-server) | <img src="assets/icons/ui/quiet.svg" width="20" height="20" align="top" alt=""> Gone quiet | Last push 2025-01-06, abandoned | 25 | 2025-01-06 |
 | [jarrodwatts/jev-trader](https://github.com/jarrodwatts/jev-trader) | <img src="assets/icons/ui/quiet.svg" width="20" height="20" align="top" alt=""> Gone quiet | Last code push 2026-10-13, 61 days before the 2026-12-13 check: past the 60-day line. Back on the list after its next push. | 3.2k | 2026-10-13 |
+| [NYTEMODEONLY/polyterm](https://github.com/NYTEMODEONLY/polyterm) | <img src="assets/icons/ui/quiet.svg" width="20" height="20" align="top" alt=""> Gone quiet | Last code push 2026-10-14, 61 days before the 2026-12-14 check: past the 60-day line. Back on the list after its next push. | 370 | 2026-10-14 |
+| [debridge-finance/debridge-mcp](https://github.com/debridge-finance/debridge-mcp) | <img src="assets/icons/ui/quiet.svg" width="20" height="20" align="top" alt=""> Gone quiet | Last code push 2026-10-14, 61 days before the 2026-12-14 check: past the 60-day line. Back on the list after its next push. | 31 | 2026-10-14 |
+| [Jakeschincariol/trader-skill](https://github.com/Jakeschincariol/trader-skill) | <img src="assets/icons/ui/quiet.svg" width="20" height="20" align="top" alt=""> Gone quiet | Last code push 2026-10-14, 61 days before the 2026-12-14 check: past the 60-day line. Back on the list after its next push. | 2.5k | 2026-10-14 |
 | `OpenBB-finance/OpenBB` | <img src="assets/icons/ui/flag.svg" width="20" height="20" align="top" alt=""> Red flag | The old URL now redirects to a different org (openbq-org). We do not link it until that is explained. | 76.3k | 2026-11-29 |
 | `mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen` | <img src="assets/icons/ui/flag.svg" width="20" height="20" align="top" alt=""> Red flag | Volume booster: fake activity to lure buyers. That is wash trading, not a tool. | 176 | 2026-12-11 |
 | `gpt-trade-bot/chatgpt-trading-agent` | <img src="assets/icons/ui/flag.svg" width="20" height="20" align="top" alt=""> Red flag | Description is a keyword list naming every AI brand at once. Classic search bait. | 26 | 2026-12-04 |

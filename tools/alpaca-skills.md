@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [alpacahq/alpaca-skills](https://github.com/alpacahq/alpaca-skills) |
-| Stars | 179 (on 2026-12-13) |
+| Stars | 179 (on 2026-12-14) |
 | Last code push | 2026-12-08 |
 | License | Apache-2.0 |
 | Built with | Python |

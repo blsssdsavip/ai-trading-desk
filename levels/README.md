@@ -10,7 +10,7 @@ Climb one step at a time. Each level has a gate: do not move up until you pass i
 
 ## Level 1 · Beginner: watch and learn (week 1)
 
-- Add 3 to 5 <img src="../assets/icons/mode-research.svg" width="10" height="10" alt=""> research Grok Bots (264 to pick from): a news bot, a memecoin report, a risk coach. [Grok Bots](../grok-bots/README.md)
+- Add 3 to 5 <img src="../assets/icons/mode-research.svg" width="10" height="10" alt=""> research Grok Bots (263 to pick from): a news bot, a memecoin report, a risk coach. [Grok Bots](../grok-bots/README.md)
 - Paste the [lessons](../prompts/README.md#lessons) one by one. They teach on the real exchange screen and quiz you.
 - Skills and servers that only read: [last30days-skill](../tools/last30days-skill.md), [financial-services](../tools/financial-services.md), [FinceptTerminal](../tools/finceptterminal.md), [SkillSpector](../tools/skillspector.md), [yfinance](../tools/yfinance.md), [day-trader-skill](../tools/day-trader-skill.md).
 - **Gate:** 2 weeks of journal entries where you wrote down the trade you would have taken, and the result.

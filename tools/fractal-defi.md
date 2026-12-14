@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Logarithm-Labs/fractal-defi](https://github.com/Logarithm-Labs/fractal-defi) |
-| Stars | 43 (on 2026-12-13) |
+| Stars | 43 (on 2026-12-14) |
 | Last code push | 2026-12-07 |
 | License | BSD-3-Clause |
 | Built with | Python |

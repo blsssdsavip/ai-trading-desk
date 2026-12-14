@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [galleonlabs/crypto-defi-skills](https://github.com/galleonlabs/crypto-defi-skills) |
-| Stars | 11 (on 2026-12-13) |
-| Last code push | 2026-12-11 |
+| Stars | 11 (on 2026-12-14) |
+| Last code push | 2026-12-13 |
 | License | MIT |
 | Built with | TypeScript |
 

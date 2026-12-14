@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) |
-| Stars | 29,589 (on 2026-12-13) |
-| Last code push | 2026-12-11 |
+| Stars | 29,691 (on 2026-12-14) |
+| Last code push | 2026-12-14 |
 | License | Apache-2.0 |
 | Built with | Python |
 

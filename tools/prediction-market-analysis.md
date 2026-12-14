@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Jon-Becker/prediction-market-analysis](https://github.com/Jon-Becker/prediction-market-analysis) |
-| Stars | 3,999 (on 2026-12-13) |
+| Stars | 4,006 (on 2026-12-14) |
 | Last code push | 2026-12-10 |
 | License | MIT |
 | Built with | Python |

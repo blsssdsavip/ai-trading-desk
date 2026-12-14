@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [solana-foundation/solana-keychain](https://github.com/solana-foundation/solana-keychain) |
-| Stars | 78 (on 2026-12-13) |
-| Last code push | 2026-12-11 |
+| Stars | 79 (on 2026-12-14) |
+| Last code push | 2026-12-14 |
 | License | MIT |
 | Built with | Rust |
 

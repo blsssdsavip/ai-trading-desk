@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [mbordash/DRADIS](https://github.com/mbordash/DRADIS) |
-| Stars | 39 (on 2026-12-13) |
+| Stars | 39 (on 2026-12-14) |
 | Last code push | 2026-12-13 |
 | License | AGPL-3.0 |
 | Built with | Rust |

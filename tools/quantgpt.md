@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Miasyster/QuantGPT](https://github.com/Miasyster/QuantGPT) |
-| Stars | 534 (on 2026-12-13) |
+| Stars | 536 (on 2026-12-14) |
 | Last code push | 2026-11-23 |
 | License | MIT |
 | Built with | Python |

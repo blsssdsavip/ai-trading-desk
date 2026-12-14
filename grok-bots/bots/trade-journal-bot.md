@@ -1,6 +1,6 @@
 <img src="../../assets/faces/trade-journal-bot.svg" width="72" height="72" alt="">
 
-# Trade Journal Bot
+# Journal Bot
 
 <img src="../../assets/icons/mode-research.svg" width="10" height="10" alt=""> **Research only**: Reads and reports. Never places a trade.
 
@@ -10,7 +10,7 @@
 |---|---|
 | Made by | [Mohamed Rashidinz Shariff](https://x.com/dr_dinz16015) |
 | Category | [Risk and journals](../risk.md) |
-| Link checked | 2026-12-13 |
+| Link checked | 2026-12-14 |
 
 [![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/Fk7ufdEopkSuDSJo6KVyr) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/trade-journal-bot)
 

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent) |
-| Stars | 15,719 (on 2026-12-13) |
+| Stars | 15,752 (on 2026-12-14) |
 | Last code push | 2026-12-10 |
 | License | MIT |
 | Built with | Python |

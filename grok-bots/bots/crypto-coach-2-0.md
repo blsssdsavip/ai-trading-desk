@@ -10,7 +10,7 @@
 |---|---|
 | Made by | [James Rule XRP ⟐ 👊😎](https://x.com/allthemoney) |
 | Category | [Memecoins and on-chain](../meme.md) |
-| Link checked | 2026-12-13 |
+| Link checked | 2026-12-14 |
 
 [![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/7sk1TKf3spNkOpMk7WLvU) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/crypto-coach-2-0)
 

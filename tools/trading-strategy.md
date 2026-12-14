@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [tradingstrategy-ai/trading-strategy](https://github.com/tradingstrategy-ai/trading-strategy) |
-| Stars | 385 (on 2026-12-13) |
+| Stars | 385 (on 2026-12-14) |
 | Last code push | 2026-12-11 |
 | License | NOASSERTION |
 | Built with | Python |

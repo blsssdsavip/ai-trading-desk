@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Superalgos/Superalgos](https://github.com/Superalgos/Superalgos) |
-| Stars | 5,851 (on 2026-12-13) |
+| Stars | 5,853 (on 2026-12-14) |
 | Last code push | 2026-12-12 |
 | License | Apache-2.0 |
 | Built with | JavaScript |

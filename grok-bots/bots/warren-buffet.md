@@ -10,7 +10,7 @@
 |---|---|
 | Made by | [Andrew Calderon](https://x.com/acalds9) |
 | Category | [Prediction markets](../pm.md) |
-| Link checked | 2026-12-13 |
+| Link checked | 2026-12-14 |
 
 [![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/BQ1H2KXlGzwIUkq2czxy9) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/warren-buffet)
 

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [StackOneHQ/defender](https://github.com/StackOneHQ/defender) |
-| Stars | 142 (on 2026-12-13) |
+| Stars | 142 (on 2026-12-14) |
 | Last code push | 2026-12-11 |
 | License | Apache-2.0 |
 | Built with | TypeScript |

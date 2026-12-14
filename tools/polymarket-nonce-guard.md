@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [TheOneWhoBurns/polymarket-nonce-guard](https://github.com/TheOneWhoBurns/polymarket-nonce-guard) |
-| Stars | 61 (on 2026-12-13) |
+| Stars | 61 (on 2026-12-14) |
 | Last code push | 2026-11-09 |
 | License | MIT |
 | Built with | Python |

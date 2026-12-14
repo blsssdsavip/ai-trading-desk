@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [infinitefield/hypersdk](https://github.com/infinitefield/hypersdk) |
-| Stars | 251 (on 2026-12-13) |
-| Last code push | 2026-12-04 |
+| Stars | 251 (on 2026-12-14) |
+| Last code push | 2026-12-14 |
 | License | MPL-2.0 |
 | Built with | Rust |
 

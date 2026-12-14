@@ -10,7 +10,7 @@
 |---|---|
 | Made by | [Lazaro Julio Munoz Calvo](https://x.com/LazaroJMCC) |
 | Category | [Perps and crypto](../perps.md) |
-| Link checked | 2026-12-13 |
+| Link checked | 2026-12-14 |
 
 [![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/MiHKoeboMpvaq-u8v98M9) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/coinbase-trading-manager)
 

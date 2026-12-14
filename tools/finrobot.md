@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) |
-| Stars | 8,570 (on 2026-12-13) |
+| Stars | 8,583 (on 2026-12-14) |
 | Last code push | 2026-12-12 |
 | License | Apache-2.0 |
 | Built with | Python |

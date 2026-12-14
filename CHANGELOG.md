@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-14
+
+- Fresh check of everything on 2026-12-14: every repo with the GitHub API (stars, last push, archived), every Grok Bot link, every external link.
+- 372 Grok Bots: Crypto Briefing was removed on x.ai (its link returns 404) and moved to the graveyard. Two bots by the same author were renamed on x.ai: Halal LP Research Bot is now Halal LP Bot, Trade Journal Bot is now Journal Bot.
+- 267 open-source tools: polyterm, debridge-mcp and trader-skill last pushed code 61 days ago, past the 60-day line, so they wait in the graveyard until their next push.
+- Graveyard: 41 entries, numbers refreshed.
+
 ## 2026-12-13
 
 - Fresh check of everything on 2026-12-13: every repo with the GitHub API (stars, last push, archived), every Grok Bot link, every external link.

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [OctagonAI/octagon-mcp-server](https://github.com/OctagonAI/octagon-mcp-server) |
-| Stars | 149 (on 2026-12-13) |
+| Stars | 149 (on 2026-12-14) |
 | Last code push | 2026-11-15 |
 | License | MIT |
 | Built with | TypeScript |
