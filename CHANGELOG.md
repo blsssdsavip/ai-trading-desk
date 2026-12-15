@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-15
+
+- Fresh check of everything on 2026-12-15: every repo with the GitHub API (stars, last push, archived), every Grok Bot link, every external link.
+- 371 Grok Bots: News Bot was removed on x.ai (its link returns 404) and moved to the graveyard.
+- No more 60-day rule: a repo that has been quiet for a while still works, so it stays on the list with its last push date. Only a repo that is gone or archived leaves the list. jev-trader, polyterm, debridge-mcp, trader-skill, prediction-market-arbitrage-trading-bot and prediction-market-mcp are back, and 13 quiet repos that never made the list join it: AI-Trader, Kronos, Solana Agent Kit, crypto-feargreed-mcp, whale-tracker-mcp, hftbacktest, pmxt, poly-maker, poly_data, Dexter, Polymarket CLI, GoPlus MCP and dexscreener-mcp-server. 284 open-source tools.
+- Exchange choice: memecoins and perps trade on Pump or fomo, whichever you use (both run perps through Hyperliquid). Every prompt, lesson and daily routine asks where you trade and gives the matching referral link: Pump (10% off trading fees) or fomo (10% off trading fees for life). Trade on Pump buttons sit next to Trade on fomo.
+- fomo is written in lowercase, the way the brand spells it.
+
 ## 2026-12-14
 
 - Fresh check of everything on 2026-12-14: every repo with the GitHub API (stars, last push, archived), every Grok Bot link, every external link.

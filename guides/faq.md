@@ -12,7 +12,7 @@
 
 **Why is a famous repo in the graveyard?** Archived, not pushed for months, or a red flag. The reason is written next to each one in the [graveyard](../graveyard.md).
 
-**Do I need Fomo?** No. Any venue works. The prompts were written on Fomo because that is where the author trades memecoins and perps: [Trade here](https://fomo.family/r/savipww): signing up through this link before your first trade gives 10% off trading fees for life (0.45% instead of 0.50%). Prediction markets run on Polymarket: [Predict here](https://polymarket.com/?r=grokbots).
+**Do I need fomo?** No. Memecoins and perps run on Pump or fomo, your pick, and any other venue works too. Perps on both go through Hyperliquid. The prompts show fomo's screens because that is where the author trades; on Pump the agent maps each step to Pump's screen. [Trade on Pump](https://pump.fun/join/savipww): 10% off trading fees through this link. [Trade on fomo](https://fomo.family/r/savipww): signing up through this link before your first trade gives 10% off trading fees for life (0.45% instead of 0.50%). Prediction markets run on Polymarket: [Predict here](https://polymarket.com/?r=grokbots).
 
 **How do I add something?** See [CONTRIBUTING.md](../CONTRIBUTING.md).
 

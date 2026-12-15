@@ -5,8 +5,8 @@
    "group": "master",
    "title": "Master prompt, part 1 of 21",
    "file": "prompts/master/part-01.txt",
-   "chars": 7040,
-   "about": "Your answers pick everything: beginner, trader or pro path, signals, semi-auto or auto, perps, memes or both, a preset or your own strategy, and where it messages you (its chat, Slack, Telegram or Discord). Change any of it later with 1 command.",
+   "chars": 7638,
+   "about": "Your answers pick everything: your exchange (Pump or fomo), beginner, trader or pro path, signals, semi-auto or auto, perps, memes or both, a preset or your own strategy, and where it messages you (its chat, Slack, Telegram or Discord). Change any of it later with 1 command.",
    "author": "savipww"
   },
   {
@@ -14,7 +14,7 @@
    "group": "master",
    "title": "Master prompt, part 2 of 21",
    "file": "prompts/master/part-02.txt",
-   "chars": 6705,
+   "chars": 6724,
    "about": "The interview: the questions it asks you, and what it builds from your answers.",
    "author": "savipww"
   },
@@ -32,7 +32,7 @@
    "group": "master",
    "title": "Master prompt, part 4 of 21",
    "file": "prompts/master/part-04.txt",
-   "chars": 5038,
+   "chars": 5041,
    "about": "Channels: where the desk messages you (its chat, Slack, Telegram or Discord).",
    "author": "savipww"
   },
@@ -41,7 +41,7 @@
    "group": "master",
    "title": "Master prompt, part 5 of 21",
    "file": "prompts/master/part-05.txt",
-   "chars": 6654,
+   "chars": 6659,
    "about": "Your browser and your login, perps unlocked, custom rules and autonomy levels.",
    "author": "savipww"
   },
@@ -50,7 +50,7 @@
    "group": "master",
    "title": "Master prompt, part 6 of 21",
    "file": "prompts/master/part-06.txt",
-   "chars": 5511,
+   "chars": 5642,
    "about": "Stack, files, links, the data model and a first smoke test.",
    "author": "savipww"
   },
@@ -132,7 +132,7 @@
    "title": "Master prompt, part 15 of 21",
    "file": "prompts/master/part-15.txt",
    "chars": 6181,
-   "about": "Fomo web lessons for perps, part 1: the screens and buttons.",
+   "about": "Web lessons for perps, part 1: the screens and buttons (fomo shown, mapped to Pump on Pump).",
    "author": "savipww"
   },
   {
@@ -141,7 +141,7 @@
    "title": "Master prompt, part 16 of 21",
    "file": "prompts/master/part-16.txt",
    "chars": 4637,
-   "about": "Fomo web lessons for perps, part 2, and what to do when a page goes wrong.",
+   "about": "Web lessons for perps, part 2 (fomo shown, mapped to Pump on Pump), and what to do when a page goes wrong.",
    "author": "savipww"
   },
   {
@@ -159,7 +159,7 @@
    "title": "Master prompt, part 18 of 21",
    "file": "prompts/master/part-18.txt",
    "chars": 4854,
-   "about": "Fomo web lessons for memecoins.",
+   "about": "Web lessons for memecoins (fomo shown, mapped to Pump on Pump).",
    "author": "savipww"
   },
   {
@@ -167,7 +167,7 @@
    "group": "master",
    "title": "Master prompt, part 19 of 21",
    "file": "prompts/master/part-19.txt",
-   "chars": 4978,
+   "chars": 4981,
    "about": "The journal that notes every trade, and recovery for every incident.",
    "author": "savipww"
   },
@@ -176,7 +176,7 @@
    "group": "master",
    "title": "Master prompt, part 20 of 21",
    "file": "prompts/master/part-20.txt",
-   "chars": 4689,
+   "chars": 4745,
    "about": "Paper first, then your mode: acceptance tests and what you see before going live.",
    "author": "savipww"
   },
@@ -185,17 +185,17 @@
    "group": "master",
    "title": "Master prompt, part 21 of 21",
    "file": "prompts/master/part-21.txt",
-   "chars": 4877,
+   "chars": 4939,
    "about": "Routines, the morning report, the weekly review and the commands.",
    "author": "savipww"
   },
   {
    "id": "lessons/lesson-01-read-the-fomo-perps-screen",
    "group": "lessons",
-   "title": "Read the Fomo perps screen",
+   "title": "Read the perps screen",
    "file": "prompts/lessons/lesson-01-read-the-fomo-perps-screen.txt",
-   "chars": 2261,
-   "about": "Every screen on the FOMO perps page, what each number means, then 4 questions.",
+   "chars": 2642,
+   "about": "Every screen on the perps page (fomo shown, Pump mapped), what each number means, then 4 questions.",
    "author": "savipww"
   },
   {
@@ -203,7 +203,7 @@
    "group": "lessons",
    "title": "Leverage, margin, liquidation",
    "file": "prompts/lessons/lesson-02-leverage-margin-liquidation.txt",
-   "chars": 2033,
+   "chars": 2449,
    "about": "Size vs margin, where liquidation sits at today's price, why the page max is not a target.",
    "author": "savipww"
   },
@@ -212,7 +212,7 @@
    "group": "lessons",
    "title": "Stop first, size second (and the TP/SL trap)",
    "file": "prompts/lessons/lesson-03-stop-first-size-second-and-the-tp-sl-trap.txt",
-   "chars": 2454,
+   "chars": 2870,
    "about": "Where the stop goes, how size follows it, and the TP/SL fields that are % of margin, not price.",
    "author": "savipww"
   },
@@ -221,7 +221,7 @@
    "group": "lessons",
    "title": "Funding, fees, slippage",
    "file": "prompts/lessons/lesson-04-funding-fees-slippage.txt",
-   "chars": 1633,
+   "chars": 2049,
    "about": "Hourly funding, fees on the full size, slippage, on today's numbers.",
    "author": "savipww"
   },
@@ -230,7 +230,7 @@
    "group": "lessons",
    "title": "How the agents decide (live)",
    "file": "prompts/lessons/lesson-05-how-the-agents-decide-live.txt",
-   "chars": 1356,
+   "chars": 1652,
    "about": "What each agent would do on BTC right now, and why.",
    "author": "savipww"
   },
@@ -239,8 +239,8 @@
    "group": "lessons",
    "title": "A memecoin page and its safety checks",
    "file": "prompts/lessons/lesson-06-a-memecoin-page-and-its-safety-checks.txt",
-   "chars": 1018,
-   "about": "A memecoin page on FOMO and the safety checks, on a coin from today.",
+   "chars": 1434,
+   "about": "A memecoin page on Pump or fomo and the safety checks, on a coin from today.",
    "author": "savipww"
   },
   {
@@ -248,7 +248,7 @@
    "group": "lessons",
    "title": "Read your report, change a rule safely",
    "file": "prompts/lessons/lesson-07-read-your-report-change-a-rule-safely.txt",
-   "chars": 1041,
+   "chars": 1337,
    "about": "The morning report line by line, and how to change a rule without loosening risk.",
    "author": "savipww"
   },
@@ -257,7 +257,7 @@
    "group": "lessons",
    "title": "Your first trade by hand (signals mode)",
    "file": "prompts/lessons/lesson-08-your-first-trade-by-hand-signals-mode.txt",
-   "chars": 1182,
+   "chars": 1598,
    "about": "For signals mode: it talks you through 1 minimum-size trade, you click.",
    "author": "savipww"
   },
@@ -266,7 +266,7 @@
    "group": "lessons",
    "title": "Grade your own trades (journal)",
    "file": "prompts/lessons/lesson-09-grade-your-own-trades-journal.txt",
-   "chars": 968,
+   "chars": 1264,
    "about": "Read the trade journal and grade your own trades, A to D.",
    "author": "savipww"
   },
@@ -275,7 +275,7 @@
    "group": "daily",
    "title": "Morning check",
    "file": "prompts/daily/morning-check.txt",
-   "chars": 853,
+   "chars": 931,
    "about": "The night in 10 lines, red trades first.",
    "author": "savipww"
   },
@@ -284,7 +284,7 @@
    "group": "daily",
    "title": "Stop, flat or kill",
    "file": "prompts/daily/stop-flat-or-kill.txt",
-   "chars": 811,
+   "chars": 881,
    "about": "stop = no new trades, flat = close everything, kill = flat and switch it all off.",
    "author": "savipww"
   },
@@ -293,7 +293,7 @@
    "group": "daily",
    "title": "Night review (why did it lose)",
    "file": "prompts/daily/night-review-why-did-it-lose.txt",
-   "chars": 1033,
+   "chars": 1100,
    "about": "Every loss gets a rule that would have blocked it, tested before it's added.",
    "author": "savipww"
   },
@@ -302,7 +302,7 @@
    "group": "daily",
    "title": "Switch strategy",
    "file": "prompts/daily/switch-strategy.txt",
-   "chars": 520,
+   "chars": 587,
    "about": "The new strategy runs next to the old one for 3 days before it takes over.",
    "author": "savipww"
   },
@@ -311,7 +311,7 @@
    "group": "daily",
    "title": "Go live or step back",
    "file": "prompts/daily/go-live-or-step-back.txt",
-   "chars": 681,
+   "chars": 748,
    "about": "Step back with 1 word. Going live needs the tests and your word.",
    "author": "savipww"
   },
@@ -320,7 +320,7 @@
    "group": "daily",
    "title": "Weekly tune",
    "file": "prompts/daily/weekly-tune.txt",
-   "chars": 629,
+   "chars": 693,
    "about": "At most 3 changes a week, each with its numbers, you approve each.",
    "author": "savipww"
   },
@@ -329,7 +329,7 @@
    "group": "modules",
    "title": "Menu",
    "file": "prompts/modules/menu.txt",
-   "chars": 2791,
+   "chars": 3070,
    "about": "Paste this first. It lists the shelves and installs nothing until you pick.",
    "author": "savipww"
   },
@@ -338,7 +338,7 @@
    "group": "modules",
    "title": "Memecoin tracking (only with memes on)",
    "file": "prompts/modules/module-1-memecoin-tracking.txt",
-   "chars": 1599,
+   "chars": 1800,
    "about": "New pools, wallets and smart money for the meme agent.",
    "author": "savipww"
   },
@@ -347,7 +347,7 @@
    "group": "modules",
    "title": "Token safety (only with memes on)",
    "file": "prompts/modules/module-2-token-safety.txt",
-   "chars": 1215,
+   "chars": 1416,
    "about": "Extra rug checks on every coin before a buy.",
    "author": "savipww"
   },
@@ -356,7 +356,7 @@
    "group": "modules",
    "title": "Backtest and tear sheet",
    "file": "prompts/modules/module-3-backtest-and-tear-sheet.txt",
-   "chars": 1913,
+   "chars": 2118,
    "about": "Backtests and a tear sheet of your own journal.",
    "author": "savipww"
   },
@@ -365,7 +365,7 @@
    "group": "modules",
    "title": "Analyst agents (need an llm key of mine and any data key its readme names, each",
    "file": "prompts/modules/module-4-analyst-agents.txt",
-   "chars": 1986,
+   "chars": 2187,
    "about": "LLM analyst teams that write a verdict next to the desk's own numbers.",
    "author": "savipww"
   },
@@ -374,7 +374,7 @@
    "group": "modules",
    "title": "Perps data",
    "file": "prompts/modules/module-5-perps-data.txt",
-   "chars": 1440,
+   "chars": 1671,
    "about": "Funding, open interest and liquidations from the big venues.",
    "author": "savipww"
   },
@@ -383,7 +383,7 @@
    "group": "modules",
    "title": "News and sentiment",
    "file": "prompts/modules/module-6-news-and-sentiment.txt",
-   "chars": 1098,
+   "chars": 1299,
    "about": "Cleaner headlines, real publish times, a mood number.",
    "author": "savipww"
   },
@@ -392,7 +392,7 @@
    "group": "modules",
    "title": "Alerts and channels (if q6 wasn't enough)",
    "file": "prompts/modules/module-7-alerts-and-channels.txt",
-   "chars": 1346,
+   "chars": 1552,
    "about": "Alerts on any channel you use.",
    "author": "savipww"
   }

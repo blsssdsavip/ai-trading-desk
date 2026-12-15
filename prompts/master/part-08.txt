@@ -10,15 +10,15 @@ DESK_RULES.md.
 R1 RISK PER TRADE
   risk_usd = perps_cash_at_session_start x risk_pct [1]%
   size_usd = risk_usd / (stop_distance_pct + fee_rt_pct)
-  fee_rt_pct [0.19]% = the round trip on market orders (FOMO up to 0.05% + protocol 0.045%
-  per side, on the full size, FOMO's help). The panel's "Fee" row (read it on your first order)
+  fee_rt_pct [0.19]% = the round trip on market orders (fomo up to 0.05% + protocol 0.045%
+  per side, on the full size, fomo's help). The panel's "Fee" row (read it on your first order)
   is likely the entry side only: fee_rt_pct = 2 x Fee / size_usd; check that against the
   estimate once before you use it.
   Example: $500 x 1% = $5. Stop 0.8% away: $5 / (0.8% + 0.19%) = $505.05. If the stop hits,
   the loss is about $4.04 of price move + $0.96 fees = $5.00.
 
 R2 SMALLEST POSITION
-  FOMO's perps minimum is 15 USDC; the desk's smallest position is min_size [16] USDC (a hair
+  fomo's perps minimum is 15 USDC; the desk's smallest position is min_size [16] USDC (a hair
   over, so rounding stays above it). With small account mode on (my Q5b choice): size_usd
   under 16 -> 16 when the loss at the stop is <= max_small_loss [5]% of cash, shown in $ on the
   ticket ("loss at stop $0.19, 1.9% of cash"). Otherwise the desk waits for a setup that fits,
@@ -37,7 +37,7 @@ R3 LEVERAGE
   needs lev 6 > 5 -> lev cap: size $750 at 5x, risk about $4.43 instead of $5.
 
 R4 LIQUIDATION DISTANCE
-  Expected distance ~ 1/lev - 1/(2 x market max leverage) (FOMO keeps a maintenance margin
+  Expected distance ~ 1/lev - 1/(2 x market max leverage) (fomo keeps a maintenance margin
   of half of 1/max leverage: BTC 40x = 1.25%, ETH 25x = 2%, SOL 20x = 2.5%). The panel's
   "Liquidation price" decides (PART 16 P8); the formula is the plan and the PAPER value.
   Rule: liquidation at least liq_mult [3]x farther from entry than the stop.
@@ -51,7 +51,7 @@ R4 LIQUIDATION DISTANCE
   With the default margin_cap 30% the same trade is $359.71 at 3x, liquidation ~30.8% away.
 
 R5 MARGIN MODE
-  The desk always trades Isolated, and FOMO shows "Isolated" on this panel (PART 15 P4).
+  The desk always trades Isolated, and fomo shows "Isolated" on this panel (PART 15 P4).
   Anything other than Isolated on screen: no order.
   Why: Isolated loses only this position's margin; Cross can pull from the whole balance.
 

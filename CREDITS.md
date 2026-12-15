@@ -11,7 +11,7 @@
 | UI icons in the README (navigation, headings, tables) | [Lucide](https://lucide.dev) via Iconify, drawn on the site's dark tile (`assets/icons/ui/`, sources in `assets/src/lucide/`) | ISC |
 | Binance mark | Simple Icons 16.40.0 | CC0-1.0, mark belongs to Binance |
 | Repo owner avatars, Kalshi and Hyperliquid marks | Official GitHub org and user avatars, loaded from GitHub | Belong to their owners |
-| Fomo, Polymarket and Pump.fun logos | From their sites (`assets/logos/`) | Belong to their owners |
+| Pump, fomo and Polymarket logos | From their sites (`assets/logos/`) | Belong to their owners |
 | Grok logo | [Remix Icon](https://remixicon.com) `grok-ai-fill` via Iconify | Apache-2.0 |
 | Fonts in the art: Host Grotesk, JetBrains Mono | Google Fonts, license text in [assets/fonts/OFL.txt](assets/fonts/OFL.txt) | SIL OFL 1.1 |
 | Repo layout ideas (hero with dark and light versions, pick-your-path table, graveyard, ask-an-AI button, agent files) | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis), [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Ideas only, no text or data copied |

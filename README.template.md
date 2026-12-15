@@ -19,12 +19,13 @@
 [![License](https://img.shields.io/badge/license-MIT_+_CC_BY_4.0-f3f3f1?style=flat-square&labelColor=0a0a0a)](LICENSE)
 
 <a href="https://x.com/intent/follow?screen_name=savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/follow-dark.png"><img alt="Follow @savipww on X" src="assets/buttons/follow-light.png" height="48"></picture></a>&nbsp;
-<a href="{{FOMO}}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/trade-dark.png"><img alt="Trade here on Fomo" src="assets/buttons/trade-light.png" height="48"></picture></a>&nbsp;
+<a href="{{PUMP}}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/pump-dark.png"><img alt="Trade on Pump" src="assets/buttons/pump-light.png" height="48"></picture></a>&nbsp;
+<a href="{{FOMO}}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/trade-dark.png"><img alt="Trade on fomo" src="assets/buttons/trade-light.png" height="48"></picture></a>&nbsp;
 <a href="{{POLY}}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/predict-dark.png"><img alt="Predict here on Polymarket" src="assets/buttons/predict-light.png" height="48"></picture></a>&nbsp;
 <a href="https://grokbots.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/site-dark.png"><img alt="grokbots.trade" src="assets/buttons/site-light.png" height="48"></picture></a>&nbsp;<a href="https://aidesk.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/desk-dark.png"><img alt="aidesk.trade" src="assets/buttons/desk-light.png" height="48"></picture></a>&nbsp;
 <a href="https://t.me/+GrPfolvACZg2OTMy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/telegram-dark.png"><img alt="Telegram" src="assets/buttons/telegram-light.png" height="48"></picture></a>
 
-<sub>Fomo through the Trade here link: {{FOMO_PERK}}. {{POLY_PERK_CAP}}.</sub>
+<sub>Pump through the Trade on Pump link: {{PUMP_PERK}}. fomo through the Trade on fomo link: {{FOMO_PERK}}. {{POLY_PERK_CAP}}.</sub>
 
 **[[[I:grokbots]] Grok Bots](grok-bots/README.md)** &nbsp;·&nbsp;
 **[[[I:tools]] Tools](tools/README.md)** &nbsp;·&nbsp;
@@ -47,7 +48,7 @@
 Everything people sell as a "trading desk" in paid groups, laid out in the open: the bots, the agents, the data feeds, the prompts that tie them together and the rules that keep you alive. Pick any brain: Grok, Claude, Codex or Gemini. The desk is the same.
 
 - [[I:grokbots]] **{{N_BOTS}} Grok Bots**, every link checked, each labeled by how it trades: {{N_RESEARCH}} research only, {{N_APPROVE}} wait for your click, {{N_AUTO}} trade on their own.
-- [[I:tools]] **{{N_TOOLS}} open-source tools** with {{STARS_SUM}} GitHub stars between them: bots, agent desks, prediction market engines, data feeds. All pushed in the last 60 days.
+- [[I:tools]] **{{N_TOOLS}} open-source tools** with {{STARS_SUM}} GitHub stars between them: bots, agent desks, prediction market engines, data feeds. None archived; a quiet repo stays with its last push date.
 - [[I:hands]] **{{N_MCP}} MCP servers and CLIs** and **{{N_SKILLS}} skill packs**, so Claude Code, Codex or Gemini CLI can read markets and talk to exchanges.
 - [[I:prompts]] **{{N_PROMPTS}} desk prompts**: a 21-part master prompt that interviews you and builds the desk, {{N_LESSONS}} lessons, {{N_DAILY}} daily routines and {{N_MODULES}} modules.
 - [[I:checklists]] **Checklists** for rugs, fake bots, risk and going live, plus [levels](levels/README.md) from first bot to your own engine.
@@ -71,7 +72,7 @@ Everything people sell as a "trading desk" in paid groups, laid out in the open:
 |---|---|---|
 | [[I:learn]] **To learn without risking money** | [Lessons 1 to 4](prompts/README.md#lessons) | [Level 1](levels/README.md#level-1--beginner-watch-and-learn-week-1) |
 | <img src="assets/icons/meme.svg" width="20" height="20" align="top" alt=""> **An edge on memecoins** | [{{N_MEME}} memecoin Grok Bots](grok-bots/meme.md) | [Rug and scam checklist](checklists/rug-and-scam.md) |
-| <img src="assets/icons/perps.svg" width="20" height="20" align="top" alt=""> **To trade perps with an AI co-pilot** | [{{N_PERPS}} perps Grok Bots](grok-bots/perps.md) | [Master prompt](prompts/master/ALL.txt) on <img src="assets/logos/fomo.png" width="20" height="20" align="top" alt=""> [Fomo]({{FOMO}}) |
+| <img src="assets/icons/perps.svg" width="20" height="20" align="top" alt=""> **To trade perps with an AI co-pilot** | [{{N_PERPS}} perps Grok Bots](grok-bots/perps.md) | [Master prompt](prompts/master/ALL.txt) on <img src="assets/logos/pump.png" width="20" height="20" align="top" alt=""> [Pump]({{PUMP}}) or <img src="assets/logos/fomo.png" width="20" height="20" align="top" alt=""> [fomo]({{FOMO}}) |
 | <img src="assets/icons/pm.svg" width="20" height="20" align="top" alt=""> **Prediction markets** | [{{N_PM}} bots and tools](tools/README.md#prediction-markets) | [[GH:Kalshi]] [[GH:Polymarket]] [Kalshi and Polymarket bots](grok-bots/pm.md) |
 | [[I:terminal]] **Claude Code or Codex to run my desk** | [AGENTS.md](AGENTS.md) + [skills/trading-desk](skills/trading-desk/SKILL.md) | [MCP servers](tools/README.md#mcp-servers-and-clis) |
 | [[I:server]] **My own bot on my own server** | [Open trading bots](tools/README.md#open-trading-bots) | [Before you go live](checklists/before-you-go-live.md) |
@@ -91,7 +92,7 @@ Everything people sell as a "trading desk" in paid groups, laid out in the open:
 | [[I:engine]] **Engine** | Open bots and agent desks that run your rules 24/7 | [Bots](tools/README.md#open-trading-bots) · [Agents](tools/README.md#ai-agent-desks) |
 | [[I:playbook]] **Playbook** | Prompts that interview you, build, test and report | [Prompts](prompts/README.md) |
 | [[I:brakes]] **Brakes** | Risk rules, kill switch, scam checks | [Checklists](checklists/README.md) |
-| [[I:venue]] **Venue** | Where the orders go. Memecoins and perps: <img src="assets/logos/fomo.png" width="20" height="20" align="top" alt=""> Fomo, where savipww trades ({{FOMO_SHORT}} through the link). Prediction markets: <img src="assets/logos/polymarket.png" width="20" height="20" align="top" alt=""> Polymarket, where {{POLY_PERK_SHORT}} | [Trade here]({{FOMO}}) · [Predict here]({{POLY}}) |
+| [[I:venue]] **Venue** | Where the orders go. Memecoins and perps, your pick (perps on both go through Hyperliquid): <img src="assets/logos/pump.png" width="20" height="20" align="top" alt=""> Pump ({{PUMP_PERK}}) or <img src="assets/logos/fomo.png" width="20" height="20" align="top" alt=""> fomo, where savipww trades ({{FOMO_SHORT}} through the link). Prediction markets: <img src="assets/logos/polymarket.png" width="20" height="20" align="top" alt=""> Polymarket, where {{POLY_PERK_SHORT}} | [Trade on Pump]({{PUMP}}) · [Trade on fomo]({{FOMO}}) · [Predict here]({{POLY}}) |
 
 ### [[I:compare]] How this compares
 
@@ -120,7 +121,7 @@ Everything people sell as a "trading desk" in paid groups, laid out in the open:
 
 ## [[I:tools]] Open-source tools
 
-{{N_TOOLS}} repos, each checked with the GitHub API on {{CHECKED}}: exists, not archived, code pushed in the last 60 days, real star count. We did not run them: read the code before you hand anything a key.
+{{N_TOOLS}} repos, each checked with the GitHub API on {{CHECKED}}: exists, not archived, real star count; the last code push date sits next to each repo. We did not run them: read the code before you hand anything a key.
 
 | Shelf | Tools | What is on it |
 |---|--:|---|
@@ -186,7 +187,8 @@ Code MIT, written content and data CC BY 4.0. Bot names, descriptions and faces 
 **New bots, tools and desk setups, posted first on X.**
 
 <a href="https://x.com/intent/follow?screen_name=savipww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/follow-dark.png"><img alt="Follow @savipww on X" src="assets/buttons/follow-light.png" height="48"></picture></a>&nbsp;
-<a href="{{FOMO}}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/trade-dark.png"><img alt="Trade here on Fomo" src="assets/buttons/trade-light.png" height="48"></picture></a>&nbsp;
+<a href="{{PUMP}}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/pump-dark.png"><img alt="Trade on Pump" src="assets/buttons/pump-light.png" height="48"></picture></a>&nbsp;
+<a href="{{FOMO}}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/trade-dark.png"><img alt="Trade on fomo" src="assets/buttons/trade-light.png" height="48"></picture></a>&nbsp;
 <a href="{{POLY}}"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/predict-dark.png"><img alt="Predict here on Polymarket" src="assets/buttons/predict-light.png" height="48"></picture></a>&nbsp;
 <a href="https://grokbots.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/site-dark.png"><img alt="grokbots.trade" src="assets/buttons/site-light.png" height="48"></picture></a>&nbsp;<a href="https://aidesk.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/desk-dark.png"><img alt="aidesk.trade" src="assets/buttons/desk-light.png" height="48"></picture></a>&nbsp;
 <a href="https://t.me/+GrPfolvACZg2OTMy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/telegram-dark.png"><img alt="Telegram" src="assets/buttons/telegram-light.png" height="48"></picture></a>

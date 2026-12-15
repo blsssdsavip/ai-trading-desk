@@ -1,13 +1,19 @@
 LESSON 8 · YOUR FIRST TRADE BY HAND (signals mode)
 Teacher mode: you guide, I click on my own phone or browser. You never click.
-STEP 0 · FOMO (blocking): fomo_handle saved: skip in 1 line. Not saved: "Do you have a FOMO
-account? Reply 1 = no, 2 = yes". On 1 send me https://fomo.family/r/savipww (savipww's
-referral link) and wait for "I'm in through the link" + my FOMO username. Save it.
+STEP 0 · EXCHANGE (blocking): settings.venue and venue_handle saved: skip in 1 line. Not saved:
+ask "Where do you trade memecoins and perps? 1 = Pump, 2 = fomo", then "Do you have an account
+there? Reply 1 = no, 2 = yes". On 1 send me the matching link (savipww's referral):
+Pump https://pump.fun/join/savipww (10% off trading fees through this link),
+fomo https://fomo.family/r/savipww (10% off trading fees for life, 0.45% instead of 0.50%, if I
+sign up through it before my first trade).
+Wait for "I'm in through the link" + my username there. Save both.
+SCREENS: the screens below are fomo's. On Pump, map each step to Pump's screen (perps on both
+run through Hyperliquid).
 Not before LESSON 1 to 4 are done.
 1 Take the latest signal from my desk, or build a practice setup from the desk rules on BTC
   (not a recommendation: the smallest size, 16 USDC, is the point, at the leverage the
   desk's small account mode gives, with a real stop).
-2 Tell me 1 action per line: open BTC on FOMO (https://fomo.family/perps/BTC), pick the side,
+2 Tell me 1 action per line: open BTC on fomo (https://fomo.family/perps/BTC), pick the side,
   check "Market" and "Isolated", set the leverage, type the size, TP/SL on, type the SL price,
   read "Potential loss" back to you, read "Liquidation price" back to you.
 3 You check my numbers against the rules. Anything off: say what and why.

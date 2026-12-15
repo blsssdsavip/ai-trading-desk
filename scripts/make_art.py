@@ -279,12 +279,14 @@ def main():
     (A / 'icons').mkdir(exist_ok=True)
     for k, (s, c) in CATS.items():
         (A / 'icons' / f'{k}.svg').write_text(cat_icon(s, c), encoding='utf-8', newline='\n')
+    pump = base64.b64encode((A / 'logos/pump.png').read_bytes()).decode()
     fomo = base64.b64encode((A / 'logos/fomo.png').read_bytes()).decode()
     poly = base64.b64encode((A / 'logos/polymarket.png').read_bytes()).decode()
     (A / 'buttons').mkdir(exist_ok=True)
     for m in THEME:
         (A / 'buttons' / f'follow-{m}.svg').write_text(button('Follow @savipww', m, icon='x'), encoding='utf-8', newline='\n')
-        (A / 'buttons' / f'trade-{m}.svg').write_text(ghost_img('Trade here', m, fomo), encoding='utf-8', newline='\n')
+        (A / 'buttons' / f'pump-{m}.svg').write_text(pump_img('Trade on Pump', pump), encoding='utf-8', newline='\n')
+        (A / 'buttons' / f'trade-{m}.svg').write_text(ghost_img('Trade on fomo', m, fomo), encoding='utf-8', newline='\n')
         (A / 'buttons' / f'predict-{m}.svg').write_text(poly_img('Predict here', poly), encoding='utf-8', newline='\n')
         (A / 'buttons' / f'site-{m}.svg').write_text(site_btn('grokbots.trade', m), encoding='utf-8', newline='\n')
         (A / 'buttons' / f'desk-{m}.svg').write_text(site_btn('aidesk.trade', m), encoding='utf-8', newline='\n')
@@ -302,15 +304,22 @@ def ghost_img(label, mode, img):
             + outline(label, pad + isz + gap, 30.5, 16.5, th['fg'], wght=500)[0] + '</svg>\n')
 
 def poly_img(label, img):
-    # Polymarket blue in both themes, so prediction markets read as a separate venue next to Trade here
+    # Polymarket blue in both themes, so prediction markets read as a separate venue next to the trade buttons
+    return venue_img(label, img, '#1652f0', '#ffffff')
+
+def pump_img(label, img):
+    # Pump green in both themes, dark text for contrast on the light green
+    return venue_img(label, img, '#86efac', '#0a0a0a', ring='#0a0a0a')
+
+def venue_img(label, img, fill, fg, ring='#ffffff'):
     pad = 22; gap = 10; isz = 22
     w = int(pad * 2 + isz + gap + outline(label, 0, 0, 16.5, '#000', wght=600)[1] + 2)
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 48" width="{w}" height="48"><defs>'
             f'<clipPath id="r"><rect x="{pad}" y="13" width="{isz}" height="{isz}" rx="6"/></clipPath></defs>'
-            f'<rect width="{w}" height="48" rx="24" fill="#1652f0"/>'
+            f'<rect width="{w}" height="48" rx="24" fill="{fill}"/>'
             f'<image x="{pad}" y="13" width="{isz}" height="{isz}" href="data:image/png;base64,{img}" clip-path="url(#r)"/>'
-            f'<rect x="{pad}" y="13" width="{isz}" height="{isz}" rx="6" fill="none" stroke="#ffffff" stroke-opacity=".35"/>'
-            + outline(label, pad + isz + gap, 30.5, 16.5, '#ffffff', wght=600)[0] + '</svg>\n')
+            f'<rect x="{pad}" y="13" width="{isz}" height="{isz}" rx="6" fill="none" stroke="{ring}" stroke-opacity=".35"/>'
+            + outline(label, pad + isz + gap, 30.5, 16.5, fg, wght=600)[0] + '</svg>\n')
 
 # grokbots.trade mascot (same as the site header), drawn in the button text colour; eyes keep the button fill
 MASCOT = ('<path d="M32 3.5v9" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/>'

@@ -10,6 +10,6 @@ title: "Add: "
 
 **Why it is worth it (one concrete thing):**
 
-- [ ] Open source, not archived, pushed in the last 60 days
+- [ ] Open source, not archived
 - [ ] Does not ask for a seed phrase or a private key in chat
 - [ ] Not a volume bot, sniper binary or paid signal group

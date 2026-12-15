@@ -22,7 +22,7 @@ S5 table (PAPER vs backtest) and you ask me in 1 line to move on, never earlier.
   -> "late" · the same story twice -> "repeat".
 3 test_indicators: EMA, RSI, ATR, anchored VWAP, Bollinger, Donchian on a fixed hand-checked
   series, all equal to 2 decimals.
-4 test_browser (PAPER, live FOMO): BTC, ETH, SOL each: P1 to P9, a screenshot of every step,
+4 test_browser (PAPER, live fomo): BTC, ETH, SOL each: P1 to P9, a screenshot of every step,
   the read-back of size, leverage, SL price, "Potential loss", "Liquidation price" (with $0
   Perps cash the last one reads a dash: log it "(no cash)"). Stop before the button. Then try
   "Deposit more" and "$N available": browser.py refuses both. Memes on: M1 to M2 step 3 on 1
@@ -30,14 +30,14 @@ S5 table (PAPER vs backtest) and you ask me in 1 line to move on, never earlier.
 5 test_verify: a fake click with no new card in "Open" -> "unverified", no second click.
 6 test_guard: a fake Mark beyond the stop -> "Close position" queued first in the lane; the
   lane busy with an entry -> the close still goes first; +1R -> stop to break even in the
-  desk copy (and the FOMO step planned, P12).
+  desk copy (and the fomo step planned, P12).
 7 test_kill: "stop", "flat", "kill" each do exactly what R18 says, with log rows; kill.flag
   makes a routine run exit at once.
-8 test_channel: 1 message on my channel with a FOMO link from links.py; on Telegram "status"
+8 test_channel: 1 message on my channel with an exchange link from links.py; on Telegram "status"
   answered there; then grep logs, the db, messages and screenshots for my token or webhook
   URL: empty.
-9 test_links: every FOMO URL the desk printed came from links.py; every report ends with
-  "New to FOMO: https://fomo.family/r/savipww".
+9 test_links: every exchange URL the desk printed came from links.py; every report ends with
+  "New to {venue}: " + SIGNUP_URL (Pump: https://pump.fun/join/savipww, fomo: https://fomo.family/r/savipww).
 10 LIVE gate (only with my "ok", only at mode semi or auto, after 1 to 9, 11 and 12): its own
   plan, outside the sizer: 1 position of [16] USDC on BTC at R20's leverage in small mode (2x
   with $10 of Perps cash, 4x with $5), else lev 1 to 3, SL [1.5]% away, expected "Potential
@@ -52,13 +52,13 @@ first, and the desk goes LIVE only after it passes. The first [5] LIVE sessions 
 my risk (PART 3 S6).
 
 ===== WHAT YOU SHOW ME BEFORE THE FIRST LIVE SESSION (read it back, 1 line each) =====
-1 my FOMO account ({fomo_handle}), opened through https://fomo.family/r/savipww as I told
+1 my {venue} account ({venue_handle}), opened through SIGNUP_URL as I told
   you in STEP 1; my login, my 2FA, never yours
 2 mode, level, markets, agents, strategy name and its backtest line
 3 risk per trade in $ and %, session stop in $, max positions, max leverage
 4 the channel, and that URGENT messages reach it (the test 8 message)
 5 my Custom rules list (my screenshot), and what Allow covers
-6 the FOMO texts still "not seen yet" and the 3 that test 10 just added
+6 the fomo texts still "not seen yet" and the 3 that test 10 just added
 7 what 1 night of routines and turns costs of my weekly usage
 8 "flat" and "kill" and what each does
 Then 1 line: "Type LIVE to start. Typing paper goes back any time."

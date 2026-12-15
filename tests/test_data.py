@@ -9,13 +9,14 @@ def test_data_matches_schema_and_rules():
     assert validate.problems() == []
 
 
-def test_tools_are_recent_and_not_archived():
+def test_tools_are_checked_and_dated():
+    # 15.12: no 60-day rule. A quiet repo stays on the list; every tool carries its last push date and the check date
     d = json.load(open(ROOT / 'data/tools.json', encoding='utf-8'))
     from datetime import date
     checked = date.fromisoformat(d['checked'])
     for t in d['tools']:
-        age = (checked - date.fromisoformat(t['pushed'])).days
-        assert age <= 60, f"{t['repo']} last push {t['pushed']} is {age} days before the check"
+        assert date.fromisoformat(t['pushed']) <= checked, f"{t['repo']} pushed after the check date"
+        assert t['checked'] == d['checked'], f"{t['repo']} was not re-checked on {d['checked']}"
 
 
 def test_every_listed_page_exists():

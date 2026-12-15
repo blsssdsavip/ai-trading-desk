@@ -1,4 +1,4 @@
-"""Referral links live in one place (scripts/build.py FOMO and POLY). Hand-written files carry the literal link,
+"""Referral links live in one place (scripts/build.py PUMP, FOMO and POLY). Hand-written files carry the literal link,
 so a changed referral must be changed everywhere: this test fails on any stale copy."""
 import re
 from pathlib import Path
@@ -26,25 +26,39 @@ def test_every_polymarket_link_is_the_referral():
 
 def test_every_fomo_link_is_the_referral():
     bad = {u: f for u, f in links(r'https://fomo\.family/r/[^\s"\'<>)`]+').items() if u != build.FOMO}
-    assert bad == {}, f'stale Fomo referral, change it in scripts/build.py and here: {bad}'
+    assert bad == {}, f'stale fomo referral, change it in scripts/build.py and here: {bad}'
 
 
 def test_the_referral_is_used():
     assert links(re.escape(build.POLY)), 'POLY is not used anywhere'
     assert links(re.escape(build.FOMO)), 'FOMO is not used anywhere'
+    assert links(re.escape(build.PUMP)), 'PUMP is not used anywhere'
 
 
 def test_every_pumpfun_link_is_the_referral():
     bad = {u: f for u, f in links(r'https://pump\.fun/join/[^\s"\'<>)`]+').items() if u != build.PUMP}
-    assert bad == {}, f'stale Pump.fun referral, change it in scripts/build.py and here: {bad}'
+    assert bad == {}, f'stale Pump referral, change it in scripts/build.py and here: {bad}'
 
 
 def test_perks():
-    """The Fomo perk and the Polymarket fee line are written by hand in AGENTS.md, GROKBOT.md and the master prompt:
-    they must match scripts/build.py FOMO_PERK and POLY_PERK."""
+    """The Pump and fomo perks and the Polymarket fee line are written by hand in AGENTS.md, GROKBOT.md and the master prompt:
+    they must match scripts/build.py PUMP_PERK, FOMO_PERK and POLY_PERK."""
     root = Path(build.__file__).resolve().parent.parent
     agents = (root / 'AGENTS.md').read_text(encoding='utf-8')
-    assert build.FOMO_PERK in agents and build.POLY_PERK in agents
-    assert build.FOMO_PERK in (root / 'GROKBOT.md').read_text(encoding='utf-8')
+    assert build.FOMO_PERK in agents and build.POLY_PERK in agents and build.PUMP_PERK in agents
+    grokbot = (root / 'GROKBOT.md').read_text(encoding='utf-8')
+    assert build.FOMO_PERK in grokbot and build.PUMP_PERK in grokbot
     master = (root / 'prompts/master/ALL.txt').read_text(encoding='utf-8')
-    assert build.FOMO_PERK.split(' (')[0] in master and '0.45% instead of 0.50%' in master
+    assert build.FOMO_PERK.split(' (')[0] in master and '0.45% instead of 0.50%' in master and build.PUMP_PERK in master
+
+
+def test_pump_is_offered_wherever_fomo_is():
+    """Memecoins and perps run on Pump or fomo, the user picks: every hand-written file that sends the fomo signup link
+    sends the Pump one too (tool pages built for pump.fun carry only the Pump link, that is fine)."""
+    root = Path(build.__file__).resolve().parent.parent
+    hand = [root / 'AGENTS.md', root / 'GROKBOT.md', root / 'README.template.md', *(root / 'guides').glob('*.md'),
+            *(root / 'checklists').glob('*.md'), *(root / 'prompts').rglob('*.txt')]
+    alone = [str(p.relative_to(root)) for p in hand
+             if build.FOMO in (s := p.read_text(encoding='utf-8')).replace('{{FOMO}}', build.FOMO)
+             and build.PUMP not in s.replace('{{PUMP}}', build.PUMP)]
+    assert alone == [], f'fomo link without the Pump link: {alone}'

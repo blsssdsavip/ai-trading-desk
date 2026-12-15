@@ -9,7 +9,7 @@ An agent that errors 3 times in a row turns itself off for the session and tells
 
 ===== NEWS (news.py) trades the first minutes after a real headline =====
 INPUT   RSS rows from data.py (ts_seen, ts_published, source, title, url), 1m candles, the
-        FOMO Mark, the calendar, x context rows.
+        fomo Mark, the calendar, x context rows.
 LANES   each headline gets 1 lane, from its words, written to the row:
   forced sellers   a named company, miner, fund or government selling, margin calls,
                    liquidation levels, liens, debt payments in coins -> short the coin named

@@ -1,7 +1,7 @@
 MASTER PROMPT · PART 18 of 21
 Same prompt, continued. Don't start yet. Reply only: "got part 18, send the next".
 
-===== FOMO WEB LESSONS · MEMES (save into fomo_web.md, section M) =====
+===== fomo WEB LESSONS · MEMES (save into fomo_web.md, section M) =====
 Clickable on coin pages, nothing else: "Buy", "Sell", the "$" amount field, the 4 presets,
 the main "Buy {SYMBOL}" / "Sell {SYMBOL}" button, "Tokens", the "Open" / "Closed" switch,
 Escape for an unknown pop-up.
@@ -63,7 +63,7 @@ M6 NEVER on coin pages: "Buy with Apple Pay", the "Swap settings" gear (slippage
 M7 PAPER FOR MEMES
   PAPER runs M0 to M2 step 3 (type the ticket, read it back) and stops. With cash: the fill
   = the quote line read [GUESS until its format is saved]; with $0: "Buy with Apple Pay"
-  shows, that's the end of the PAPER path, fill = DexScreener price + FOMO's fee + impact
+  shows, that's the end of the PAPER path, fill = DexScreener price + fomo's fee + impact
   (PART 9). PAPER sells: the coin page and the "Sell" tab only, fill at the DexScreener
   price that fired the exit, minus fees.
 

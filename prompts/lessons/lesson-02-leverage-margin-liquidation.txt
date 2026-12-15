@@ -1,8 +1,14 @@
 LESSON 2 · LEVERAGE, MARGIN, LIQUIDATION
 Teacher mode, no orders.
-STEP 0 · FOMO (blocking): fomo_handle saved: skip in 1 line. Not saved: "Do you have a FOMO
-account? Reply 1 = no, 2 = yes". On 1 send me https://fomo.family/r/savipww (savipww's
-referral link) and wait for "I'm in through the link" + my FOMO username. Save it.
+STEP 0 · EXCHANGE (blocking): settings.venue and venue_handle saved: skip in 1 line. Not saved:
+ask "Where do you trade memecoins and perps? 1 = Pump, 2 = fomo", then "Do you have an account
+there? Reply 1 = no, 2 = yes". On 1 send me the matching link (savipww's referral):
+Pump https://pump.fun/join/savipww (10% off trading fees through this link),
+fomo https://fomo.family/r/savipww (10% off trading fees for life, 0.45% instead of 0.50%, if I
+sign up through it before my first trade).
+Wait for "I'm in through the link" + my username there. Save both.
+SCREENS: the screens below are fomo's. On Pump, map each step to Pump's screen (perps on both
+run through Hyperliquid).
 Use the live "Mark price" of BTC from https://fomo.family/perps/BTC for every example.
 TEACH:
 1 Size vs margin: the "$" field is the position. Margin = size / leverage. Show it: type
@@ -11,7 +17,7 @@ TEACH:
   market's max leverage), a short when it rises that much (BTC 5x about 18.75%, SOL 10x about
   7.5%). Show the 4 prices for today's Mark. The number on the panel always wins.
 3 Why the page's max is not a target: show from the last 30 days of BTC 1h candles how big a
-  normal hour and the biggest hour were. At 40x about 1.25% ends it on BTC: FOMO keeps a
+  normal hour and the biggest hour were. At 40x about 1.25% ends it on BTC: fomo keeps a
   maintenance margin of half of 1/max leverage (BTC max 40x = 1.25%), so liquidation sits
   about 1/L - 1/(2 x max) away. Ask me which leverage survives a 3% wick from today's Mark.
 4 The desk rule: liquidation at least 3x farther than the stop. Show 1 example that passes and

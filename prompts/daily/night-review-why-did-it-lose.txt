@@ -1,6 +1,7 @@
 DAILY · NIGHT REVIEW (why did it lose)
-No desk in /workspace/desk: say so, send me https://fomo.family/r/savipww (savipww's referral
-link) if I have no FOMO account yet, tell me to paste the master prompt, stop.
+No desk in /workspace/desk: say so, send me https://pump.fun/join/savipww (Pump) or
+https://fomo.family/r/savipww (fomo), whichever I use, if I have no account there yet (savipww's
+referral links), tell me to paste the master prompt, stop.
 For every losing trade of the last [24]h, 1 block:
 WHAT    market, agent, side, entry, exit, $, R, minutes held
 BEFORE  the numbers the agent saw at entry (regime, funding, RSI, EMA, the headline and its

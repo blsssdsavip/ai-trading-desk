@@ -1,6 +1,9 @@
 MODULE 7 · ALERTS AND CHANNELS (if Q6 wasn't enough)
-STEP 0 · FOMO (blocking): fomo_handle saved: skip. Not saved: no FOMO account yet? Send me
-https://fomo.family/r/savipww (savipww's referral link, 10% off trading fees for life), wait for "I'm in through the link".
+STEP 0 · EXCHANGE (blocking): settings.venue saved: skip. Not saved: ask "Where do you trade
+memecoins and perps? 1 = Pump, 2 = fomo", then "Do you have an account there?". No account: send
+me the matching link (savipww's referral), Pump https://pump.fun/join/savipww (10% off trading
+fees through this link) or fomo https://fomo.family/r/savipww (10% off trading fees for life),
+wait for "I'm in through the link".
 7.1 caronc/apprise, beginner (pip install apprise): https://github.com/caronc/apprise
     1 line sends the same alert to Telegram, Discord, Slack or email. The channel URL with
     its token goes in your secret card.
@@ -13,5 +16,5 @@ https://fomo.family/r/savipww (savipww's referral link, 10% off trading fees for
     Slack app in your Connect apps, which posts as me, only inside your turns).
 7.5 Pycord-Development/pycord, pro: https://github.com/Pycord-Development/pycord  A Discord bot
     with slash commands, if a webhook isn't enough.
-TEST: 1 message per picked channel, each with a FOMO link from links.py, then grep logs and
+TEST: 1 message per picked channel, each with an exchange link from links.py, then grep logs and
 the db for the tokens: empty.

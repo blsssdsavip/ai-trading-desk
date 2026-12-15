@@ -23,7 +23,7 @@ if __name__ == '__main__':
     for m in ('dark', 'light'):
         shot(ROOT / f'assets/hero-{m}.svg', ROOT / f'assets/banner-{m}.png')
     shot(ROOT / 'assets/hero-dark.svg', ROOT / 'assets/social-preview.png')
-    # buttons as 2x PNG: GitHub serves SVG with a CSP that blocks the embedded Fomo logo
+    # buttons as 2x PNG: GitHub serves SVG with a CSP that blocks the embedded Pump and fomo logos
     import re
     for f in sorted((ROOT / 'assets/buttons').glob('*.svg')):
         w = int(re.search(r'width="(\d+)"', f.read_text(encoding='utf-8')).group(1))

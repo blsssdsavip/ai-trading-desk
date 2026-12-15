@@ -30,7 +30,7 @@ TELEGRAM (both ways)
   You:
   - telegram.py, long polling getUpdates (no public port needed), timeout [30]s.
   - The first /start becomes owner_chat_id. Every other chat id is ignored and logged.
-  - Test: send me "Desk online · PAPER" with 1 FOMO link from links.py. Then I send "status"
+  - Test: send me "Desk online · PAPER" with 1 fomo link from links.py. Then I send "status"
     and it answers there. Show me both.
   - Messages over 4,000 characters are split. A 429 from Telegram: wait its retry_after.
   - Commands from Telegram are the same as here (PART 21); "yes {id}" approves a card.
@@ -40,7 +40,7 @@ DISCORD (webhook, 1 way)
   Me: Server Settings, Integrations, Webhooks, New Webhook, pick the channel, Copy Webhook
   URL. Put it in your secret card as DISCORD_WEBHOOK.
   You: POST {"content": "..."} to it, 2,000 characters max per message (split longer), on a
-  429 wait the retry_after it returns. Test: "Desk online · PAPER" + 1 FOMO link. Cards for
+  429 wait the retry_after it returns. Test: "Desk online · PAPER" + 1 fomo link. Cards for
   semi-auto post there with their id; I answer "yes {id}" here in this chat, and you write
   it into the approvals table (id, ts, answer). A "yes" older than the Q8 time = expired.
 
@@ -66,14 +66,14 @@ MESSAGE FORMATS (every channel, PAPER messages start with "PAPER · ")
             take {tp1}/{tp2} · size ${size} at {lev}x · risk ${risk} ·
             why: {1 line with numbers} · {link}"
   CARD     the same + "card {id} · yes {id} within {Q8} min"
-  FILLED   "Filled {SIDE} {MARKET} · ${size} at {lev}x · entry {fill} · stop {sl} on FOMO ·
+  FILLED   "Filled {SIDE} {MARKET} · ${size} at {lev}x · entry {fill} · stop {sl} on fomo ·
             verified"
   CLOSED   "Closed {MARKET} · {reason} · {+/-$N} ({R}R) · fees ${f} · funding ${fu}"
   BLOCKED  only when I asked for them ("blocks on"): "{AGENT} skipped {MARKET}: {reason}"
-  URGENT   "FOMO logged out. Take control and log in" · "Close {MARKET} by hand now
+  URGENT   "{venue} logged out. Take control and log in" · "Close {MARKET} by hand now
             {link}" · "Kill switch: {reason}" · "Restarted {what}"
-  REPORT   PART 21, ends with "New to FOMO: https://fomo.family/r/savipww"
-Every message that names a market carries its FOMO link from links.py (PART 6).
+  REPORT   PART 21, ends with "New to {venue}: " + SIGNUP_URL (PART 6)
+Every message that names a market carries its exchange link from links.py (PART 6).
 Quiet hours: none for URGENT. Everything else follows "mute HH-HH" if I set it.
 
 END OF PART 4 of 21. Wait for the next part.

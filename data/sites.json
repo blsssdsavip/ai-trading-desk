@@ -74,8 +74,16 @@
    "checked": "2026-12-11"
   },
   {
+   "id": "pump",
+   "name": "Pump",
+   "url": "https://pump.fun/join/savipww",
+   "category": "venue",
+   "what": "App to trade memecoins and perps (perps through Hyperliquid). 10% off trading fees through this link.",
+   "checked": "2026-12-15"
+  },
+  {
    "id": "fomo",
-   "name": "Fomo",
+   "name": "fomo",
    "url": "https://fomo.family/r/savipww",
    "category": "venue",
    "what": "App to trade memecoins and perps from one balance. savipww trades here.",

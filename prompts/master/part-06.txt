@@ -18,29 +18,29 @@ browser, runs the unit tests, prints "setup ok". Rerun it whenever an import fai
 desk/
   DESK_RULES.md  settings.json  change_log.jsonl  kill.flag (only when killed)
   main.py        event loop, heartbeats every [15]s per module, watchdog, restart counter
-  data.py        candles, FOMO page reads, news feeds, calendar (PART 7)
+  data.py        candles, fomo page reads, news feeds, calendar (PART 7)
   indicators.py  rules.py (every number from settings.json, nothing hardcoded)
   agents/        chief.py news.py trend.py range.py funding.py flush.py memes.py
   sizer.py guard.py executor.py
   journal.py     trade notes and reviews (PART 19)
   recovery.py    the failure playbook (PART 19)
-  browser.py     THE ONLY module that touches FOMO web (PART 14)
-  fomo_web.md    the FOMO WEB LESSONS (PART 15, 16 and 18), grows with every "not seen yet"
+  browser.py     THE ONLY module that touches fomo web (PART 14)
+  fomo_web.md    the fomo WEB LESSONS (PART 15, 16 and 18), grows with every "not seen yet"
   links.py notify.py telegram.py backtest.py report.py
   tests/  logs/  logs/raw/  logs/fail/  logs/orders/  reports/  journal/
   setup.sh requirements.txt
 
-links.py (the only place FOMO links are built):
-  SIGNUP_URL = "https://fomo.family/r/savipww"
+links.py (the only place exchange links are built; the page URLs below are fomo's, on Pump use Pump's):
+  SIGNUP_URL = {"pump": "https://pump.fun/join/savipww", "fomo": "https://fomo.family/r/savipww"}[settings.venue]
   def perp_url(symbol): return f"https://fomo.family/perps/{symbol}"
   def coin_url(mint): return f"https://fomo.family/tokens/solana/{mint}"
   def profile_url(handle): return f"https://fomo.family/profile/{handle.lstrip('@')}"
 Every signal, fill, report and chat answer that names a market carries its link from here.
-Every report ends with 1 line: "New to FOMO: " + SIGNUP_URL. Never shorten a FOMO link.
+Every report ends with 1 line: "New to {venue}: " + SIGNUP_URL. Never shorten an exchange link.
 
 DATA MODEL (SQLite)
   candles    (market, tf, ts, o, h, l, c, v, source)
-  fomo_tape  (market, ts, mark, oi_usd, funding_1h_pct, max_lev)   from the FOMO page
+  fomo_tape  (market, ts, mark, oi_usd, funding_1h_pct, max_lev)   from the fomo page
   news       (id, ts_seen, ts_published, source, title, url, lane, verdict, reason)
   feed_delay (source, day, median_delay_s, n)
   calendar   (event, ts_local, source_url, confirmed)
@@ -55,7 +55,7 @@ DATA MODEL (SQLite)
   journal    (position_id, thesis, plan, what_happened, rule_that_closed, lesson, grade)
   incidents  (id, ts, kind, detail, action, resolved_ts)
   settings_history, change_log, heartbeats
-FOMO is the truth, the db is a copy: on every start read "Your positions" (R16) first.
+fomo is the truth, the db is a copy: on every start read "Your positions" (R16) first.
 
 SMOKE TEST (no keys, from your command line, 1 raw answer each to logs/raw/)
   candles BTC 1m: https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=60

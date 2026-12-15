@@ -5,7 +5,7 @@ Thanks for helping. One entry per PR is easiest to review.
 ## Add a tool
 
 1. Add one object to `data/tools.json`. The fields are in `data/schema/tools.schema.json`.
-2. It must be open source, not archived, and pushed in the last 60 days. Put the real star count from the GitHub API and today's date in `checked`.
+2. It must be open source and not archived. A quiet repo is fine: the list shows its last push date. Put the real star count from the GitHub API and today's date in `checked`.
 3. `what` says what it does for a trader in one sentence. `why` says what makes it worth it, concretely. No hype words, no profit claims, no long dashes.
 4. Run `python scripts/build.py` and `python -m pytest -q`. Commit the generated pages too.
 

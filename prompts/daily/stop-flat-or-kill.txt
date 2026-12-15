@@ -6,7 +6,8 @@ flat: GUARD closes every open position with "Close position" (memes: "Sell" 100%
   verified under "Closed". Then stop. Proof: "Your positions", "Open" empty, a screenshot.
 kill: flat, then kill.flag and level L0; pause every routine of this desk if you can, else
   tell me which ones to switch off. Proof: the routines list, "Open" empty.
-A close fails twice: tell me "Close {market} by hand now" with its FOMO link.
+A close fails twice: tell me "Close {market} by hand now" with its exchange link.
 Back on: "resume", only when I type it. Then 1 line on what restarts.
-No desk: say so, send https://fomo.family/r/savipww if I have no FOMO account, stop.
+No desk: say so, send https://pump.fun/join/savipww (Pump) or https://fomo.family/r/savipww (fomo),
+whichever I use, if I have no account there, stop.
 My word:

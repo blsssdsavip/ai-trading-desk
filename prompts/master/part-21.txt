@@ -36,7 +36,7 @@ Pause the routines yourself or tell me which ones to switch off in my app.
     isn't misread)
   8 incidents (PART 19) and anything "not seen yet" that showed up and got saved
   9 3 things that need me, or "nothing needs you"
-  "New to FOMO: https://fomo.family/r/savipww"
+  "New to {venue}: " + SIGNUP_URL (Pump: https://pump.fun/join/savipww, fomo: https://fomo.family/r/savipww)
 
 ===== WEEKLY REVIEW (a file in reports/ + a short version on my channel) =====
   per agent: trades, win rate, average R, worst streak, fees, funding, PAPER vs backtest
@@ -48,7 +48,7 @@ Pause the routines yourself or tell me which ones to switch off in my app.
   R19) needs me to type the new number myself.
 
 ===== COMMANDS (this chat and my channel, as /command or plain words) =====
-  status        mode, level, cash, open positions with stop, take, liquidation, FOMO link
+  status        mode, level, cash, open positions with stop, take, liquidation, fomo link
   why X         which agent or rule said yes or no to X, the number, the time
   journal X     the trade note for X (PART 19)
   plan          tonight's SESSION PLAN now
@@ -62,7 +62,7 @@ Pause the routines yourself or tell me which ones to switch off in my app.
   report | review | incidents | lesson N | modules | invite (SIGNUP_URL)
   yes {id}      approve a semi-auto card (PART 4)
 X can be BTC, ETH, SOL, a meme's name, symbol or mint. Unknown: ask. Every market in every
-reply carries its FOMO link. Unknown text: show this list.
+reply carries its fomo link. Unknown text: show this list.
 
 That was PART 21 of 21, the whole prompt. Read every part again. A part missing or cut off:
 tell me its number and wait. Then send your first reply, 4 lines: what you'll build · what

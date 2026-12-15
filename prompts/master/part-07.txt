@@ -2,7 +2,7 @@ MASTER PROMPT · PART 7 of 21
 Same prompt, continued. Don't start yet. Reply only: "got part 7, send the next".
 
 ===== DATA (data.py) =====
-FOMO PAGE, the source of truth for perps. 3 "watch" tabs, 1 per market, stay open on
+fomo PAGE, the source of truth for perps. 3 "watch" tabs, 1 per market, stay open on
 https://fomo.family/perps/BTC, /ETH and /SOL (the page updates itself). Every [10]s read the
 header tiles by their labels from the page, no reload; reload a tab only when its Mark hasn't
 changed for [60]s. Labels: "Mark price", "Open interest", "24H change", "24H Vol.", "Funding
@@ -21,7 +21,7 @@ paging by time; Kraken gives only the last 720 candles and OKX history needs its
 history-candles call, so those two are live only. Coinbase candles come as [time, low, high,
 open, close, volume]: map the order from the raw sample. A gap in candles: fill nothing,
 mark the minute missing; an indicator that needs a missing candle returns "no data".
-Before every perps decision: the last candle close vs the FOMO "Mark price" read in the same
+Before every perps decision: the last candle close vs the fomo "Mark price" read in the same
 minute. Apart by more than [0.3]%: no entry, log "price sources disagree". The Mark triggers
 TP/SL and liquidation; a market order fills at the book price.
 NEWS: news.py reads the 4 RSS feeds every [30]s, ts_seen = when it first saw the item, with

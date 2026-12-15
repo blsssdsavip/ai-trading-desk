@@ -1,13 +1,13 @@
 MASTER PROMPT · PART 16 of 21
 Same prompt, continued. Don't start yet. Reply only: "got part 16, send the next".
 
-===== FOMO WEB LESSONS · PERPS 2 of 2 =====
+===== fomo WEB LESSONS · PERPS 2 of 2 =====
 P8 READ THE ROWS (under the TP/SL block)
   "Liquidation price": a number now. Check R4 against the stop with this number.
   "Est. slippage": check R10. "Fee": log it and use it as R1 says.
   A row still shows a dash after [5]s: LIVE = no order "panel not ready"; PAPER with $0 Perps
   cash = expected, use the PAPER MODEL numbers (PART 9).
-  FOMO warns when a stop sits at or past the liquidation price: that warning = abort.
+  fomo warns when a stop sits at or past the liquidation price: that warning = abort.
 P9 THE MAIN BUTTON (the wide button at the bottom of the panel)
   Read its text. Never click it while it says "Enter position size" (no size) or
   "Insufficient balance" (LIVE: not enough Perps cash, push me, I transfer myself; PAPER with
@@ -17,7 +17,7 @@ P9 THE MAIN BUTTON (the wide button at the bottom of the panel)
   save the exact text here, show me before the first LIVE click. Any other text: abort
   "button text unknown".
   PAPER: stop here. Screenshot, paper fill per PART 9, clear the panel, done.
-  LIVE: click it once. FOMO's help says the web has no separate confirm screen. A window
+  LIVE: click it once. fomo's help says the web has no separate confirm screen. A window
   appears anyway: screenshot, read it to me, press nothing in it, add it here.
 P10 VERIFY (every click, within [30]s)
   Under the panel: "Your positions", click "Perps". "Open" and "Closed" are 1 switch: click
@@ -26,12 +26,12 @@ P10 VERIFY (every click, within [30]s)
   Then R16. No card in [30]s: "unverified", screenshot, push me, never click that order
   again. Red text anywhere: copy it word for word into the order row and push it to me.
   Never retry with a different size on your own.
-P11 CLOSE (not seen yet, from FOMO's help pages)
+P11 CLOSE (not seen yet, from fomo's help pages)
   On the position card: "Close position" closes at market. The first time it opens a
   window: screenshot every field, save the texts here (does it take a size or a %?), then
   finish the close. Done when the card leaves "Open" and the trade shows under "Closed".
   Close fails twice: GUARD pushes me "Close {market} by hand now" + perp_url.
-P12 MOVE THE STOP (not seen yet, from FOMO's help pages)
+P12 MOVE THE STOP (not seen yet, from fomo's help pages)
   The pencil next to "Take Profit/Stop Loss" on the card edits them (or a click on the TP or
   SL price). Used only to tighten: to break even at +1R, then along the trail. Type prices,
   never the "%" fields (P7). It fails: GUARD keeps its own stop (R14) and closes with P11
@@ -58,11 +58,11 @@ WHEN THINGS GO WRONG ON A PERPS PAGE
   The Mark doesn't move for [60]s: reload that tab; still frozen: R18 if a position is open.
   A pop-up you don't know: Escape once, screenshot, ask me. Never click "OK" on it. A window
   with a checkbox about me: P2.
-  "Limit price is too low" / "Limit price is too high" (FOMO's help): you picked Limit by
+  "Limit price is too low" / "Limit price is too high" (fomo's help): you picked Limit by
   mistake: back to "Market" (P3).
   A login screen or an empty header: logged out (PART 5 E, PART 19 RECOVERY).
   The page froze: reload. Chrome froze: restart Chrome with the same profile, prove the
   session with the header screenshot before the next click.
-  Your numbers and FOMO's disagree after a click: FOMO is the truth (R16).
+  Your numbers and fomo's disagree after a click: fomo is the truth (R16).
 
 END OF PART 16 of 21. Wait for the next part.

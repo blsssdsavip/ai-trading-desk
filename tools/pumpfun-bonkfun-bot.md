@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [chainstacklabs/pumpfun-bonkfun-bot](https://github.com/chainstacklabs/pumpfun-bonkfun-bot) |
-| Stars | 1,114 (on 2026-12-14) |
+| Stars | 1,116 (on 2026-12-15) |
 | Last code push | 2026-12-13 |
 | License | Apache-2.0 |
 | Built with | Python |
@@ -23,10 +23,10 @@
 
 ## Where to trade
 
-It works with pump.fun coins. No Pump.fun account yet? [Sign up through this link](https://pump.fun/join/savipww) (the author's referral).
+It works with pump.fun coins. No Pump account yet? [Sign up through this link](https://pump.fun/join/savipww) (the author's referral).
 
 ---
 
 **[<img src="../assets/icons/ui/home.svg" width="20" height="20" align="top" alt=""> Home](../README.md)** · **[<img src="../assets/icons/ui/grokbots.svg" width="20" height="20" align="top" alt=""> Grok Bots](../grok-bots/README.md)** · **[<img src="../assets/icons/ui/tools.svg" width="20" height="20" align="top" alt=""> Tools](../tools/README.md)** · **[<img src="../assets/icons/ui/prompts.svg" width="20" height="20" align="top" alt=""> Prompts](../prompts/README.md)** · **[<img src="../assets/icons/ui/checklists.svg" width="20" height="20" align="top" alt=""> Checklists](../checklists/README.md)** · **[<img src="../assets/icons/ui/levels.svg" width="20" height="20" align="top" alt=""> Levels](../levels/README.md)** · **[<img src="../assets/icons/ui/graveyard.svg" width="20" height="20" align="top" alt=""> Graveyard](../graveyard.md)**
 
-[![Follow @savipww](https://img.shields.io/badge/Follow-@savipww-0a0a0a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=savipww) [![Trade here](https://img.shields.io/badge/Trade_here-Fomo-0a0a0a?style=for-the-badge)](https://fomo.family/r/savipww) [![Predict here](https://img.shields.io/badge/Predict_here-Polymarket-1652f0?style=for-the-badge)](https://polymarket.com/?r=grokbots) [![grokbots.trade](https://img.shields.io/badge/site-grokbots.trade-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://grokbots.trade)
+[![Follow @savipww](https://img.shields.io/badge/Follow-@savipww-0a0a0a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=savipww) [![Trade on Pump](https://img.shields.io/badge/Trade_on-Pump-86efac?style=for-the-badge&labelColor=0a0a0a)](https://pump.fun/join/savipww) [![Trade on fomo](https://img.shields.io/badge/Trade_on-fomo-0a0a0a?style=for-the-badge)](https://fomo.family/r/savipww) [![Predict here](https://img.shields.io/badge/Predict_here-Polymarket-1652f0?style=for-the-badge)](https://polymarket.com/?r=grokbots) [![grokbots.trade](https://img.shields.io/badge/site-grokbots.trade-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://grokbots.trade)

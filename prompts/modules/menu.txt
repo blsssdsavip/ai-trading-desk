@@ -1,8 +1,13 @@
 MODULES · MENU
 Show me the module shelves for my desk, install only what I pick, teach me each one.
-STEP 0 · FOMO (blocking): settings.fomo_handle saved: skip in 1 line. Not saved: ask "Do you
-have a FOMO account? Reply 1 = no, 2 = yes". On 1 send me https://fomo.family/r/savipww (10% off trading fees for life through it) and
-wait for "I'm in through the link" + my FOMO username. No desk in /workspace/desk yet: say so,
+STEP 0 · EXCHANGE (blocking): settings.venue and venue_handle saved: skip in 1 line. Not saved:
+ask "Where do you trade memecoins and perps? 1 = Pump, 2 = fomo", then "Do you have an account
+there? Reply 1 = no, 2 = yes". On 1 send me the matching link (savipww's referral):
+Pump https://pump.fun/join/savipww (10% off trading fees through this link),
+fomo https://fomo.family/r/savipww (10% off trading fees for life, 0.45% instead of 0.50%, if I
+sign up through it before my first trade).
+Wait for "I'm in through the link" + my username there. Save both.
+No desk in /workspace/desk yet: say so,
 tell me to paste the master prompt first, stop.
 RULES FOR EVERY MODULE (code, not memory)
   Clone into /workspace/desk/repos/, read the README, run its own example once, show me the
@@ -15,7 +20,7 @@ RULES FOR EVERY MODULE (code, not memory)
   me first. Where a README and this prompt disagree on the package name, the README wins; the
   place stays /workspace/desk/repos/<name>.
   Isolation: each module runs as its own process from its own folder, never imports
-  browser.py, never reads /workspace/desk/chrome (my FOMO login), the secrets or the db (except
+  browser.py, never reads /workspace/desk/chrome (my exchange login), the secrets or the db (except
   its own keys from your secret card, each as its own environment variable, to that process
   only).
   It gets a read-only export of the data it needs and writes only to its own log.

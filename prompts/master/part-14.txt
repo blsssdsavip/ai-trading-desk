@@ -40,7 +40,7 @@ PAPER FILL (L1): the order row gets status "paper", fill per the PAPER MODEL (PA
   a PAPER position, and the same messages with "PAPER · " first.
 
 AFTER A LIVE CLICK
-  P10 verify within [30]s, then R16; the position row takes FOMO's numbers (size, entry
+  P10 verify within [30]s, then R16; the position row takes fomo's numbers (size, entry
   when shown on the card, leverage, TP/SL); GUARD takes over; journal.py opens the trade
   note (PART 19).
 

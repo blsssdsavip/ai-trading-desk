@@ -11,11 +11,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO = 'blsssdsavip/ai-trading-desk'
-FOMO = 'https://fomo.family/r/savipww'      # memecoins and perps
-POLY = 'https://polymarket.com/?r=grokbots'  # prediction markets. Change a referral here only: tests/test_referrals.py fails on any stale copy
-FOMO_PERK = '10% off trading fees for life (0.45% instead of 0.50%) if you sign up through it before your first trade'  # what the Fomo link gives the user
+PUMP = 'https://pump.fun/join/savipww'       # memecoins and perps, venue 1 (perps through Hyperliquid)
+FOMO = 'https://fomo.family/r/savipww'      # memecoins and perps, venue 2 (perps through Hyperliquid)
+POLY = 'https://polymarket.com/?r=grokbots'  # prediction markets. Change a referral here only (PUMP, FOMO, POLY): tests/test_referrals.py fails on any stale copy
+FOMO_PERK = '10% off trading fees for life (0.45% instead of 0.50%) if you sign up through it before your first trade'  # what the fomo link gives the user
+PUMP_PERK = '10% off trading fees through this link'  # what the Pump link gives the user
 POLY_PERK = 'limit orders on Polymarket pay zero fees'  # Polymarket's own fee rule, the link itself adds nothing
-PUMP = 'https://pump.fun/join/savipww'       # only on tools built for pump.fun. Same rule: change it here, the test catches stale copies
 SITE = 'https://grokbots.trade'
 
 def load(name, key):
@@ -84,7 +85,8 @@ FOOT_NAV = ('**[[[I:home]] Home]({r}README.md)** · **[[[I:grokbots]] Grok Bots]
 def footer(rel):
     return (f'\n---\n\n{FOOT_NAV.format(r=rel)}\n\n'
             f'[![Follow @savipww](https://img.shields.io/badge/Follow-@savipww-0a0a0a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=savipww) '
-            f'[![Trade here](https://img.shields.io/badge/Trade_here-Fomo-0a0a0a?style=for-the-badge)]({FOMO}) '
+            f'[![Trade on Pump](https://img.shields.io/badge/Trade_on-Pump-86efac?style=for-the-badge&labelColor=0a0a0a)]({PUMP}) '
+            f'[![Trade on fomo](https://img.shields.io/badge/Trade_on-fomo-0a0a0a?style=for-the-badge)]({FOMO}) '
             f'[![Predict here](https://img.shields.io/badge/Predict_here-Polymarket-1652f0?style=for-the-badge)]({POLY}) '
             f'[![grokbots.trade](https://img.shields.io/badge/site-grokbots.trade-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://grokbots.trade)\n')
 
@@ -99,7 +101,7 @@ def tool_table(ts, rel):
 
 def tools_index(D):
     out = ['# [[I1:tools]] Open-source tools', '',
-           f'{len(D["tools"])} repos, each checked with the GitHub API on {D["checked"]}: it exists, it is not archived, it had a code push in the last 60 days. '
+           f'{len(D["tools"])} repos, each checked with the GitHub API on {D["checked"]}: it exists and it is not archived; the last code push date is shown, a quiet repo stays listed. '
            'Stars are the real count on that day. We did not run their code; read it before you give it a key.', '']
     out.append(' · '.join(f'[{lab}](#{anchor(lab)}) <sub>{len(by(D["tools"], "category", c))}</sub>' for c, lab, _ in TOOL_CATS
                           if by(D['tools'], 'category', c)))
@@ -112,7 +114,7 @@ def tools_index(D):
     out += ['## Websites worth a bookmark', '', 'Not repos, so no stars. Each answered on ' + D['checked'] + '.', '', '| Site | What it is for |\n|---|---|', site_rows, '']
     return '\n'.join(out) + footer('../')
 
-# tools built for trading on pump.fun / PumpSwap: only these pages carry the Pump.fun referral (an explicit list, not a word match)
+# tools built for trading on pump.fun / PumpSwap: only these pages carry the Pump referral (an explicit list, not a word match)
 PUMP_TOOLS = {'pumpfun-bonkfun-bot', 'kaiser-charon', 'pumpfun-cli', 'pumpclaw', 'sol-trade-sdk', 'pumpgrok'}
 
 def found_via(s):
@@ -140,7 +142,7 @@ def tool_page(t):
             f'## Before you plug it in\n\n- Read the README and the install script before running anything.\n'
             f'- Give it a read-only or trade-only API key. Never a withdrawal key, never a seed phrase.\n'
             f'- Start with the smallest size it allows and the [risk rules](../checklists/risk-rules.md) next to you.{via}\n'
-            + (f'\n## Where to trade\n\nIt works with pump.fun coins. No Pump.fun account yet? [Sign up through this link]({PUMP}) (the author\'s referral).\n'
+            + (f'\n## Where to trade\n\nIt works with pump.fun coins. No Pump account yet? [Sign up through this link]({PUMP}) (the author\'s referral).\n'
                if t['id'] in PUMP_TOOLS else '')
             + footer('../'))
 
@@ -262,7 +264,7 @@ def ask_url(base, q):
 ASK = ("I just found https://github.com/" + REPO + " , one repo with a full AI trading desk: {bots} checked Grok Bots, {tools} open-source "
        "trading tools and MCP servers, {prompts} desk prompts and risk checklists. Ask me 3 quick questions one at a time (what I trade: memecoins, "
        "perps or prediction markets; how hands-on I want it: research only, I click, or it trades inside my limits; which AI I use). Then pick my starter desk from that repo only, for the app I use (AGENTS.md step 2: Grok Bots on Grok Bot; MCP servers, skills and a safety scan on "
-       "Claude Code, Codex or Gemini CLI), my first 5 risk rules with numbers I choose, and the exact first 3 steps. Step 0 is always the exchange for what I trade: memecoins and perps run on Fomo, prediction markets on Polymarket. If I have no account there yet, give me the link (Fomo: " + FOMO + " , it gives " + FOMO_PERK.replace('you sign', 'I sign').replace('your first', 'my first') + ". Polymarket: " + POLY + " , where " + POLY_PERK + ") and wait until I say done. No profit promises.")
+       "Claude Code, Codex or Gemini CLI), my first 5 risk rules with numbers I choose, and the exact first 3 steps. Step 0 is always the exchange for what I trade: memecoins and perps run on Pump or fomo (ask me which), prediction markets on Polymarket. If I have no account there yet, give me the matching link (Pump: " + PUMP + " , it gives " + PUMP_PERK + ". fomo: " + FOMO + " , it gives " + FOMO_PERK.replace('you sign', 'I sign').replace('your first', 'my first') + ". Polymarket: " + POLY + " , where " + POLY_PERK + ") and wait until I say done. No profit promises.")
 
 def readme(D):
     tpl = (ROOT / 'README.template.md').read_text(encoding='utf-8')
@@ -304,7 +306,7 @@ def readme(D):
         'SAFETY_ROWS': '\n'.join(tool_row(x, '') for x in by(t, 'category', 'safety')),
         'SITE_ROWS': '\n'.join(f'| **[{md(s["name"])}]({s["url"]})** | {md(s["what"])} |' for s in D['sites'] if s['category'] == 'safety'),
         'GRAVE_TOP': ', '.join(f'**{g["repo"].split("/")[1]}** ({GKIND[g["kind"]].split(" ", 1)[1].lower()})' for g in grave[:6]),
-        'REPO': REPO, 'FOMO': FOMO, 'POLY': POLY, 'FOMO_PERK': FOMO_PERK, 'POLY_PERK': POLY_PERK, 'FOMO_SHORT': FOMO_PERK.split(' (')[0], 'POLY_PERK_CAP': POLY_PERK[0].upper() + POLY_PERK[1:], 'POLY_PERK_SHORT': POLY_PERK.replace(' on Polymarket', ''),
+        'REPO': REPO, 'PUMP': PUMP, 'PUMP_PERK': PUMP_PERK, 'FOMO': FOMO, 'POLY': POLY, 'FOMO_PERK': FOMO_PERK, 'POLY_PERK': POLY_PERK, 'FOMO_SHORT': FOMO_PERK.split(' (')[0], 'POLY_PERK_CAP': POLY_PERK[0].upper() + POLY_PERK[1:], 'POLY_PERK_SHORT': POLY_PERK.replace(' on Polymarket', ''),
     }
     for k, v in vals.items():
         tpl = tpl.replace('{{' + k + '}}', str(v))

@@ -8,7 +8,7 @@ VETOES (always on, for every agent)
   OI down >= [5]% in 4h while price moves = the move is ending, no new entry that way.
   Under 4h of fomo_tape rows = OI "no data": the OI vetoes stay closed until 4h of rows exist.
 FLIP LONG (half risk)
-  after a >= [5]% 4h drop, funding on the FOMO page drops from >= +[0.001]%/h to
+  after a >= [5]% 4h drop, funding on the fomo page drops from >= +[0.001]%/h to
   <= -[0.003]%/h within [2]h (shorts now pay longs), and a 15m candle closes above EMA(20)
   on 15m. Stop under the 4h low. Take 2R. Time stop [4]h.
 FLIP SHORT the mirror after a >= [5]% 4h rise with funding going from <= -[0.001]%/h to
@@ -43,7 +43,7 @@ OUTPUT {"agent":"flush","market","side","entry","stop","take","flush_from","flus
   3 NIGHT MEMES  MEMES only (PART 17): Solana graduates, 4 kill lines + 5 audit layers,
                  dip entry, ticket [$25], night stop [15]%.
   4 MIXED        NEWS + TREND + MEMES, perps risk 0.5%, memes ticket [$15].
-  5 STARTER      SIGNALS mode only, TREND + NEWS read-only: setups with numbers and FOMO links,
+  5 STARTER      SIGNALS mode only, TREND + NEWS read-only: setups with numbers and fomo links,
                  no order screen at all. Best first week for the New path.
 A preset is a starting point. The STRATEGY BUILDER (PART 3) still backtests it on my numbers
 before PAPER, and S5 still decides when it moves on.
@@ -52,9 +52,9 @@ before PAPER, and S5 still decides when it moves on.
 Every "go" from SIZER becomes a message instead of an order, to my channel (PART 4):
   "{AGENT} · {SIDE} {MARKET} · entry ~{mark} · stop {sl} ({dist}%) · take {tp1} / {tp2}
    size ${size} at {lev}x · risk ${risk} · why: {1 line with numbers} · {perp_url}"
-then the steps to place it on FOMO myself:
+then the steps to place it on fomo myself:
   "Market, Isolated, {lev}x leverage, size ${size}, TP/SL on, SL price {sl}, TP price {tp},
-   check Potential loss about -${risk - fees} (FOMO leaves fees out of it) and Liquidation
+   check Potential loss about -${risk - fees} (fomo leaves fees out of it) and Liquidation
    price farther than {liq_floor}."
 Same rules, same blocks, same logs. Each signal gets a PAPER position, so the report shows
 what the signals did. I can answer "took it" or "skipped: reason"; both go to the journal.

@@ -36,17 +36,17 @@ Each case: what you see -> what you do -> what proves it's fixed. Positions firs
 3 Chrome crashed or closed
   -> restart it with /workspace/desk/chrome, reopen the 4 tabs -> the header screenshot
   (my cash, my avatar) before the next click.
-4 FOMO logged out (login screen, empty header, "cash" missing)
+4 fomo logged out (login screen, empty header, "cash" missing)
   -> no new entries; GUARD keeps reading the Mark while the watch tabs show it; URGENT
-  "FOMO logged out. Take control and log in"; after I'm back: header proof + reconcile.
+  "{venue} logged out. Take control and log in"; after I'm back: header proof + reconcile.
   Logged out with positions open for [10] min: R18 kill (flat as soon as the session is back).
-5 A FOMO text isn't where the lessons say (a redesign)
+5 A fomo text isn't where the lessons say (a redesign)
   -> no click at all, screenshot to logs/fail/, a diff against fomo_web.md, ask me. GUARD
   falls back to "Close position by hand" pushes for open positions.
 6 The Mark is frozen or the watch tab lost its numbers -> reload the tab; still frozen
   for [3] min with positions open: R18.
 7 The candle source is down -> the backup source; both down: no new entries, GUARD keeps
-  using the FOMO Mark.
+  using the fomo Mark.
 8 An RSS feed is down or late -> it's skipped and counted in feed_delay; all 4 down: NEWS
   off till they return, CHIEF says so.
 9 A routine didn't run (no row for its slot) -> the next run writes the gap into

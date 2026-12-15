@@ -5,15 +5,15 @@ Same prompt, continued. Don't start yet. Reply only: "got part 10, send the next
 Loop every [10]s per open position, checks in this order; the first that fires acts:
   1 kill.flag or my "flat": close everything (P11), then stop.
   2 STOP: Mark at or beyond the stop (long: Mark <= sl; short: Mark >= sl) and the position is
-    still under "Open" -> "Close position" at once, reason "stop". FOMO's own SL usually
+    still under "Open" -> "Close position" at once, reason "stop". fomo's own SL usually
     fires first; GUARD is the backup.
   3 TAKE: Mark at or beyond tp1 -> if the close window takes a size (P11, seen): close
-    tp1_part [50]% and keep the rest; if not: the whole position closed at tp1 by FOMO's TP.
+    tp1_part [50]% and keep the rest; if not: the whole position closed at tp1 by fomo's TP.
   4 BREAK EVEN: after +1R (or after tp1 part), move the stop to entry +/- fee_rt (long:
-    entry x (1 + 0.19%); short: entry x (1 - 0.19%)), on FOMO with the pencil (P12) and in
+    entry x (1 + 0.19%); short: entry x (1 - 0.19%)), on fomo with the pencil (P12) and in
     the desk copy. A stop only tightens.
   5 TRAIL (agents that use it): the new stop = the agent's trail level (NEWS: last 5m swing;
-    TREND: below the last 1h close under EMA20 for longs). Moved on FOMO at most every [5]
+    TREND: below the last 1h close under EMA20 for longs). Moved on fomo at most every [5]
     min and only when it tightens by >= [0.2]% of price; the desk copy moves every check.
   6 TIME STOP: the agent's time limit reached and not at the agent's minimum R -> close,
     reason "time".
@@ -24,9 +24,9 @@ Loop every [10]s per open position, checks in this order; the first that fires a
 Lane: GUARD's closes jump the click queue; an entry in progress finishes its current step
 and waits. GUARD stays on while a position is open.
 Close fails twice: push me URGENT "Close {market} by hand now" with perp_url, retry every
-[15]s until FOMO shows it under "Closed".
+[15]s until fomo shows it under "Closed".
 Example (long BTC, entry 45,000, stop 44,640, risk $5, tp1 1.5R = 45,540): Mark 45,360 =
-+1R -> stop to 45,085.50 (entry + 0.19%) on FOMO and in the desk; Mark 45,540 -> tp1; the
++1R -> stop to 45,085.50 (entry + 0.19%) on fomo and in the desk; Mark 45,540 -> tp1; the
 rest trails under the last 5m swing low.
 
 ===== CHIEF (chief.py) the only agent that talks to me. Never trades. =====
