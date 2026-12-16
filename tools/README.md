@@ -1,8 +1,8 @@
 # <img src="../assets/icons/ui/tools.svg" width="28" height="28" align="top" alt=""> Open-source tools
 
-284 repos, each checked with the GitHub API on 2026-12-15: it exists and it is not archived; the last code push date is shown, a quiet repo stays listed. Stars are the real count on that day. We did not run their code; read it before you give it a key.
+285 repos, each checked with the GitHub API on 2026-12-15: it exists and it is not archived; the last code push date is shown, a quiet repo stays listed. Stars are the real count on that day. We did not run their code; read it before you give it a key.
 
-[Open trading bots](#open-trading-bots) <sub>34</sub> · [AI agent desks](#ai-agent-desks) <sub>40</sub> · [Prediction markets](#prediction-markets) <sub>34</sub> · [MCP servers and CLIs](#mcp-servers-and-clis) <sub>44</sub> · [Skills for Claude Code and Codex](#skills-for-claude-code-and-codex) <sub>45</sub> · [Data, models and journals](#data-models-and-journals) <sub>59</sub> · [Safety](#safety) <sub>28</sub>
+[Open trading bots](#open-trading-bots) <sub>34</sub> · [AI agent desks](#ai-agent-desks) <sub>40</sub> · [Prediction markets](#prediction-markets) <sub>34</sub> · [MCP servers and CLIs](#mcp-servers-and-clis) <sub>45</sub> · [Skills for Claude Code and Codex](#skills-for-claude-code-and-codex) <sub>45</sub> · [Data, models and journals](#data-models-and-journals) <sub>59</sub> · [Safety](#safety) <sub>28</sub>
 
 ## Open trading bots
 
@@ -186,6 +186,7 @@
 | <img src="https://github.com/hive-intel.png?size=40" width="20" height="20" align="top" alt=""> **[hive-sdk](hive-sdk.md)** | <a href="https://github.com/hive-intel/hive-sdk" title="Open the repo on GitHub"><img src="https://img.shields.io/badge/-21-161b22?style=flat-square&logo=github&logoColor=white" alt="21 stars on GitHub"></a> | Trader | SDK, CLI and skills for the Hive Intelligence crypto MCP with sourced answers. |
 | <img src="https://github.com/demwick.png?size=40" width="20" height="20" align="top" alt=""> **[polymarket-agent-mcp](polymarket-agent-mcp.md)** | <a href="https://github.com/demwick/polymarket-agent-mcp" title="Open the repo on GitHub"><img src="https://img.shields.io/badge/-20-161b22?style=flat-square&logo=github&logoColor=white" alt="20 stars on GitHub"></a> | Trader | Polymarket MCP with 48 tools for trading, discovery, smart-money tracking, copy trading and risk budgets. |
 | <img src="https://github.com/0xArchiveIO.png?size=40" width="20" height="20" align="top" alt=""> **[0xarchive-mcp](0xarchive-mcp.md)** | <a href="https://github.com/0xArchiveIO/0xarchive-mcp" title="Open the repo on GitHub"><img src="https://img.shields.io/badge/-13-161b22?style=flat-square&logo=github&logoColor=white" alt="13 stars on GitHub"></a> | Trader | Hosted MCP for Hyperliquid and Lighter market data, connect through OAuth. |
+| <img src="https://github.com/basedrick.png?size=40" width="20" height="20" align="top" alt=""> **[CLOB Radar MCP](clobradar-mcp.md)** | <a href="https://github.com/basedrick/clobradar-mcp" title="Open the repo on GitHub"><img src="https://img.shields.io/badge/-0-161b22?style=flat-square&logo=github&logoColor=white" alt="0 stars on GitHub"></a> | Trader | Polymarket CLOB liquidity-reward telemetry and local non-custodial CLOB V2 execution MCP server with 30 remote tools and 5 local signing tools. |
 
 
 ## Skills for Claude Code and Codex

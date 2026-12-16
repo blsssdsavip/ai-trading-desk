@@ -4544,6 +4544,22 @@
    "license": "Unlicense",
    "checked": "2026-12-15",
    "found_via": "graveyard review 2026-12-15: quiet repos are back on the list"
+  },
+  {
+   "id": "clobradar-mcp",
+   "name": "CLOB Radar MCP",
+   "repo": "basedrick/clobradar-mcp",
+   "url": "https://github.com/basedrick/clobradar-mcp",
+   "category": "mcp",
+   "level": 2,
+   "stack": "TypeScript",
+   "what": "Polymarket CLOB liquidity-reward telemetry and local non-custodial CLOB V2 execution MCP server with 30 remote tools and 5 local signing tools.",
+   "why": "Combines read-only Polymarket order-book and reward analytics with local-only V2 EIP-712 signing so private keys never leave the user machine.",
+   "stars": 0,
+   "pushed": "2026-12-14",
+   "license": "MIT",
+   "checked": "2026-12-15",
+   "found_via": "arnaudknobloch/awesome-polymarket"
   }
  ]
 }
