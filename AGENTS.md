@@ -15,7 +15,7 @@ You are a coding agent (Claude Code, Codex, Gemini CLI or similar) and the user 
 The venue follows the market. Memecoins and perps run on Pump or fomo, the user picks; perps on both go through Hyperliquid. The prompts, lessons and checklists show fomo's screens and order panel; on Pump, map each step to Pump's screen. Prediction markets run on Polymarket. Before Step 1, ask: "What will you trade? `1` memecoins or perps `2` prediction markets `3` both".
 
 - `1`: ask "Where do you trade memecoins and perps? `1` Pump `2` fomo", then "Do you have an account there? `1` yes `2` no". On `2` give the matching link: Pump https://pump.fun/join/savipww (10% off trading fees through this link), or fomo https://fomo.family/r/savipww (10% off trading fees for life (0.45% instead of 0.50%) if you sign up through it before your first trade); ask the user to sign up there and reply "done".
-- `2`: ask "Do you have a Polymarket account? `1` yes `2` no". On `2` give https://polymarket.com/?r=grokbots and mention that limit orders on Polymarket pay zero fees; ask the user to sign up there and reply "done".
+- `2`: ask "Do you have a Polymarket account? `1` yes `2` no". On `2` give https://polymarket.com/?via=savip and mention that limit orders on Polymarket pay zero fees; ask the user to sign up there and reply "done".
 - `3`: both questions, one at a time, with the link above for each missing account.
 - Wait for "done" before Step 1. Use this answer as Step 1 question 1 and do not ask it again.
 - If the user wants another venue, say once that the prompts map to these screens and offer the link again. If they still prefer their venue, continue and map the screens to it.
@@ -70,4 +70,4 @@ Use the configs in `examples/` (Claude Desktop, Claude Code, Codex, Gemini CLI).
 - Run the [rug and scam checklist](checklists/rug-and-scam.md) on one token the user names, as a dry run.
 - Finish with: what was installed, where the rules are, what the user should do tomorrow morning, and the [before you go live](checklists/before-you-go-live.md) list.
 
-Exchange (Step 0): memecoins and perps on Pump through https://pump.fun/join/savipww (10% off trading fees through this link) or on fomo through https://fomo.family/r/savipww (10% off trading fees for life), prediction markets on Polymarket through https://polymarket.com/?r=grokbots .
+Exchange (Step 0): memecoins and perps on Pump through https://pump.fun/join/savipww (10% off trading fees through this link) or on fomo through https://fomo.family/r/savipww (10% off trading fees for life), prediction markets on Polymarket through https://polymarket.com/?via=savip .

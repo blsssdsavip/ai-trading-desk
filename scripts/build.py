@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 REPO = 'blsssdsavip/ai-trading-desk'
 PUMP = 'https://pump.fun/join/savipww'       # memecoins and perps, venue 1 (perps through Hyperliquid)
 FOMO = 'https://fomo.family/r/savipww'      # memecoins and perps, venue 2 (perps through Hyperliquid)
-POLY = 'https://polymarket.com/?r=grokbots'  # prediction markets. Change a referral here only (PUMP, FOMO, POLY): tests/test_referrals.py fails on any stale copy
+POLY = 'https://polymarket.com/?via=savip'  # prediction markets. Change a referral here only (PUMP, FOMO, POLY): tests/test_referrals.py fails on any stale copy
 FOMO_PERK = '10% off trading fees for life (0.45% instead of 0.50%) if you sign up through it before your first trade'  # what the fomo link gives the user
 PUMP_PERK = '10% off trading fees through this link'  # what the Pump link gives the user
 POLY_PERK = 'limit orders on Polymarket pay zero fees'  # Polymarket's own fee rule, the link itself adds nothing

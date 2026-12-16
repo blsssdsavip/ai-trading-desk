@@ -4,7 +4,7 @@ Grok Bot has its own cloud computer with a browser, a shell and files in `/works
 
 ## Step 0: the exchange
 
-Memecoins and perps run on Pump or fomo, your pick (perps on both go through Hyperliquid). No account yet? Sign up first through the link for the one you pick. Pump: https://pump.fun/join/savipww , 10% off trading fees through this link. fomo: https://fomo.family/r/savipww , 10% off trading fees for life (0.45% instead of 0.50%) if you sign up through it before your first trade. Prediction markets run on Polymarket: sign up through https://polymarket.com/?r=grokbots . Then pick a path. The lessons start by checking this.
+Memecoins and perps run on Pump or fomo, your pick (perps on both go through Hyperliquid). No account yet? Sign up first through the link for the one you pick. Pump: https://pump.fun/join/savipww , 10% off trading fees through this link. fomo: https://fomo.family/r/savipww , 10% off trading fees for life (0.45% instead of 0.50%) if you sign up through it before your first trade. Prediction markets run on Polymarket: sign up through https://polymarket.com/?via=savip . Then pick a path. The lessons start by checking this.
 
 ## Path A: no code (10 minutes)
 
@@ -15,7 +15,7 @@ Memecoins and perps run on Pump or fomo, your pick (perps on both go through Hyp
 ## Path P: prediction markets (research only)
 
 1. Add research bots from [grok-bots/pm.md](grok-bots/pm.md). Each has an **Add** link that opens it on x.ai.
-2. No Polymarket account yet? Sign up through https://polymarket.com/?r=grokbots . Limit orders on Polymarket pay zero fees.
+2. No Polymarket account yet? Sign up through https://polymarket.com/?via=savip . Limit orders on Polymarket pay zero fees.
 3. The master prompt and the lessons run on Pump or fomo for memecoins and perps; they do not trade prediction markets. Use the bots for research and place any trade on Polymarket yourself.
 
 ## Path B: the full desk

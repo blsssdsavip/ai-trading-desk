@@ -92,7 +92,7 @@
   {
    "id": "polymarket",
    "name": "Polymarket",
-   "url": "https://polymarket.com/?r=grokbots",
+   "url": "https://polymarket.com/?via=savip",
    "category": "venue",
    "what": "Prediction markets: contracts on real events, priced in cents. The prediction market bots and tools here work with it.",
    "checked": "2026-12-11"
