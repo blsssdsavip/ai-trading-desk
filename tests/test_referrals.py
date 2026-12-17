@@ -56,7 +56,8 @@ def test_pump_is_offered_wherever_fomo_is():
     """Memecoins and perps run on Pump or fomo, the user picks: every hand-written file that sends the fomo signup link
     sends the Pump one too (tool pages built for pump.fun carry only the Pump link, that is fine)."""
     root = Path(build.__file__).resolve().parent.parent
-    hand = [root / 'AGENTS.md', root / 'GROKBOT.md', root / 'README.template.md', *(root / 'guides').glob('*.md'),
+    # 17.12: the README buttons show fomo and Polymarket only; the prompts and guides still offer Pump or fomo
+    hand = [root / 'AGENTS.md', root / 'GROKBOT.md', *(root / 'guides').glob('*.md'),
             *(root / 'checklists').glob('*.md'), *(root / 'prompts').rglob('*.txt')]
     alone = [str(p.relative_to(root)) for p in hand
              if build.FOMO in (s := p.read_text(encoding='utf-8')).replace('{{FOMO}}', build.FOMO)
