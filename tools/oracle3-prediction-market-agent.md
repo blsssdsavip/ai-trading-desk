@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [YichengYang-Ethan/oracle3-prediction-market-agent](https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent) |
-| Stars | 608 (on 2026-12-15) |
+| Stars | 621 (on 2026-12-17) |
 | Last code push | 2026-12-07 |
 | License | Apache-2.0 |
 | Built with | Python |

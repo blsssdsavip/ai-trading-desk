@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [hummingbot/hummingbot-api](https://github.com/hummingbot/hummingbot-api) |
-| Stars | 161 (on 2026-12-15) |
+| Stars | 161 (on 2026-12-17) |
 | Last code push | 2026-12-02 |
 | License | MIT |
 | Built with | Python |

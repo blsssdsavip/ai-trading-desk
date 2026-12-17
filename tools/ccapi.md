@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [crypto-chassis/ccapi](https://github.com/crypto-chassis/ccapi) |
-| Stars | 753 (on 2026-12-15) |
-| Last code push | 2026-12-13 |
+| Stars | 753 (on 2026-12-17) |
+| Last code push | 2026-12-17 |
 | License | MIT |
 | Built with | C++ |
 

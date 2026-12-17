@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [Kernel-Hunter/kandle](https://github.com/Kernel-Hunter/kandle) |
-| Stars | 76 (on 2026-12-15) |
-| Last code push | 2026-12-14 |
+| Stars | 79 (on 2026-12-17) |
+| Last code push | 2026-12-17 |
 | License | MIT |
 | Built with | TypeScript |
 

@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [MetaMask/agent-skills](https://github.com/MetaMask/agent-skills) |
-| Stars | 30 (on 2026-12-15) |
-| Last code push | 2026-12-10 |
+| Stars | 30 (on 2026-12-17) |
+| Last code push | 2026-12-17 |
 | License | MIT |
 | Built with | Python |
 

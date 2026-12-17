@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [openSVM/dexscreener-mcp-server](https://github.com/openSVM/dexscreener-mcp-server) |
-| Stars | 25 (on 2026-12-15) |
+| Stars | 25 (on 2026-12-17) |
 | Last code push | 2025-01-06 |
 | License | Unlicense |
 | Built with | JavaScript |

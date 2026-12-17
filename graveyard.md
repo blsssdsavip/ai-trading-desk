@@ -1,6 +1,6 @@
 # <img src="assets/icons/ui/graveyard.svg" width="28" height="28" align="top" alt=""> The graveyard
 
-Things you will find in other lists that we left out, and why. Checked with the GitHub API on 2026-12-15. Dead is not the same as bad: an archived repo can still be a good read. It just should not sit under your money. Red-flag repos are named but not linked, on purpose.
+Things you will find in other lists that we left out, and why. Checked with the GitHub API on 2026-12-17. Dead is not the same as bad: an archived repo can still be a good read. It just should not sit under your money. Red-flag repos are named but not linked, on purpose.
 
 | Repo | Status | Why it is out | Stars | Last push |
 |---|---|---|--:|---|

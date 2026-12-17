@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [joaquinbejar/OrderBook-rs](https://github.com/joaquinbejar/OrderBook-rs) |
-| Stars | 574 (on 2026-12-15) |
+| Stars | 574 (on 2026-12-17) |
 | Last code push | 2026-12-10 |
 | License | MIT |
 | Built with | Rust |

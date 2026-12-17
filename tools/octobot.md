@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Drakkar-Software/OctoBot](https://github.com/Drakkar-Software/OctoBot) |
-| Stars | 7,051 (on 2026-12-15) |
+| Stars | 7,056 (on 2026-12-17) |
 | Last code push | 2026-12-15 |
 | License | GPL-3.0 |
 | Built with | Python |

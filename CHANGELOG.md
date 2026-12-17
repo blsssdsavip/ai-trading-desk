@@ -2,7 +2,9 @@
 
 ## 2026-12-17
 
+- Fresh check of everything on 2026-12-17: every repo with the GitHub API (stars, last push, archived), every Grok Bot link, every external link.
 - 368 Grok Bots: Stock Trade CEO, VIX WATCH and Stock Lilo Strategy were removed on x.ai (their links return 404) and moved to the graveyard.
+- 284 open-source tools, all alive. Graveyard: 28 entries, numbers refreshed.
 
 ## 2026-12-16
 

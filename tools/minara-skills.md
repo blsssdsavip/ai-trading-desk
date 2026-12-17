@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Minara-AI/minara-skills](https://github.com/Minara-AI/minara-skills) |
-| Stars | 402 (on 2026-12-15) |
+| Stars | 404 (on 2026-12-17) |
 | Last code push | 2026-12-14 |
 | License | no license file (look, do not copy) |
 | Built with | Shell |

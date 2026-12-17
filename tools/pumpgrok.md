@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [swcstudiospace/PumpGrok](https://github.com/swcstudiospace/PumpGrok) |
-| Stars | 118 (on 2026-12-15) |
+| Stars | 150 (on 2026-12-17) |
 | Last code push | 2026-12-13 |
 | License | AGPL-3.0 |
 | Built with | Python |

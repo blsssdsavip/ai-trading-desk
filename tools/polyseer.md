@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [yorkeccak/Polyseer](https://github.com/yorkeccak/Polyseer) |
-| Stars | 670 (on 2026-12-15) |
+| Stars | 670 (on 2026-12-17) |
 | Last code push | 2026-12-02 |
 | License | no license file (look, do not copy) |
 | Built with | TypeScript |

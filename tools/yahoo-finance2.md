@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [gadicc/yahoo-finance2](https://github.com/gadicc/yahoo-finance2) |
-| Stars | 819 (on 2026-12-15) |
-| Last code push | 2026-12-13 |
+| Stars | 821 (on 2026-12-17) |
+| Last code push | 2026-12-17 |
 | License | MIT |
 | Built with | JavaScript |
 

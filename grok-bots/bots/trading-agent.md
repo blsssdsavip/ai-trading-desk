@@ -10,7 +10,7 @@
 |---|---|
 | Made by | Ivan Hybben |
 | Category | [Perps and crypto](../perps.md) |
-| Link checked | 2026-12-15 |
+| Link checked | 2026-12-17 |
 
 [![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/Gj3QmwQ7sX77AveaYl2od) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/trading-agent)
 

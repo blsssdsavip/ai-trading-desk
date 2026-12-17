@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [sevenlabs-hq/carbon](https://github.com/sevenlabs-hq/carbon) |
-| Stars | 650 (on 2026-12-15) |
+| Stars | 651 (on 2026-12-17) |
 | Last code push | 2026-12-02 |
 | License | MIT |
 | Built with | Rust |

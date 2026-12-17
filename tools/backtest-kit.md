@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [tripolskypetr/backtest-kit](https://github.com/tripolskypetr/backtest-kit) |
-| Stars | 79 (on 2026-12-15) |
+| Stars | 80 (on 2026-12-17) |
 | Last code push | 2026-12-15 |
 | License | MIT |
 | Built with | TypeScript |

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [warproxxx/poly-maker](https://github.com/warproxxx/poly-maker) |
-| Stars | 1,553 (on 2026-12-15) |
+| Stars | 1,555 (on 2026-12-17) |
 | Last code push | 2026-07-09 |
 | License | MIT |
 | Built with | Python |

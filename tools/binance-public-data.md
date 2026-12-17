@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [binance/binance-public-data](https://github.com/binance/binance-public-data) |
-| Stars | 2,605 (on 2026-12-15) |
+| Stars | 2,610 (on 2026-12-17) |
 | Last code push | 2026-10-16 |
 | License | no license file (look, do not copy) |
 | Built with | Python |

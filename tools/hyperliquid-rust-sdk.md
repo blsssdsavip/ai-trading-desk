@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [hyperliquid-dex/hyperliquid-rust-sdk](https://github.com/hyperliquid-dex/hyperliquid-rust-sdk) |
-| Stars | 478 (on 2026-12-15) |
+| Stars | 478 (on 2026-12-17) |
 | Last code push | 2026-12-10 |
 | License | MIT |
 | Built with | Rust |

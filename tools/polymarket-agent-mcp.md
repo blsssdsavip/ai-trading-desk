@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [demwick/polymarket-agent-mcp](https://github.com/demwick/polymarket-agent-mcp) |
-| Stars | 20 (on 2026-12-15) |
+| Stars | 20 (on 2026-12-17) |
 | Last code push | 2026-11-05 |
 | License | MIT |
 | Built with | TypeScript |

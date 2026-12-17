@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Polymarket/rs-clob-client-v2](https://github.com/Polymarket/rs-clob-client-v2) |
-| Stars | 155 (on 2026-12-15) |
+| Stars | 155 (on 2026-12-17) |
 | Last code push | 2026-12-14 |
 | License | MIT |
 | Built with | Rust |

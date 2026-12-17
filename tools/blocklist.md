@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [phantom/blocklist](https://github.com/phantom/blocklist) |
-| Stars | 100 (on 2026-12-15) |
+| Stars | 100 (on 2026-12-17) |
 | Last code push | 2026-11-28 |
 | License | no license file (look, do not copy) |
 | Built with | JavaScript |

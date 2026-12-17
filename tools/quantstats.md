@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [ranaroussi/quantstats](https://github.com/ranaroussi/quantstats) |
-| Stars | 8,027 (on 2026-12-15) |
+| Stars | 8,036 (on 2026-12-17) |
 | Last code push | 2026-11-02 |
 | License | Apache-2.0 |
 | Built with | Python |

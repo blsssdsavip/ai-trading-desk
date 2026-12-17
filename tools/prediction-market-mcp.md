@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [JamesANZ/prediction-market-mcp](https://github.com/JamesANZ/prediction-market-mcp) |
-| Stars | 39 (on 2026-12-15) |
+| Stars | 40 (on 2026-12-17) |
 | Last code push | 2026-10-15 |
 | License | MIT |
 | Built with | TypeScript |

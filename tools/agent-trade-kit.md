@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [okx/agent-trade-kit](https://github.com/okx/agent-trade-kit) |
-| Stars | 541 (on 2026-12-15) |
-| Last code push | 2026-12-14 |
+| Stars | 541 (on 2026-12-17) |
+| Last code push | 2026-12-17 |
 | License | MIT |
 | Built with | TypeScript |
 

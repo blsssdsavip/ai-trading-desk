@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [bmoscon/cryptofeed](https://github.com/bmoscon/cryptofeed) |
-| Stars | 3,097 (on 2026-12-15) |
+| Stars | 3,102 (on 2026-12-17) |
 | Last code push | 2026-12-14 |
 | License | see repo |
 | Built with | Python |

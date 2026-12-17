@@ -10,7 +10,7 @@
 |---|---|
 | Made by | [Isael](https://x.com/isaelp) |
 | Category | [News and sentiment](../news.md) |
-| Link checked | 2026-12-15 |
+| Link checked | 2026-12-17 |
 
 [![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/MpSBywr-R7dfRg0HeFeNu) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/gordon-gekko-finance-research-analyst)
 

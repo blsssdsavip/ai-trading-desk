@@ -1,6 +1,6 @@
 # <img src="../assets/icons/ui/grokbots.svg" width="28" height="28" align="top" alt=""> Grok Bots for trading
 
-368 Grok Bots for memecoins, perps and prediction markets. Every link answered on 2026-12-15. Each bot is labeled by how it trades, so you know which ones can move money. **Add** opens the bot on x.ai, where you add it to your Grok.
+368 Grok Bots for memecoins, perps and prediction markets. Every link answered on 2026-12-17. Each bot is labeled by how it trades, so you know which ones can move money. **Add** opens the bot on x.ai, where you add it to your Grok.
 
 Same data as [grokbots.trade](https://grokbots.trade) and the open dataset [blsssdsavip/grok-trading-bots](https://github.com/blsssdsavip/grok-trading-bots).
 

@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [bybit-exchange/skills](https://github.com/bybit-exchange/skills) |
-| Stars | 97 (on 2026-12-15) |
-| Last code push | 2026-12-15 |
+| Stars | 97 (on 2026-12-17) |
+| Last code push | 2026-12-17 |
 | License | MIT |
 | Built with | JavaScript |
 

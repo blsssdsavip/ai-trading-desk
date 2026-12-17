@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [BlockRunAI/agent-money-bench](https://github.com/BlockRunAI/agent-money-bench) |
-| Stars | 204 (on 2026-12-15) |
+| Stars | 204 (on 2026-12-17) |
 | Last code push | 2026-12-04 |
 | License | NOASSERTION |
 | Built with | Markdown |

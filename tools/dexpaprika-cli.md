@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [coinpaprika/dexpaprika-cli](https://github.com/coinpaprika/dexpaprika-cli) |
-| Stars | 31 (on 2026-12-15) |
-| Last code push | 2026-12-13 |
+| Stars | 31 (on 2026-12-17) |
+| Last code push | 2026-12-16 |
 | License | MIT |
 | Built with | Rust |
 

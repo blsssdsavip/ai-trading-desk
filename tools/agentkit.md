@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [coinbase/agentkit](https://github.com/coinbase/agentkit) |
-| Stars | 1,374 (on 2026-12-15) |
+| Stars | 1,376 (on 2026-12-17) |
 | Last code push | 2026-12-07 |
 | License | see repo |
 | Built with | TypeScript |

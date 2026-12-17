@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [okx/agent-skills](https://github.com/okx/agent-skills) |
-| Stars | 209 (on 2026-12-15) |
-| Last code push | 2026-11-25 |
+| Stars | 210 (on 2026-12-17) |
+| Last code push | 2026-12-17 |
 | License | MIT |
 | Built with | Shell |
 

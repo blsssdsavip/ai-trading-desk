@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15",
+ "checked": "2026-12-17",
  "tools": [
   {
    "id": "freqtrade",
@@ -11,10 +11,10 @@
    "stack": "Python",
    "what": "Crypto bot you run on your own machine: strategies in Python, backtests, hyperopt and a Telegram remote.",
    "why": "The most battle-tested free bot there is: 9 years of releases, dry-run mode on live prices, and FreqAI for model-driven entries.",
-   "stars": 57958,
-   "pushed": "2026-12-14",
+   "stars": 58028,
+   "pushed": "2026-12-17",
    "license": "GPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -27,10 +27,10 @@
    "stack": "Python",
    "what": "Market-making and arbitrage bot framework that connects to CEX and DEX venues.",
    "why": "If your edge is quoting both sides or arbing two venues, this is the standard toolkit, with ready connectors for dozens of exchanges.",
-   "stars": 21747,
+   "stars": 21770,
    "pushed": "2026-12-09",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -43,10 +43,10 @@
    "stack": "Rust + Python",
    "what": "Event-driven trading engine where the backtest and the live code are the same code.",
    "why": "Rust core with Python strategies: what you test is byte for byte what runs live, which removes the classic backtest-to-live drift.",
-   "stars": 32362,
-   "pushed": "2026-12-15",
+   "stars": 32391,
+   "pushed": "2026-12-17",
    "license": "LGPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -59,10 +59,10 @@
    "stack": "Python",
    "what": "Python framework to research, backtest and run crypto strategies with a clean API.",
    "why": "Strategy code reads like plain English, and the same file runs in backtest and live mode.",
-   "stars": 8913,
-   "pushed": "2026-12-14",
+   "stars": 8917,
+   "pushed": "2026-12-16",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -75,10 +75,10 @@
    "stack": "Python",
    "what": "Grid and DCA style perps bot for Bybit, Bitget, OKX, GateIO, Binance, Kucoin and Hyperliquid.",
    "why": "Runs on Hyperliquid, and ships an optimizer that searches configs over years of candles before you risk anything.",
-   "stars": 2209,
-   "pushed": "2026-12-14",
+   "stars": 2213,
+   "pushed": "2026-12-17",
    "license": "Unlicense",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -91,10 +91,10 @@
    "stack": "Python",
    "what": "Crypto bot with a web interface for AI, grid, DCA and TradingView-alert strategies on 15+ exchanges.",
    "why": "The friendliest UI of the open bots: click a strategy, connect an exchange, watch it in the browser.",
-   "stars": 7051,
+   "stars": 7056,
    "pushed": "2026-12-15",
    "license": "GPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -107,10 +107,10 @@
    "stack": "Python",
    "what": "Python framework where AI agents place trades on 12 brokers, including prediction markets.",
    "why": "One framework for stocks, options, futures, crypto and prediction markets, with the same strategy class everywhere.",
-   "stars": 2311,
-   "pushed": "2026-12-15",
+   "stars": 2313,
+   "pushed": "2026-12-16",
    "license": "GPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -123,10 +123,10 @@
    "stack": "C# + Python",
    "what": "The open engine behind QuantConnect: research, backtest and live trading for many asset classes.",
    "why": "Institutional-grade event engine, free to run locally, huge library of community algorithms to read.",
-   "stars": 23040,
-   "pushed": "2026-12-15",
+   "stars": 23059,
+   "pushed": "2026-12-16",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -139,10 +139,10 @@
    "stack": "TypeScript",
    "what": "Binance bot with pluggable strategies, backtests, a live dashboard and an MCP connection for your AI agent.",
    "why": "Long-running project that now lets Claude or another agent read and steer it over MCP.",
-   "stars": 5638,
-   "pushed": "2026-12-15",
+   "stars": 5639,
+   "pushed": "2026-12-17",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -155,10 +155,10 @@
    "stack": "Python",
    "what": "Multi-agent LLM framework: analysts, bull and bear researchers, a trader and a risk team debate each trade.",
    "why": "The reference design for an agent desk. Plug any model in and read how the debate reaches a decision.",
-   "stars": 126400,
-   "pushed": "2026-12-13",
+   "stars": 126549,
+   "pushed": "2026-12-15",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -171,10 +171,10 @@
    "stack": "Python",
    "what": "A personal trading agent you talk to in plain language: research, backtests and strategy code from a chat.",
    "why": "Fastest growing repo in this list in 2026. Good first agent if you have never written a strategy.",
-   "stars": 40094,
-   "pushed": "2026-12-15",
+   "stars": 40175,
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -187,10 +187,10 @@
    "stack": "Python",
    "what": "Self-hosted agentic trading OS: AI research, Python strategies, backtests, risk controls, monitoring and MCP.",
    "why": "Closest thing to a full desk in one install, with multi-asset execution and risk controls built in.",
-   "stars": 14410,
-   "pushed": "2026-12-15",
+   "stars": 14469,
+   "pushed": "2026-12-17",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -203,10 +203,10 @@
    "stack": "Python",
    "what": "A team of AI agents modeled on famous investors that each write a view on a stock.",
    "why": "Great for learning how agent roles split work. Research only, it does not place real orders.",
-   "stars": 65127,
+   "stars": 65137,
    "pushed": "2026-12-08",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -219,10 +219,10 @@
    "stack": "Python",
    "what": "An agent harness for financial markets in the spirit of Claude Code.",
    "why": "Coding-agent workflow pointed at market research: it writes and runs the analysis code for you.",
-   "stars": 2409,
-   "pushed": "2026-12-15",
+   "stars": 2418,
+   "pushed": "2026-12-17",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -235,10 +235,10 @@
    "stack": "Python",
    "what": "Hyperliquid desk for AI agents: 7 roles, 17 skills and keyless market tools. Works with Grok Bot, Claude Code, Codex, Gemini CLI.",
    "why": "Research comes first; execution needs your own API wallet and an approved ticket, so the agent never trades on a whim.",
-   "stars": 728,
+   "stars": 737,
    "pushed": "2026-12-15",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -251,10 +251,10 @@
    "stack": "Go",
    "what": "AI trading terminal assistant for crypto, US stocks, commodities and forex.",
    "why": "Multi-model terminal that went viral during the 2025 AI trading contests, still actively shipped.",
-   "stars": 13423,
+   "stars": 13436,
    "pushed": "2026-12-14",
    "license": "AGPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -267,10 +267,10 @@
    "stack": "Python",
    "what": "Research model and code from the TradingAgents team that trains an LLM to reason about trades.",
    "why": "For people who want to train their own trading reasoner instead of prompting a general model.",
-   "stars": 833,
+   "stars": 835,
    "pushed": "2026-11-25",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -283,10 +283,10 @@
    "stack": "Python",
    "what": "LLM trading agents tested on frozen point-in-time markets with a look-ahead check on every run.",
    "why": "Answers the question every AI backtest dodges: did the model already know the future from its training data?",
-   "stars": 557,
-   "pushed": "2026-12-15",
+   "stars": 560,
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -299,10 +299,10 @@
    "stack": "Python",
    "what": "Decision audit trail and memory for AI trading agents, exposed as 20 MCP tools.",
    "why": "Every decision is logged in a tamper-evident chain, so you can replay exactly why the agent took a trade.",
-   "stars": 1468,
-   "pushed": "2026-12-13",
+   "stars": 1470,
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -315,10 +315,10 @@
    "stack": "Python",
    "what": "Reinforcement learning for trading: environments, agents and tutorials.",
    "why": "The standard place to start if you want an RL agent rather than an LLM one.",
-   "stars": 17310,
+   "stars": 17321,
    "pushed": "2026-12-15",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -331,10 +331,10 @@
    "stack": "Python",
    "what": "Kalshi toolkit with a CLI, MCP server and Claude skill that measures whether you actually beat the book.",
    "why": "Built to prove or disprove an edge with numbers before you bet, not to sell one.",
-   "stars": 679,
+   "stars": 682,
    "pushed": "2026-12-13",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -347,10 +347,10 @@
    "stack": "Python",
    "what": "Framework and the largest public dataset of Polymarket and Kalshi market and trade data.",
    "why": "Real historical fills to test a prediction market idea on, instead of guessing.",
-   "stars": 4004,
+   "stars": 4013,
    "pushed": "2026-12-10",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -363,10 +363,10 @@
    "stack": "Python",
    "what": "Engine and MCP server that finds fee-adjusted pricing gaps across related event contracts on Kalshi, Polymarket and Solana.",
    "why": "Looks for contracts that cannot all be priced right at once, after fees, and has pre-trade risk limits.",
-   "stars": 608,
+   "stars": 621,
    "pushed": "2026-12-07",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -379,10 +379,10 @@
    "stack": "Python",
    "what": "Agent skill for Claude Code and Cursor that reads 24 live market data sources with no API key.",
    "why": "Polymarket, Kalshi, FRED, CFTC, CBOE and more in one skill: ask a macro question, get market-priced odds.",
-   "stars": 1024,
-   "pushed": "2026-12-14",
+   "stars": 1036,
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -395,10 +395,10 @@
    "stack": "TypeScript",
    "what": "AI trading agent across Polymarket, Kalshi, Binance, Hyperliquid and Solana DEXs.",
    "why": "One agent for both prediction markets and perps, with risk management built into the loop.",
-   "stars": 3179,
+   "stars": 3182,
    "pushed": "2026-12-11",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -412,9 +412,9 @@
    "what": "Autonomous agent that trades prediction markets on Omen and Polymarket.",
    "why": "Long-running open agent from Valory with years of commits, good to read for agent architecture.",
    "stars": 87,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-17",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -427,10 +427,10 @@
    "stack": "Python",
    "what": "Prediction market platform for Polymarket and Kalshi: Python strategies, backtests, copy trading, dashboard.",
    "why": "25+ built-in strategies to start from and a live dashboard to watch them.",
-   "stars": 238,
+   "stars": 239,
    "pushed": "2026-10-27",
    "license": "AGPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -444,9 +444,9 @@
    "what": "A self-improving agent that trades short-term prediction markets and rewrites its strategy after each settled bet.",
    "why": "Shows the full learn-from-every-bet loop in code, with small capped stakes.",
    "stars": 261,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-17",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -462,7 +462,7 @@
    "stars": 5415,
    "pushed": "2026-12-06",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -475,10 +475,10 @@
    "stack": "Python",
    "what": "Official Alpaca MCP server: trade stocks, ETFs, crypto and options in plain English from your AI tool.",
    "why": "Official, so the order code comes from the broker itself.",
-   "stars": 1180,
+   "stars": 1184,
    "pushed": "2026-11-24",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -491,10 +491,10 @@
    "stack": "Rust",
    "what": "Official Kraken CLI with a built-in MCP server for Claude, Codex and Cursor.",
    "why": "Trade crypto, tokenized stocks, forex and futures from your agent, with JSON output and a practice mode on live prices.",
-   "stars": 1007,
+   "stars": 1052,
    "pushed": "2026-12-10",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -510,7 +510,7 @@
    "stars": 47,
    "pushed": "2026-11-15",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -526,7 +526,7 @@
    "stars": 13,
    "pushed": "2026-11-13",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -542,7 +542,7 @@
    "stars": 149,
    "pushed": "2026-11-15",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -558,7 +558,7 @@
    "stars": 174,
    "pushed": "2026-12-03",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -571,10 +571,10 @@
    "stack": "Python",
    "what": "Stock market MCP server: Yahoo Finance data, technical analysis, portfolio tracking and backtests.",
    "why": "Runs locally with no API key for the core tools.",
-   "stars": 744,
+   "stars": 745,
    "pushed": "2026-12-14",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -588,9 +588,9 @@
    "what": "DexPaprika MCP: token prices, pools, OHLCV and DEX activity across 35 chains.",
    "why": "Hosted endpoint, no API key to start. The quickest on-chain price feed for an agent.",
    "stars": 122,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -603,10 +603,10 @@
    "stack": "TypeScript",
    "what": "Solana Foundation MCP server for Solana developer docs and tooling.",
    "why": "Official source when your agent writes Solana code and must not invent APIs.",
-   "stars": 86,
-   "pushed": "2026-12-09",
+   "stars": 87,
+   "pushed": "2026-12-17",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -622,7 +622,7 @@
    "stars": 34,
    "pushed": "2026-12-10",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -635,10 +635,10 @@
    "stack": "TypeScript",
    "what": "Coinbase toolkit that gives an AI agent its own wallet and on-chain actions.",
    "why": "The official way to let an agent hold and move funds on Base with clear permissions.",
-   "stars": 1374,
+   "stars": 1376,
    "pushed": "2026-12-07",
    "license": "see repo",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -651,10 +651,10 @@
    "stack": "Python",
    "what": "Official Python SDK for the Hyperliquid API.",
    "why": "Every Hyperliquid bot or MCP server ends up calling this. Read it before trusting a wrapper.",
-   "stars": 1933,
+   "stars": 1937,
    "pushed": "2026-12-04",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -667,10 +667,10 @@
    "stack": "TypeScript",
    "what": "Open-source charts your AI agent can drive: indicators, drawing, bar replay, alerts and strategy backtests.",
    "why": "A charting app with an MCP server, so Claude or Codex can mark up a chart for you.",
-   "stars": 76,
-   "pushed": "2026-12-14",
+   "stars": 79,
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -683,10 +683,10 @@
    "stack": "JavaScript",
    "what": "Official Nansen CLI for smart money and wallet labels.",
    "why": "Smart money flows in your terminal or agent. Needs a Nansen plan.",
-   "stars": 153,
+   "stars": 154,
    "pushed": "2026-12-14",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -699,10 +699,10 @@
    "stack": "Python",
    "what": "Claude Code skills for traders: market analysis, charting, economic calendars, screeners, strategy development.",
    "why": "Drop-in skills, one folder each. The most complete trader skill pack by stars.",
-   "stars": 10986,
-   "pushed": "2026-12-15",
+   "stars": 11032,
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -715,10 +715,10 @@
    "stack": "Python",
    "what": "11 Claude skills for day trading: chart scans, breaking news, entry timing and outcome replay.",
    "why": "Replays how a setup would have played out before you take it.",
-   "stars": 12182,
+   "stars": 12351,
    "pushed": "2026-10-20",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -734,7 +734,7 @@
    "stars": 181,
    "pushed": "2026-12-15",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -747,10 +747,10 @@
    "stack": "Python",
    "what": "Agent skills and 140+ strategy templates for Hyperliquid perps.",
    "why": "The biggest open shelf of Hyperliquid strategy templates written for agents.",
-   "stars": 152,
-   "pushed": "2026-12-15",
+   "stars": 153,
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -764,9 +764,9 @@
    "what": "Agent skills for ML in algorithmic trading: leakage-safe ML, backtesting and validation.",
    "why": "Teaches your agent the mistakes that make ML backtests lie, and how to avoid them.",
    "stars": 73,
-   "pushed": "2026-12-14",
+   "pushed": "2026-12-16",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -779,10 +779,10 @@
    "stack": "Markdown",
    "what": "Official CoinGecko agent skills.",
    "why": "Correct CoinGecko and GeckoTerminal calls for any token, from the data provider itself.",
-   "stars": 39,
+   "stars": 40,
    "pushed": "2026-11-04",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -798,7 +798,7 @@
    "stars": 751,
    "pushed": "2026-11-12",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -811,10 +811,10 @@
    "stack": "Python",
    "what": "81 Claude Code skills across 7 finance plugins.",
    "why": "Wide coverage: portfolio, compliance, trading ops, in one plugin marketplace.",
-   "stars": 299,
+   "stars": 300,
    "pushed": "2026-11-26",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -830,7 +830,7 @@
    "stars": 11,
    "pushed": "2026-12-13",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -843,10 +843,10 @@
    "stack": "Python",
    "what": "Skills for live sports data and sports prediction markets on Kalshi and Polymarket.",
    "why": "Zero API keys. Sports is where most prediction market volume lives.",
-   "stars": 279,
-   "pushed": "2026-12-15",
+   "stars": 280,
+   "pushed": "2026-12-16",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -859,10 +859,10 @@
    "stack": "Python",
    "what": "Agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN and Polymarket.",
    "why": "Pre-trade sentiment sweep of the last 30 days in one command.",
-   "stars": 84672,
-   "pushed": "2026-12-15",
+   "stars": 85248,
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -875,10 +875,10 @@
    "stack": "Shell",
    "what": "Trading skills for agents from Minara.",
    "why": "Agent-ready trading actions packaged as skills. No license file yet, read before you reuse.",
-   "stars": 402,
+   "stars": 404,
    "pushed": "2026-12-14",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -891,10 +891,10 @@
    "stack": "Python + JS",
    "what": "One API for 100+ crypto exchanges and prediction markets in 8 languages.",
    "why": "The plumbing under most crypto bots. Learn it once, trade anywhere.",
-   "stars": 45228,
-   "pushed": "2026-12-15",
+   "stars": 45245,
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -907,10 +907,10 @@
    "stack": "Python",
    "what": "Google Research's pretrained time-series forecasting model.",
    "why": "Zero-shot forecasts on any price series without training your own model.",
-   "stars": 36401,
+   "stars": 36461,
    "pushed": "2026-11-13",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -923,10 +923,10 @@
    "stack": "Python",
    "what": "Download market data from Yahoo Finance.",
    "why": "Free daily and intraday history for stocks and ETFs in two lines.",
-   "stars": 26169,
-   "pushed": "2026-12-14",
+   "stars": 26181,
+   "pushed": "2026-12-16",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -939,10 +939,10 @@
    "stack": "Python",
    "what": "Vectorized backtesting and research engine.",
    "why": "Tests thousands of parameter sets in seconds, which is how you find out a strategy only worked on one.",
-   "stars": 10170,
+   "stars": 10186,
    "pushed": "2026-11-28",
    "license": "see repo",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -955,10 +955,10 @@
    "stack": "Python",
    "what": "Microsoft's AI-oriented quant research platform.",
    "why": "Full pipeline from data to model to portfolio, with an LLM agent (RD-Agent) on top.",
-   "stars": 51089,
+   "stars": 51131,
    "pushed": "2026-12-09",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -971,10 +971,10 @@
    "stack": "TypeScript",
    "what": "Open-source trade journal: broker sync, P&L calendar, analytics and AI reflection.",
    "why": "Self-hosted and free. The journal is where most traders find their real edge, or their leak.",
-   "stars": 690,
+   "stars": 694,
    "pushed": "2026-11-30",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -990,7 +990,7 @@
    "stars": 153,
    "pushed": "2026-10-24",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": null
   },
   {
@@ -1003,10 +1003,10 @@
    "stack": "Python",
    "what": "Anthropic's own reference agents, skills and data connectors for finance work such as comps, DCF, earnings reviews and market research, installable as Claude plugins.",
    "why": "Official first-party source, ships /comps, /dcf and /earnings slash commands plus Managed Agent templates you can adapt into desk roles.",
-   "stars": 41869,
+   "stars": 41933,
    "pushed": "2026-11-30",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/anthropics/financial-services"
   },
   {
@@ -1019,10 +1019,10 @@
    "stack": "Rust",
    "what": "A backtesting kit for coding agents on Hyperliquid and Lighter perps that can pull any wallet's fills and test whether its edge was skill or luck.",
    "why": "Counts every trial into a deflated Sharpe, keeps a sealed holdout and uses a deterministic Rust engine, so an agent cannot overfit its way to a lucky winner.",
-   "stars": 104,
-   "pushed": "2026-12-10",
+   "stars": 105,
+   "pushed": "2026-12-16",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/search?type=repositories&q=orderbook+backtest+pushed%3A%3E2026-10-12+stars%3A%3E100"
   },
   {
@@ -1036,9 +1036,9 @@
    "what": "Watches Polymarket for wallets that look like informed money: fresh wallets, unusually large bets and suspicious timing.",
    "why": "Turns the classic Polymarket insider pattern into alerts you can follow or fade instead of reading about it on X a day later.",
    "stars": 214,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/search?type=repositories&q=insider+polymarket+pushed%3A%3E2026-10-12"
   },
   {
@@ -1051,10 +1051,10 @@
    "stack": "Python",
    "what": "An MCP server that gives Claude 45 tools to search, analyze and trade Polymarket markets with live WebSocket monitoring.",
    "why": "Covers the full loop from market discovery to order placement and position tracking with configurable safety limits, so Claude Code can run a prediction desk directly.",
-   "stars": 781,
+   "stars": 782,
    "pushed": "2026-11-25",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/search?type=repositories&q=polymarket+pushed%3A%3E2026-10-12+stars%3A%3E30"
   },
   {
@@ -1067,10 +1067,10 @@
    "stack": "Python",
    "what": "One Python SDK to read and trade Kalshi, Polymarket, Polymarket US and Opinion through a single unified interface.",
    "why": "Acts as a CCXT for prediction markets that is still maintained (pmxt has not been pushed since September), handy for cross-venue arbitrage.",
-   "stars": 235,
+   "stars": 237,
    "pushed": "2026-11-30",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/search?type=repositories&q=polymarket+data+pushed%3A%3E2026-10-12+stars%3A%3E50"
   },
   {
@@ -1083,10 +1083,10 @@
    "stack": "Rust",
    "what": "A Rust backtester for high-frequency and market-making strategies on Polymarket order books, installable from PyPI.",
    "why": "Models queue position and latency for Polymarket specifically, which generic candle backtesters cannot do for maker strategies.",
-   "stars": 135,
+   "stars": 136,
    "pushed": "2026-11-11",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/search?type=repositories&q=hftbacktest"
   },
   {
@@ -1102,7 +1102,7 @@
    "stars": 670,
    "pushed": "2026-12-02",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/search?type=repositories&q=polymarket+pushed%3A%3E2026-10-12+stars%3A%3E30"
   },
   {
@@ -1116,9 +1116,9 @@
    "what": "Metaculus's framework for building AI forecasting bots, with research helpers and question tooling used in their bot tournaments.",
    "why": "Battle-tested forecasting pipeline from the people who run AI forecasting benchmarks, easy to point at Polymarket or Kalshi questions.",
    "stars": 93,
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-16",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/Metaculus/forecasting-tools"
   },
   {
@@ -1131,10 +1131,10 @@
    "stack": "Python",
    "what": "Microsoft's agent that proposes quant factors and models, writes the code, backtests them and iterates on the results.",
    "why": "Automates the research loop of a quant desk (factor ideas to tested code) and plugs into Qlib, with published results on factor mining.",
-   "stars": 15762,
+   "stars": 15787,
    "pushed": "2026-12-10",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/microsoft/RD-Agent"
   },
   {
@@ -1147,10 +1147,10 @@
    "stack": "Python",
    "what": "An agentic forecasting framework that lets an LLM pick, run and explain time series foundation models like Chronos and TimesFM on your data.",
    "why": "You ask a question in plain language and it cross-validates several forecasting models and explains which one to trust and why.",
-   "stars": 644,
+   "stars": 647,
    "pushed": "2026-12-06",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/search?type=repositories&q=forecasting+llm+pushed%3A%3E2026-10-12+stars%3A%3E100"
   },
   {
@@ -1163,10 +1163,10 @@
    "stack": "Rust",
    "what": "A browser crypto trading terminal with order book heatmap, DOM, footprint, TPO market profile and order flow from 26 exchanges.",
    "why": "Free order flow tooling that usually costs a monthly subscription, useful for reading perps liquidity before an agent enters.",
-   "stars": 545,
-   "pushed": "2026-12-15",
+   "stars": 550,
+   "pushed": "2026-12-17",
    "license": "AGPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/search?type=repositories&q=crypto+trading+terminal+pushed%3A%3E2026-10-12+stars%3A%3E100"
   },
   {
@@ -1179,10 +1179,10 @@
    "stack": "Python",
    "what": "A Python handler that normalizes live websocket feeds (trades, books, funding, liquidations, open interest) from dozens of crypto exchanges.",
    "why": "One async callback API for many venues, the standard way to record your own tick and funding history for backtests.",
-   "stars": 3097,
+   "stars": 3102,
    "pushed": "2026-12-14",
    "license": "see repo",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/bmoscon/cryptofeed"
   },
   {
@@ -1198,7 +1198,7 @@
    "stars": 1030,
    "pushed": "2026-12-15",
    "license": "AGPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/search?type=repositories&q=yellowstone+grpc+pushed%3A%3E2026-10-12+stars%3A%3E50"
   },
   {
@@ -1214,7 +1214,7 @@
    "stars": 123,
    "pushed": "2026-12-14",
    "license": "GPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/search?type=repositories&q=dexscreener+pushed%3A%3E2026-10-12+stars%3A%3E20"
   },
   {
@@ -1228,9 +1228,9 @@
    "what": "Pendle's local terminal for delta-neutral funding rate arbitrage across Boros and perp venues including Hyperliquid, Lighter, Binance and Bybit.",
    "why": "Locks a fixed funding rate on Boros and hedges the floating leg across two venues, a real carry trade tool published by the protocol itself.",
    "stars": 103,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/search?type=repositories&q=funding+rate+pushed%3A%3E2026-10-12+stars%3A%3E20"
   },
   {
@@ -1246,7 +1246,7 @@
    "stars": 118,
    "pushed": "2026-11-19",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/search?type=repositories&q=market+making+pushed%3A%3E2026-10-12+stars%3A%3E50"
   },
   {
@@ -1260,9 +1260,9 @@
    "what": "The official Python SDK for Lighter, the zero-fee perps DEX, covering orders, positions and market data.",
    "why": "Lets an agent trade a second perps venue next to Hyperliquid for basis and funding spreads with an officially maintained client.",
    "stars": 341,
-   "pushed": "2026-12-08",
+   "pushed": "2026-12-15",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/elliottech/lighter-python"
   },
   {
@@ -1275,10 +1275,10 @@
    "stack": "Python",
    "what": "A 160-tool MCP server that pulls real-time global intelligence from free public APIs: markets, liquidity, prediction markets, SEC filings, conflicts and more.",
    "why": "One install gives Claude or Codex a macro and geopolitical news desk for event-driven and prediction market trades without paid data keys.",
-   "stars": 1109,
+   "stars": 1113,
    "pushed": "2026-10-18",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/search?type=repositories&q=prediction+market+pushed%3A%3E2026-10-12+stars%3A%3E40"
   },
   {
@@ -1292,9 +1292,9 @@
    "what": "An MCP server that gives agents live search, market, crypto and X data paid per call with x402 micropayments.",
    "why": "No subscriptions or API key juggling: the agent pays cents per request from a wallet, which suits a desk that only needs data occasionally.",
    "stars": 392,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/search?type=repositories&q=crypto+data+mcp+pushed%3A%3E2026-10-12+stars%3A%3E50"
   },
   {
@@ -1307,10 +1307,10 @@
    "stack": "Python",
    "what": "Scans the MCP servers and agent skills installed on your machine for prompt injection, tool poisoning and malicious behaviour.",
    "why": "A trading desk that installs third party MCPs next to wallet keys needs this check before anything touches funds.",
-   "stars": 3350,
-   "pushed": "2026-12-11",
+   "stars": 3364,
+   "pushed": "2026-12-16",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/search?type=repositories&q=mcp+security+scanner+pushed%3A%3E2026-10-12+stars%3A%3E100"
   },
   {
@@ -1323,10 +1323,10 @@
    "stack": "Python",
    "what": "NVIDIA's scanner for AI agent skills that flags malicious patterns, prompt injection, data exfiltration and supply chain risks.",
    "why": "Run it on any random trading skill pack from GitHub before loading it, since a skill can quietly read your .env with exchange keys.",
-   "stars": 29771,
-   "pushed": "2026-12-15",
+   "stars": 29919,
+   "pushed": "2026-12-17",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/search?type=repositories&q=mcp+security+scanner+pushed%3A%3E2026-10-12+stars%3A%3E100"
   },
   {
@@ -1340,9 +1340,9 @@
    "what": "A self-hosted wallet and credential proxy for agents that encrypts keys and enforces policies and human approval before signing.",
    "why": "The agent never sees the private key: every transaction passes a policy check, optional approval and a signed audit log.",
    "stars": 98,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/search?type=repositories&q=agent+wallet+policy+pushed%3A%3E2026-10-12+stars%3A%3E50"
   },
   {
@@ -1355,10 +1355,10 @@
    "stack": "TypeScript",
    "what": "Live demo where the Jev typed-decision model makes one trade decision every Monad block.",
    "why": "Popular reference for wiring a fast decision model to a live order book.",
-   "stars": 3172,
+   "stars": 3176,
    "pushed": "2026-10-13",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "WallStreetPete/awesome-open-source-trading"
   },
   {
@@ -1374,7 +1374,7 @@
    "stars": 370,
    "pushed": "2026-10-14",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -1390,7 +1390,7 @@
    "stars": 31,
    "pushed": "2026-10-14",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "punkpeye/awesome-mcp-servers Finance"
   },
   {
@@ -1403,10 +1403,10 @@
    "stack": "Python",
    "what": "11 Claude skills that track investors' 13F filings, Congress trades and news and size every trade, no key needed.",
    "why": "Same author as day-trader-skill (already listed); stock-focused, public data only. Grew fast for a two-month-old repo.",
-   "stars": 2562,
+   "stars": 2593,
    "pushed": "2026-10-14",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: claude trading"
   },
   {
@@ -1422,7 +1422,7 @@
    "stars": 45,
    "pushed": "2026-10-15",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: polymarket bot"
   },
   {
@@ -1435,10 +1435,10 @@
    "stack": "TypeScript",
    "what": "MCP server for Polymarket, PredictIt and Kalshi prices with no API keys.",
    "why": "Read-only odds for agents, zero config.",
-   "stars": 39,
+   "stars": 40,
    "pushed": "2026-10-15",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "punkpeye/awesome-mcp-servers Finance"
   },
   {
@@ -1451,10 +1451,10 @@
    "stack": "JavaScript",
    "what": "Visual crypto bot platform with a node-based strategy designer, backtests, paper and live trading.",
    "why": "Big, long-running crypto bot project that suits people who prefer drawing a strategy to writing Python.",
-   "stars": 5851,
-   "pushed": "2026-12-12",
+   "stars": 5853,
+   "pushed": "2026-12-16",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "merovinh/best-of-algorithmic-trading"
   },
   {
@@ -1467,10 +1467,10 @@
    "stack": "Python",
    "what": "The most popular community strategy pack for freqtrade.",
    "why": "Freqtrade is already in the desk; this is the strategy most of its users actually run or study.",
-   "stars": 3577,
-   "pushed": "2026-12-15",
+   "stars": 3580,
+   "pushed": "2026-12-17",
    "license": "GPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -1483,10 +1483,10 @@
    "stack": "Python",
    "what": "Python framework to build, backtest and deploy trading algorithms with crypto exchange support.",
    "why": "Active framework with a clear path from backtest to deployment.",
-   "stars": 2298,
+   "stars": 2300,
    "pushed": "2026-12-15",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "awesome-quant Trading&Backtesting"
   },
   {
@@ -1499,10 +1499,10 @@
    "stack": "Python",
    "what": "Relays TradingView alerts to Telegram, Discord, Slack, X and email.",
    "why": "The simplest bridge from chart alerts to your phone, no trading keys needed.",
-   "stars": 1929,
+   "stars": 1930,
    "pushed": "2026-12-01",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: crypto alerts telegram bot"
   },
   {
@@ -1515,10 +1515,10 @@
    "stack": "Python",
    "what": "Bot that builds ML features from price data, generates signals and can trade or send them to Telegram.",
    "why": "Shows a full ML signal pipeline end to end, useful as a reference for model-driven entries.",
-   "stars": 1915,
+   "stars": 1918,
    "pushed": "2026-12-06",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "awesome-quant Trading&Backtesting"
   },
   {
@@ -1532,9 +1532,9 @@
    "what": "Crypto trading bot framework in Go with grid, market-making and cross-exchange strategies built in.",
    "why": "A mature non-Python alternative to freqtrade with real exchange connectors and many ready strategies.",
    "stars": 1686,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "license": "AGPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -1547,10 +1547,10 @@
    "stack": "Python",
    "what": "Open-source Python bot that watches pump.fun and Raydium LaunchLab for new coins, buys them and exits on rules you set.",
    "why": "Readable source from Chainstack with an encrypted keystore option, a separate trading wallet and a learning-first warning. The cleanest pump.fun bot we found among dozens of binary and volume-bot clones.",
-   "stars": 1116,
+   "stars": 1119,
    "pushed": "2026-12-13",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -1563,10 +1563,10 @@
    "stack": "Python",
    "what": "Async, event-driven Python framework for backtesting and live crypto trading.",
    "why": "Small, readable engine where backtest and live share code; good for people who outgrow scripts.",
-   "stars": 879,
+   "stars": 878,
    "pushed": "2026-11-06",
    "license": "NOASSERTION",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "awesome-quant Trading&Backtesting"
   },
   {
@@ -1580,9 +1580,9 @@
    "what": "Open-source algorithmic trading engine that runs bots in several languages in isolated containers.",
    "why": "Self-hosted engine for running many small bots safely side by side.",
    "stars": 444,
-   "pushed": "2026-12-09",
+   "pushed": "2026-12-17",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "awesome-quant Trading&Backtesting"
   },
   {
@@ -1598,7 +1598,7 @@
    "stars": 371,
    "pushed": "2026-12-07",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: backtesting crypto"
   },
   {
@@ -1614,7 +1614,7 @@
    "stars": 219,
    "pushed": "2026-10-24",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: algorithmic trading"
   },
   {
@@ -1628,9 +1628,9 @@
    "what": "Python framework that manages positions and trades for DeFi strategies.",
    "why": "Execution side of the Trading Strategy stack for on-chain strategies on DEXs.",
    "stars": 162,
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-17",
    "license": "NOASSERTION",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -1646,7 +1646,7 @@
    "stars": 161,
    "pushed": "2026-12-02",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -1660,9 +1660,9 @@
    "what": "Grid trading bot with backtests on historical data and live mode.",
    "why": "Readable grid bot for learning and testing grid parameters before going live.",
    "stars": 155,
-   "pushed": "2026-12-09",
+   "pushed": "2026-12-16",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: backtesting crypto"
   },
   {
@@ -1676,9 +1676,9 @@
    "what": "Small Python trading bot template for Hyperliquid perps.",
    "why": "Clean starting point for a self-run Hyperliquid bot from Chainstack, simpler than a full framework.",
    "stars": 90,
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-16",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -1691,10 +1691,10 @@
    "stack": "JavaScript",
    "what": "Telegram bot that screens pump.fun tokens before graduation, filters them by rules and trades through Jupiter, with a dry-run mode on real executable quotes.",
    "why": "Honest about its own numbers: it documents that its early paper profit was an artifact. No license file, so read before reuse, and use a dedicated wallet as the README says.",
-   "stars": 81,
+   "stars": 82,
    "pushed": "2026-10-25",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: solana trading bot"
   },
   {
@@ -1710,7 +1710,7 @@
    "stars": 25,
    "pushed": "2026-12-01",
    "license": "NOASSERTION",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: grid trading bot"
   },
   {
@@ -1726,7 +1726,7 @@
    "stars": 12,
    "pushed": "2026-12-07",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -1739,10 +1739,10 @@
    "stack": "TypeScript",
    "what": "Agent framework and runtime with plugins for wallets, chains and social accounts.",
    "why": "The base many crypto agents run on. The current README is about the v4 rewrite, so check the plugin you need still exists before building on it.",
-   "stars": 19985,
-   "pushed": "2026-12-15",
+   "stars": 19990,
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -1755,10 +1755,10 @@
    "stack": "Python",
    "what": "Open AI agent platform for financial analysis built on LLMs.",
    "why": "From the FinRL team; strong on research reports and analysis agents.",
-   "stars": 8584,
+   "stars": 8592,
    "pushed": "2026-12-15",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -1774,7 +1774,7 @@
    "stars": 7551,
    "pushed": "2026-12-15",
    "license": "AGPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -1787,10 +1787,10 @@
    "stack": "Python",
    "what": "Research-only multi-agent trading platform with scouts, reviewers and a separate broker boundary.",
    "why": "Clear separation between research agents and execution, a good design pattern to copy.",
-   "stars": 1079,
+   "stars": 1082,
    "pushed": "2026-11-05",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: llm trading agent"
   },
   {
@@ -1803,10 +1803,10 @@
    "stack": "Python",
    "what": "Experimental lab for LLM-powered trading agents from the Open Finance Lab.",
    "why": "Research-grade agent playground from the FinRL ecosystem.",
-   "stars": 932,
+   "stars": 934,
    "pushed": "2026-11-24",
    "license": "NOASSERTION",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "web search"
   },
   {
@@ -1819,10 +1819,10 @@
    "stack": "Python",
    "what": "Agent framework with tool use, memory, deep research and blockchain integrations.",
    "why": "Crypto-native agent framework with many data tools.",
-   "stars": 835,
+   "stars": 836,
    "pushed": "2026-12-07",
    "license": "NOASSERTION",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "badkk/awesome-crypto-mcp-servers"
   },
   {
@@ -1835,10 +1835,10 @@
    "stack": "Python",
    "what": "Agent loop that mines alpha factors, backtests them and validates them out of sample.",
    "why": "Shows how to make an LLM do factor research with anti-overfitting checks.",
-   "stars": 536,
+   "stars": 538,
    "pushed": "2026-11-23",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "LLMQuant/awesome-trading-agents"
   },
   {
@@ -1851,10 +1851,10 @@
    "stack": "TypeScript",
    "what": "Open trading workspace that brings your agents into charts, alerts and research.",
    "why": "Charting front end built for agents; source open, desktop builds optional.",
-   "stars": 485,
+   "stars": 489,
    "pushed": "2026-11-10",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: llm trading agent"
   },
   {
@@ -1870,7 +1870,7 @@
    "stars": 405,
    "pushed": "2026-11-24",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "web search"
   },
   {
@@ -1886,7 +1886,7 @@
    "stars": 366,
    "pushed": "2026-12-15",
    "license": "AGPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "web search"
   },
   {
@@ -1899,10 +1899,10 @@
    "stack": "Python",
    "what": "Harness for creating and managing AI trading agents on top of Hummingbot.",
    "why": "Connects LLM agents to a battle-tested execution engine instead of raw exchange calls.",
-   "stars": 285,
+   "stars": 286,
    "pushed": "2026-11-26",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -1916,9 +1916,9 @@
    "what": "LLM trading agent that logs its chart, prompt, retrieved memory and every loss, paper first.",
    "why": "Transparent by design, which is exactly what the desk preaches about agents.",
    "stars": 143,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "LLMQuant/awesome-trading-agents"
   },
   {
@@ -1934,7 +1934,7 @@
    "stars": 134,
    "pushed": "2026-12-11",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "LLMQuant/awesome-trading-agents"
   },
   {
@@ -1950,7 +1950,7 @@
    "stars": 120,
    "pushed": "2026-12-14",
    "license": "NOASSERTION",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: ai trading agent"
   },
   {
@@ -1963,10 +1963,10 @@
    "stack": "Python",
    "what": "Ten-seat Solana memecoin desk for Grok Bot, Claude Code and Cursor: agent instructions, 35 skills and a CLI that never signs or sends.",
    "why": "Read-only by design, with a risk veto and human approval per ticket, so a beginner can run a memecoin desk on paper first.",
-   "stars": 118,
+   "stars": 150,
    "pushed": "2026-12-13",
    "license": "AGPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: solana trading bot"
   },
   {
@@ -1982,7 +1982,7 @@
    "stars": 98,
    "pushed": "2026-11-22",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: hyperliquid trading"
   },
   {
@@ -1995,10 +1995,10 @@
    "stack": "Python",
    "what": "Crypto insights and trading dashboard driven by AI agents.",
    "why": "Long-running open crypto agent dashboard with backtesting and exchange connectors.",
-   "stars": 79,
+   "stars": 80,
    "pushed": "2026-12-10",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: llm trading agent"
   },
   {
@@ -2014,7 +2014,7 @@
    "stars": 72,
    "pushed": "2026-12-11",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -2027,10 +2027,10 @@
    "stack": "Python",
    "what": "Personal trading agent for Hermes built on the Claude Trading Skills pack.",
    "why": "Same author as claude-trading-skills (already listed); turns the skills into a running agent.",
-   "stars": 69,
-   "pushed": "2026-12-14",
+   "stars": 70,
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: claude trading"
   },
   {
@@ -2043,10 +2043,10 @@
    "stack": "Python",
    "what": "Self-run crypto trading desk where a rule or a model proposes and the system checks limits before any order.",
    "why": "The propose-then-verify split is the safest agent pattern; published on PyPI. Repo is two months old.",
-   "stars": 57,
+   "stars": 58,
    "pushed": "2026-12-13",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "awesome-quant Trading&Backtesting"
   },
   {
@@ -2062,7 +2062,7 @@
    "stars": 55,
    "pushed": "2026-11-16",
    "license": "AGPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "awesome-quant Trading&Backtesting"
   },
   {
@@ -2076,9 +2076,9 @@
    "what": "Hyperliquid trading agent and MCP server where Claude trades perps with an exact stop and target on every order.",
    "why": "Enforces a stop and target per order, the rule the desk teaches.",
    "stars": 36,
-   "pushed": "2026-12-09",
+   "pushed": "2026-12-16",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: hyperliquid trading"
   },
   {
@@ -2094,7 +2094,7 @@
    "stars": 34,
    "pushed": "2026-11-21",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "awesome-quant Trading&Backtesting"
   },
   {
@@ -2110,7 +2110,7 @@
    "stars": 33,
    "pushed": "2026-11-28",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "web search"
   },
   {
@@ -2123,10 +2123,10 @@
    "stack": "Python",
    "what": "Paper trading simulator for Polymarket.",
    "why": "Lets an agent or a person practice on live Polymarket prices without money.",
-   "stars": 508,
+   "stars": 507,
    "pushed": "2026-12-01",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "LLMQuant/awesome-trading-agents"
   },
   {
@@ -2139,10 +2139,10 @@
    "stack": "Python",
    "what": "Weather-market analysis bot for Polymarket temperature markets.",
    "why": "Weather markets are one of the few places with a data edge; most-starred active tool for them.",
-   "stars": 370,
+   "stars": 373,
    "pushed": "2026-11-14",
    "license": "AGPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "web search"
   },
   {
@@ -2158,7 +2158,7 @@
    "stars": 237,
    "pushed": "2026-11-24",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: polymarket trading"
   },
   {
@@ -2174,7 +2174,7 @@
    "stars": 204,
    "pushed": "2026-11-18",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: polymarket trading"
   },
   {
@@ -2190,7 +2190,7 @@
    "stars": 189,
    "pushed": "2026-12-11",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -2206,7 +2206,7 @@
    "stars": 169,
    "pushed": "2026-12-14",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -2220,9 +2220,9 @@
    "what": "Polymarket's unified Python SDK for its DeFi stack.",
    "why": "Official SDK that new Polymarket tooling is moving to.",
    "stars": 163,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -2238,7 +2238,7 @@
    "stars": 94,
    "pushed": "2026-11-21",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "WallStreetPete/awesome-open-source-trading"
   },
   {
@@ -2252,9 +2252,9 @@
    "what": "Template for building an AI forecasting bot for Metaculus tournaments.",
    "why": "Pairs with forecasting-tools (already listed); the many forks are tournament entrants.",
    "stars": 70,
-   "pushed": "2026-12-03",
+   "pushed": "2026-12-16",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -2267,10 +2267,10 @@
    "stack": "Python",
    "what": "Real-time whale trade tracker for Polymarket with terminal and Telegram alerts.",
    "why": "Simple smart-money alerting for prediction markets.",
-   "stars": 66,
+   "stars": 67,
    "pushed": "2026-11-16",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "awesome-quant Data/Prediction Markets"
   },
   {
@@ -2286,7 +2286,7 @@
    "stars": 57,
    "pushed": "2026-12-13",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: polymarket arbitrage"
   },
   {
@@ -2300,9 +2300,9 @@
    "what": "Prediction-market bot combining an ML ensemble and LLM signals with WebSocket alerts.",
    "why": "Shows how to blend model and LLM signals on Polymarket. No license file.",
    "stars": 41,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: polymarket bot"
   },
   {
@@ -2315,10 +2315,10 @@
    "stack": "Rust",
    "what": "Low-latency Rust bot for Kalshi and Polymarket with several autonomous strategies.",
    "why": "Rare Rust codebase that trades both main venues.",
-   "stars": 39,
+   "stars": 40,
    "pushed": "2026-12-15",
    "license": "AGPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: polymarket bot"
   },
   {
@@ -2334,7 +2334,7 @@
    "stars": 34,
    "pushed": "2026-12-13",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "awesome-quant Data/Prediction Markets"
   },
   {
@@ -2347,10 +2347,10 @@
    "stack": "JavaScript",
    "what": "Unofficial Yahoo Finance library with a CLI, MCP and an agent skill.",
    "why": "Widely used Node library, now agent-ready.",
-   "stars": 819,
-   "pushed": "2026-12-13",
+   "stars": 821,
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: topic:mcp-server topic:finance"
   },
   {
@@ -2364,9 +2364,9 @@
    "what": "Official OKX MCP server and CLI for spot, swaps, futures, options and grid bots, with a read-only flag.",
    "why": "Runs locally with your keys on your machine; the market module needs no auth and --read-only blocks every write.",
    "stars": 541,
-   "pushed": "2026-12-14",
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -2382,7 +2382,7 @@
    "stars": 404,
    "pushed": "2026-11-20",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "BlockRunAI/awesome-finance-mcp"
   },
   {
@@ -2398,7 +2398,7 @@
    "stars": 350,
    "pushed": "2026-12-15",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "punkpeye/awesome-mcp-servers Finance"
   },
   {
@@ -2414,7 +2414,7 @@
    "stars": 231,
    "pushed": "2026-12-02",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "BlockRunAI/awesome-finance-mcp"
   },
   {
@@ -2430,7 +2430,7 @@
    "stars": 214,
    "pushed": "2026-12-13",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "punkpeye/awesome-mcp-servers Finance"
   },
   {
@@ -2444,9 +2444,9 @@
    "what": "LuxAlgo MCP: charts, indicator library, session stats and your trade journal, local mode with no key.",
    "why": "From the team behind trade-journal (already listed); keyless local start.",
    "stars": 135,
-   "pushed": "2026-11-19",
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: mcp server trading"
   },
   {
@@ -2459,10 +2459,10 @@
    "stack": "JavaScript",
    "what": "MCP server to write, validate and optimize TradingView PineScript.",
    "why": "Helps agents produce Pine strategies people already use. No license file.",
-   "stars": 106,
+   "stars": 105,
    "pushed": "2026-11-29",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: mcp server tradingview"
   },
   {
@@ -2478,7 +2478,7 @@
    "stars": 53,
    "pushed": "2026-12-04",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: mcp server crypto"
   },
   {
@@ -2494,7 +2494,7 @@
    "stars": 47,
    "pushed": "2026-12-08",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -2510,7 +2510,7 @@
    "stars": 46,
    "pushed": "2026-11-04",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "web search"
   },
   {
@@ -2526,7 +2526,7 @@
    "stars": 47,
    "pushed": "2026-12-14",
    "license": "NOASSERTION",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: mcp server trading"
   },
   {
@@ -2540,9 +2540,9 @@
    "what": "MCP server for crypto prices and market analysis via CoinCap.",
    "why": "Light price MCP; needs a free CoinCap key.",
    "stars": 42,
-   "pushed": "2026-12-12",
+   "pushed": "2026-12-16",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: mcp server crypto"
   },
   {
@@ -2558,7 +2558,7 @@
    "stars": 32,
    "pushed": "2026-12-15",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "punkpeye/awesome-mcp-servers Finance"
   },
   {
@@ -2572,9 +2572,9 @@
    "what": "CLI for DEX data across 35 chains: pools, tokens and trades, free tier without a key.",
    "why": "Terminal and agent-friendly DEX data for memecoin research; installs via a script, not npx.",
    "stars": 31,
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-16",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -2590,7 +2590,7 @@
    "stars": 30,
    "pushed": "2026-12-13",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "punkpeye/awesome-mcp-servers Finance"
   },
   {
@@ -2604,9 +2604,9 @@
    "what": "macOS MCP server with indicators, support and resistance and signals for 2,500+ coins via CoinPaprika.",
    "why": "Quick technical reads in chat on the free tier. Daily candles only for free; the README says intraday needs a 99 USD a month data plan.",
    "stars": 28,
-   "pushed": "2026-12-12",
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "punkpeye/awesome-mcp-servers Finance"
   },
   {
@@ -2622,7 +2622,7 @@
    "stars": 28,
    "pushed": "2026-11-07",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: mcp server yahoo finance"
   },
   {
@@ -2638,7 +2638,7 @@
    "stars": 25,
    "pushed": "2026-12-11",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "punkpeye/awesome-mcp-servers Finance"
   },
   {
@@ -2651,10 +2651,10 @@
    "stack": "Python",
    "what": "Command-line tool to buy, sell and inspect pump.fun and LaunchLab tokens, with a dry-run preview before a trade.",
    "why": "Keys are encrypted at rest and each command does one thing, so an agent or a script can trade pump.fun without running a full bot.",
-   "stars": 26,
+   "stars": 27,
    "pushed": "2026-12-11",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -2670,7 +2670,7 @@
    "stars": 25,
    "pushed": "2026-11-12",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: agent skills crypto"
   },
   {
@@ -2686,7 +2686,7 @@
    "stars": 23,
    "pushed": "2026-12-08",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: mcp server onchain"
   },
   {
@@ -2702,7 +2702,7 @@
    "stars": 21,
    "pushed": "2026-12-03",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "BlockRunAI/awesome-finance-mcp"
   },
   {
@@ -2718,7 +2718,7 @@
    "stars": 20,
    "pushed": "2026-11-05",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "punkpeye/awesome-mcp-servers Finance"
   },
   {
@@ -2731,10 +2731,10 @@
    "stack": "JavaScript",
    "what": "Collection of skills for AI financial analysis.",
    "why": "Large, popular finance skill pack.",
-   "stars": 3688,
+   "stars": 3691,
    "pushed": "2026-11-04",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "LLMQuant/awesome-trading-agents"
   },
   {
@@ -2747,10 +2747,10 @@
    "stack": "Python",
    "what": "Official Binance skills marketplace for AI agents.",
    "why": "Exchange-official skills from the largest CEX. No license file.",
-   "stars": 1247,
+   "stars": 1252,
    "pushed": "2026-12-04",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -2763,10 +2763,10 @@
    "stack": "JavaScript",
    "what": "Bankr skills for agents: wallets, swaps and on-chain actions.",
    "why": "Widely forked crypto skill pack from Bankr. No license file.",
-   "stars": 1224,
+   "stars": 1225,
    "pushed": "2026-12-15",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub API check"
   },
   {
@@ -2779,10 +2779,10 @@
    "stack": "Python",
    "what": "Claude Code plugin for equity research reports.",
    "why": "Popular plugin for stock research.",
-   "stars": 778,
-   "pushed": "2026-12-14",
+   "stars": 780,
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "BlockRunAI/awesome-finance-mcp"
   },
   {
@@ -2795,10 +2795,10 @@
    "stack": "Python",
    "what": "Official GMGN skills to query tokens, wallets and market data and trade on-chain.",
    "why": "GMGN is a core memecoin terminal; these are its own agent skills.",
-   "stars": 781,
-   "pushed": "2026-12-09",
+   "stars": 783,
+   "pushed": "2026-12-16",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "LLMQuant/awesome-trading-agents"
   },
   {
@@ -2814,7 +2814,7 @@
    "stars": 603,
    "pushed": "2026-12-06",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -2827,10 +2827,10 @@
    "stack": "Python",
    "what": "Claude skills that act as an advisor for options traders.",
    "why": "Options-focused skill set.",
-   "stars": 436,
+   "stars": 438,
    "pushed": "2026-12-09",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "LLMQuant/awesome-trading-agents"
   },
   {
@@ -2846,7 +2846,7 @@
    "stars": 366,
    "pushed": "2026-12-11",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "aarora4/Awesome-Prediction-Market-Tools"
   },
   {
@@ -2862,7 +2862,7 @@
    "stars": 358,
    "pushed": "2026-12-15",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -2876,9 +2876,9 @@
    "what": "Uniswap skills, plugins and agents for coding agents.",
    "why": "Official DEX tooling for agents.",
    "stars": 239,
-   "pushed": "2026-12-01",
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -2891,10 +2891,10 @@
    "stack": "Shell",
    "what": "OKX skills for trading, portfolio and market data.",
    "why": "Official CEX skills that pair with agent-trade-kit.",
-   "stars": 209,
-   "pushed": "2026-11-25",
+   "stars": 210,
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -2910,7 +2910,7 @@
    "stars": 161,
    "pushed": "2026-12-10",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: agent skills crypto"
   },
   {
@@ -2923,10 +2923,10 @@
    "stack": "TypeScript",
    "what": "Official Trading 212 API skills.",
    "why": "Broker-official skills for EU stock traders.",
-   "stars": 151,
+   "stars": 152,
    "pushed": "2026-12-01",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "LLMQuant/awesome-trading-agents"
   },
   {
@@ -2942,7 +2942,7 @@
    "stars": 128,
    "pushed": "2026-11-20",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -2958,7 +2958,7 @@
    "stars": 123,
    "pushed": "2026-10-27",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -2974,7 +2974,7 @@
    "stars": 113,
    "pushed": "2026-12-08",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: agent wallet"
   },
   {
@@ -2988,9 +2988,9 @@
    "what": "Official Bybit skills for spot, derivatives and earn.",
    "why": "Pairs with the Bybit MCP.",
    "stars": 97,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -3006,7 +3006,7 @@
    "stars": 78,
    "pushed": "2026-12-08",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: prediction market agent"
   },
   {
@@ -3019,10 +3019,10 @@
    "stack": "JavaScript",
    "what": "Zerion wallet-analysis skill, hosted MCP docs and a JSON CLI.",
    "why": "Portfolio and wallet analysis across chains.",
-   "stars": 71,
+   "stars": 72,
    "pushed": "2026-11-26",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: agent wallet"
   },
   {
@@ -3038,7 +3038,7 @@
    "stars": 58,
    "pushed": "2026-11-30",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -3054,7 +3054,7 @@
    "stars": 58,
    "pushed": "2026-11-18",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -3070,7 +3070,7 @@
    "stars": 50,
    "pushed": "2026-11-05",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -3086,7 +3086,7 @@
    "stars": 38,
    "pushed": "2026-11-26",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: agent skills crypto"
   },
   {
@@ -3100,9 +3100,9 @@
    "what": "Claude Code skills for CoinPaprika and DexPaprika data.",
    "why": "Free-tier crypto data skills.",
    "stars": 36,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -3115,10 +3115,10 @@
    "stack": "Python",
    "what": "Trading skills for backtesting, edge research and strategy design.",
    "why": "Small, focused research skills.",
-   "stars": 36,
+   "stars": 37,
    "pushed": "2026-11-12",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: gemini trading agent"
   },
   {
@@ -3134,7 +3134,7 @@
    "stars": 34,
    "pushed": "2026-12-15",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -3148,9 +3148,9 @@
    "what": "MetaMask skills for its agentic CLI.",
    "why": "Wallet-official skills.",
    "stars": 30,
-   "pushed": "2026-12-10",
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "VoltAgent/awesome-agent-skills"
   },
   {
@@ -3166,7 +3166,7 @@
    "stars": 17,
    "pushed": "2026-12-11",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -3182,7 +3182,7 @@
    "stars": 11,
    "pushed": "2026-11-13",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "web search"
   },
   {
@@ -3198,7 +3198,7 @@
    "stars": 11,
    "pushed": "2026-12-07",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -3214,7 +3214,7 @@
    "stars": 10,
    "pushed": "2026-12-10",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -3227,10 +3227,10 @@
    "stack": "TypeScript",
    "what": "Test and red-team prompts and agents.",
    "why": "Test your trading agent against injection before going live.",
-   "stars": 28449,
-   "pushed": "2026-12-15",
+   "stars": 28539,
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "LLMSecurity/awesome-agent-skills-security"
   },
   {
@@ -3243,10 +3243,10 @@
    "stack": "Rust",
    "what": "Runs Hermes, OpenClaw and other agents inside NVIDIA OpenShell sandboxes with managed policies.",
    "why": "Sandbox for the agent runtimes traders actually use.",
-   "stars": 23209,
-   "pushed": "2026-12-15",
+   "stars": 23225,
+   "pushed": "2026-12-17",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "LLMSecurity/awesome-agent-skills-security"
   },
   {
@@ -3259,10 +3259,10 @@
    "stack": "Python",
    "what": "Trail of Bits skills for security research and audits, including smart contracts.",
    "why": "Audit-grade skills to review contracts and code.",
-   "stars": 8862,
-   "pushed": "2026-12-10",
+   "stars": 8989,
+   "pushed": "2026-12-16",
    "license": "CC-BY-SA-4.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -3275,10 +3275,10 @@
    "stack": "Python",
    "what": "AI red-teaming platform with agent, skill and MCP scanning.",
    "why": "Broad scanner from Tencent covering skills and MCPs.",
-   "stars": 7964,
+   "stars": 7983,
    "pushed": "2026-12-11",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "LLMSecurity/awesome-agent-skills-security"
   },
   {
@@ -3291,10 +3291,10 @@
    "stack": "Rust",
    "what": "Proxy for AI agents and MCP servers with auth and policy.",
    "why": "Put policies and logs in front of every MCP call.",
-   "stars": 6845,
-   "pushed": "2026-12-15",
+   "stars": 6889,
+   "pushed": "2026-12-17",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -3307,10 +3307,10 @@
    "stack": "Rust",
    "what": "Zero-trust sandbox for running agents.",
    "why": "Run a trading agent with only the access it needs.",
-   "stars": 5347,
-   "pushed": "2026-12-15",
+   "stars": 5398,
+   "pushed": "2026-12-16",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: topic:agent-security"
   },
   {
@@ -3323,10 +3323,10 @@
    "stack": "Python",
    "what": "Meta's LLM security tools, including LlamaFirewall and prompt-injection guards.",
    "why": "Guardrails you can put in front of a trading agent.",
-   "stars": 4522,
+   "stars": 4528,
    "pushed": "2026-12-08",
    "license": "NOASSERTION",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "web search"
   },
   {
@@ -3339,10 +3339,10 @@
    "stack": "Python",
    "what": "Scanner for agent skills that flags malicious or risky SKILL.md packs.",
    "why": "Directly addresses the poisoned-skill risk; big company, actively maintained.",
-   "stars": 2845,
+   "stars": 2853,
    "pushed": "2026-12-07",
    "license": "NOASSERTION",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "web search"
   },
   {
@@ -3355,10 +3355,10 @@
    "stack": "TypeScript",
    "what": "Pre-execution guard for coding agents that blocks destructive commands and secret access.",
    "why": "Stops an agent from reading .env files and key stores.",
-   "stars": 2236,
-   "pushed": "2026-12-14",
+   "stars": 2249,
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub API check"
   },
   {
@@ -3372,9 +3372,9 @@
    "what": "MetaMask phishing domain detector and list.",
    "why": "Check links before an agent or a person signs anything.",
    "stars": 1352,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-17",
    "license": "NOASSERTION",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -3387,10 +3387,10 @@
    "stack": "Python",
    "what": "Scans MCP servers for threats and risky tool definitions.",
    "why": "Check an MCP before you give it wallet or exchange keys.",
-   "stars": 1149,
-   "pushed": "2026-12-14",
+   "stars": 1154,
+   "pushed": "2026-12-16",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "web search"
   },
   {
@@ -3403,10 +3403,10 @@
    "stack": "Go",
    "what": "Agent firewall that scans MCP, HTTP and WebSocket traffic for exfiltration and injection.",
    "why": "Egress control is how you stop an agent leaking keys.",
-   "stars": 1055,
-   "pushed": "2026-12-15",
+   "stars": 1059,
+   "pushed": "2026-12-17",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: topic:agent-security"
   },
   {
@@ -3419,10 +3419,10 @@
    "stack": "Rust",
    "what": "Isolated VM environment for running Claude Code and Codex.",
    "why": "From Trail of Bits; keeps agents away from your wallet files.",
-   "stars": 854,
-   "pushed": "2026-12-11",
+   "stars": 857,
+   "pushed": "2026-12-16",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -3436,9 +3436,9 @@
    "what": "Web3 scam address and domain blacklists by Scam Sniffer.",
    "why": "Open blacklist feed agents can check before sending funds.",
    "stars": 274,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-17",
    "license": "GPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -3454,7 +3454,7 @@
    "stars": 217,
    "pushed": "2026-12-07",
    "license": "NOASSERTION",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: topic:agent-security"
   },
   {
@@ -3470,7 +3470,7 @@
    "stars": 204,
    "pushed": "2026-12-04",
    "license": "NOASSERTION",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -3486,7 +3486,7 @@
    "stars": 157,
    "pushed": "2026-12-13",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: topic:agent-security"
   },
   {
@@ -3500,9 +3500,9 @@
    "what": "Prompt-injection protection for agents calling tools via MCP, CLI or functions.",
    "why": "Filters tool results before they reach the model.",
    "stars": 142,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: topic:mcp-security"
   },
   {
@@ -3518,7 +3518,7 @@
    "stars": 125,
    "pushed": "2026-10-18",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: topic:agent-security"
   },
   {
@@ -3534,7 +3534,7 @@
    "stars": 100,
    "pushed": "2026-11-28",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -3548,9 +3548,9 @@
    "what": "Solana signing library with multiple backends behind one interface.",
    "why": "Lets an agent sign through a vault or KMS instead of a raw key file.",
    "stars": 79,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -3566,7 +3566,7 @@
    "stars": 61,
    "pushed": "2026-11-09",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: topic:polymarket"
   },
   {
@@ -3579,10 +3579,10 @@
    "stack": "C++",
    "what": "Open finance terminal with analytics, research and data tools, built as a native desktop app.",
    "why": "A free Bloomberg-style research screen. It ships desktop installers and has an enterprise plan; the source is open under AGPL.",
-   "stars": 34776,
-   "pushed": "2026-12-10",
+   "stars": 34823,
+   "pushed": "2026-12-17",
    "license": "AGPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "awesome-quant Data/Prediction Markets"
   },
   {
@@ -3595,10 +3595,10 @@
    "stack": "Python",
    "what": "Code for the Machine Learning for Trading book, 3rd edition.",
    "why": "The reference course for ML in trading.",
-   "stars": 22394,
-   "pushed": "2026-12-12",
+   "stars": 22420,
+   "pushed": "2026-12-16",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "awesome-quant Trading&Backtesting"
   },
   {
@@ -3611,10 +3611,10 @@
    "stack": "Cython",
    "what": "Python wrapper for TA-Lib indicators.",
    "why": "Standard indicator library under most bots.",
-   "stars": 12529,
+   "stars": 12539,
    "pushed": "2026-12-05",
    "license": "BSD-2-Clause",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -3627,10 +3627,10 @@
    "stack": "TypeScript",
    "what": "Self-hosted wealth and portfolio tracker.",
    "why": "Track holdings across brokers and crypto in one place.",
-   "stars": 9867,
-   "pushed": "2026-12-15",
+   "stars": 9872,
+   "pushed": "2026-12-17",
    "license": "AGPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -3643,10 +3643,10 @@
    "stack": "Python",
    "what": "Portfolio analytics and tear sheets in Python.",
    "why": "Tear sheets for the desk's backtest module; same author as yfinance.",
-   "stars": 8027,
+   "stars": 8036,
    "pushed": "2026-11-02",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "awesome-quant Trading&Backtesting"
   },
   {
@@ -3659,10 +3659,10 @@
    "stack": "Python",
    "what": "Pretrained time-series forecasting models from Amazon.",
    "why": "Alternative to TimesFM (already listed) for zero-shot forecasts.",
-   "stars": 6554,
-   "pushed": "2026-12-15",
+   "stars": 6570,
+   "pushed": "2026-12-17",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -3675,10 +3675,10 @@
    "stack": "C++",
    "what": "Portfolio optimization and risk models in Python.",
    "why": "Position sizing and risk parity beyond one-trade rules.",
-   "stars": 4665,
+   "stars": 4671,
    "pushed": "2026-11-04",
    "license": "BSD-3-Clause",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -3691,10 +3691,10 @@
    "stack": "Python",
    "what": "Local-first crypto portfolio tracker and accounting app.",
    "why": "Private PnL and tax records across wallets and exchanges.",
-   "stars": 4111,
-   "pushed": "2026-12-15",
+   "stars": 4112,
+   "pushed": "2026-12-17",
    "license": "AGPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -3707,10 +3707,10 @@
    "stack": "Python",
    "what": "Algorithmic trading in Python with machine learning and walk-forward tests.",
    "why": "Walk-forward by default, which fights overfitting.",
-   "stars": 3738,
+   "stars": 3739,
    "pushed": "2026-12-14",
    "license": "NOASSERTION",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "awesome-quant Trading&Backtesting"
   },
   {
@@ -3723,10 +3723,10 @@
    "stack": "Python",
    "what": "Flexible backtesting library for Python.",
    "why": "Classic portfolio-level backtester, still maintained.",
-   "stars": 3056,
+   "stars": 3058,
    "pushed": "2026-12-15",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "awesome-quant Trading&Backtesting"
   },
   {
@@ -3739,10 +3739,10 @@
    "stack": "C++",
    "what": "Fast DataFrame database for time series from Man Group.",
    "why": "Store tick and candle history for backtests.",
-   "stars": 3020,
-   "pushed": "2026-12-15",
+   "stars": 3043,
+   "pushed": "2026-12-17",
    "license": "NOASSERTION",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -3755,10 +3755,10 @@
    "stack": "TypeScript",
    "what": "Keyboard-driven finance terminal in your terminal, desktop or browser.",
    "why": "Fast terminal for quotes, charts and filings; stock-focused.",
-   "stars": 2928,
-   "pushed": "2026-12-15",
+   "stars": 2935,
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "awesome-quant Data/Prediction Markets"
   },
   {
@@ -3771,10 +3771,10 @@
    "stack": "Python",
    "what": "Portfolio optimization built on scikit-learn.",
    "why": "Modern portfolio tools with proper cross-validation.",
-   "stars": 2774,
-   "pushed": "2026-12-15",
+   "stars": 2779,
+   "pushed": "2026-12-16",
    "license": "BSD-3-Clause",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -3787,10 +3787,10 @@
    "stack": "Python",
    "what": "Scripts and docs to download Binance historical klines, trades and more.",
    "why": "Free bulk history for backtests. No license file.",
-   "stars": 2605,
+   "stars": 2610,
    "pushed": "2026-10-16",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -3803,10 +3803,10 @@
    "stack": "Python",
    "what": "Datasets and market environments for FinRL.",
    "why": "Pairs with FinRL (already listed).",
-   "stars": 1975,
+   "stars": 1976,
    "pushed": "2026-12-08",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "WallStreetPete/awesome-open-source-trading"
   },
   {
@@ -3822,7 +3822,7 @@
    "stars": 1601,
    "pushed": "2026-10-20",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -3836,9 +3836,9 @@
    "what": "Python library for DeFi trading automation and data: Uniswap, Aave and more.",
    "why": "Solid DeFi integration library.",
    "stars": 836,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -3854,7 +3854,7 @@
    "stars": 824,
    "pushed": "2026-12-08",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "awesome-quant Data/Prediction Markets"
   },
   {
@@ -3868,9 +3868,9 @@
    "what": "Header-only C++ library for crypto exchange APIs with bindings.",
    "why": "Low-latency market data and execution.",
    "stars": 753,
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: topic:arbitrage topic:crypto"
   },
   {
@@ -3883,10 +3883,10 @@
    "stack": "Rust",
    "what": "Solana indexing framework in Rust.",
    "why": "Build your own pump.fun or DEX event feed.",
-   "stars": 650,
+   "stars": 651,
    "pushed": "2026-12-02",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "web search"
   },
   {
@@ -3902,7 +3902,7 @@
    "stars": 574,
    "pushed": "2026-12-10",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: orderbook data"
   },
   {
@@ -3918,7 +3918,7 @@
    "stars": 478,
    "pushed": "2026-12-10",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -3934,7 +3934,7 @@
    "stars": 385,
    "pushed": "2026-12-11",
    "license": "NOASSERTION",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "awesome-quant Data/Prediction Markets"
   },
   {
@@ -3947,10 +3947,10 @@
    "stack": "JavaScript",
    "what": "Self-hosted trade journal and analytics, a TraderVue alternative.",
    "why": "Journal for the desk's grade-your-trades lesson.",
-   "stars": 375,
-   "pushed": "2026-12-15",
+   "stars": 379,
+   "pushed": "2026-12-17",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: trading journal"
   },
   {
@@ -3963,10 +3963,10 @@
    "stack": "Rust",
    "what": "Rust SDK for low-latency Solana trading bots on pump.fun, PumpSwap, Raydium, Meteora and Bonk, with Jito and other submit channels.",
    "why": "The building block behind many Solana bots. It tracks pump.fun fee changes and ships an offline example that needs no key and sends nothing.",
-   "stars": 369,
+   "stars": 371,
    "pushed": "2026-12-13",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: solana trading bot"
   },
   {
@@ -3980,9 +3980,9 @@
    "what": "Node client for Tardis tick-level crypto market data.",
    "why": "Historical order books and trades; paid data, open client.",
    "stars": 367,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "license": "MPL-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: orderbook data"
   },
   {
@@ -3998,7 +3998,7 @@
    "stars": 356,
    "pushed": "2026-12-04",
    "license": "GPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -4012,9 +4012,9 @@
    "what": "Official SDK for Meteora DLMM pools.",
    "why": "Needed for DLMM liquidity farming tools. No license file.",
    "stars": 314,
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-17",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -4030,7 +4030,7 @@
    "stars": 300,
    "pushed": "2026-12-15",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "checked by name (known project), GitHub API"
   },
   {
@@ -4046,7 +4046,7 @@
    "stars": 289,
    "pushed": "2026-12-06",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -4060,9 +4060,9 @@
    "what": "Hyperliquid Rust SDK with a CLI.",
    "why": "Rust option for Hyperliquid bots.",
    "stars": 252,
-   "pushed": "2026-12-14",
+   "pushed": "2026-12-17",
    "license": "MPL-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: hyperliquid trading"
   },
   {
@@ -4076,9 +4076,9 @@
    "what": "Blockchain streaming data engine.",
    "why": "High-throughput chain data for indexers.",
    "stars": 249,
-   "pushed": "2026-12-14",
+   "pushed": "2026-12-17",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "web search"
   },
   {
@@ -4091,10 +4091,10 @@
    "stack": "TypeScript",
    "what": "Live liquidity heatmap, order book and footprint for about 150 coins, no keys.",
    "why": "Order-flow views that usually sit behind paid terminals, open and local. An optional paid part only unlocks older liquidation history.",
-   "stars": 187,
-   "pushed": "2026-12-15",
+   "stars": 188,
+   "pushed": "2026-12-17",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: hyperliquid trading"
   },
   {
@@ -4108,9 +4108,9 @@
    "what": "Trading journal with AI agents and a stats dashboard.",
    "why": "Journal with built-in AI review.",
    "stars": 166,
-   "pushed": "2026-12-14",
+   "pushed": "2026-12-16",
    "license": "NOASSERTION",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: ai trading agent"
   },
   {
@@ -4126,7 +4126,7 @@
    "stars": 141,
    "pushed": "2026-12-01",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub org repo scan (gh api orgs/<org>/repos)"
   },
   {
@@ -4139,10 +4139,10 @@
    "stack": "Python",
    "what": "Local-first trading journal: imports broker CSVs, rebuilds trades, KPIs and Claude diary review.",
    "why": "Private journal with AI review of process, not just PnL.",
-   "stars": 141,
+   "stars": 143,
    "pushed": "2026-12-10",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: claude trading"
   },
   {
@@ -4158,7 +4158,7 @@
    "stars": 132,
    "pushed": "2026-12-14",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "web search"
   },
   {
@@ -4174,7 +4174,7 @@
    "stars": 86,
    "pushed": "2026-12-15",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "paperswithbacktest/awesome-systematic-trading"
   },
   {
@@ -4187,10 +4187,10 @@
    "stack": "JavaScript",
    "what": "Chrome extension that overlays a paper-trading panel on pump.fun, fomo, Axiom, GMGN, Dexscreener and other memecoin sites.",
    "why": "Real prices, fake money and a graded record of your exits and sizing, so a beginner learns the trenches without risking a wallet.",
-   "stars": 82,
+   "stars": 83,
    "pushed": "2026-11-18",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: memecoin"
   },
   {
@@ -4203,10 +4203,10 @@
    "stack": "TypeScript",
    "what": "TypeScript engine for backtesting and live trading.",
    "why": "JS option for strategy research.",
-   "stars": 79,
+   "stars": 80,
    "pushed": "2026-12-15",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: backtesting framework"
   },
   {
@@ -4219,10 +4219,10 @@
    "stack": "Python",
    "what": "Purged and combinatorial cross-validation plus deflated Sharpe ratio.",
    "why": "Tools to catch overfit strategies.",
-   "stars": 66,
+   "stars": 68,
    "pushed": "2026-12-13",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "awesome-quant Trading&Backtesting"
   },
   {
@@ -4238,7 +4238,7 @@
    "stars": 61,
    "pushed": "2026-12-14",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: quantitative trading"
   },
   {
@@ -4251,10 +4251,10 @@
    "stack": "Python",
    "what": "Event-driven backtesting with configurable execution, accounting and risk.",
    "why": "From the ml4t team (skills already listed).",
-   "stars": 56,
-   "pushed": "2026-12-10",
+   "stars": 57,
+   "pushed": "2026-12-16",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: backtesting framework"
   },
   {
@@ -4270,7 +4270,7 @@
    "stars": 43,
    "pushed": "2026-12-07",
    "license": "BSD-3-Clause",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "GitHub search: perp dex"
   },
   {
@@ -4286,7 +4286,7 @@
    "stars": 76,
    "pushed": "2026-12-14",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/Polymarket"
   },
   {
@@ -4302,7 +4302,7 @@
    "stars": 155,
    "pushed": "2026-12-14",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/Polymarket"
   },
   {
@@ -4315,10 +4315,10 @@
    "stack": "Go",
    "what": "HTTP credential proxy and vault from Infisical that sits between your agents and the APIs they call, so agents never hold the keys.",
    "why": "Exchange and API keys stay in the vault, so a prompt-injected agent has nothing to leak. The ee folder has a separate paid license; the core is open source.",
-   "stars": 2644,
+   "stars": 2648,
    "pushed": "2026-12-15",
    "license": "NOASSERTION",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/search?type=repositories&q=credential+proxy+agents+pushed%3A%3E2026-10-13+stars%3A%3E50"
   },
   {
@@ -4331,10 +4331,10 @@
    "stack": "Rust",
    "what": "Rust SDK that streams pump.fun, PumpSwap, Raydium and other Solana DEX events over Yellowstone gRPC and ShredStream.",
    "why": "Gives a bot new launches and trades as they land. It is the data side that pairs with sol-trade-sdk.",
-   "stars": 192,
+   "stars": 193,
    "pushed": "2026-12-13",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "https://github.com/search?type=repositories&q=pumpfun+pushed%3A%3E2026-10-13+stars%3A%3E30"
   },
   {
@@ -4347,10 +4347,10 @@
    "stack": "Python",
    "what": "Fully automated, agent-native trading project from the HKUDS lab: AI agents that run the whole trade loop themselves.",
    "why": "A big research team's take on agents that place trades on their own. There is no license file yet, so read it and learn from it rather than build on it.",
-   "stars": 23598,
-   "pushed": "2026-12-15",
+   "stars": 23639,
+   "pushed": "2026-12-17",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "graveyard review 2026-12-15: quiet repos are back on the list"
   },
   {
@@ -4363,10 +4363,10 @@
    "stack": "Python",
    "what": "Open foundation model for the language of financial markets: trained on price candles to forecast the next ones.",
    "why": "A well-known paper with open weights, for testing whether a model sees anything in your charts. Last code push April 2026: treat it as research.",
-   "stars": 49363,
+   "stars": 49945,
    "pushed": "2026-04-13",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "graveyard review 2026-12-15: quiet repos are back on the list"
   },
   {
@@ -4382,7 +4382,7 @@
    "stars": 1785,
    "pushed": "2026-05-14",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "graveyard review 2026-12-15: quiet repos are back on the list"
   },
   {
@@ -4398,7 +4398,7 @@
    "stars": 53,
    "pushed": "2025-05-10",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "graveyard review 2026-12-15: quiet repos are back on the list"
   },
   {
@@ -4414,7 +4414,7 @@
    "stars": 59,
    "pushed": "2025-05-07",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "graveyard review 2026-12-15: quiet repos are back on the list"
   },
   {
@@ -4427,10 +4427,10 @@
    "stack": "Rust",
    "what": "High-frequency trading and market-making backtester and bot that accounts for limit orders, queue positions and latency on full tick data.",
    "why": "The serious tool for testing market making on tick data. Last code push December 2025: the core is stable, read the open issues before you go live.",
-   "stars": 5227,
+   "stars": 5235,
    "pushed": "2025-12-23",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "graveyard review 2026-12-15: quiet repos are back on the list"
   },
   {
@@ -4446,7 +4446,7 @@
    "stars": 2243,
    "pushed": "2026-09-30",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "graveyard review 2026-12-15: quiet repos are back on the list"
   },
   {
@@ -4459,10 +4459,10 @@
    "stack": "Python",
    "what": "Automated market-making bot for Polymarket that provides liquidity by keeping orders in the book.",
    "why": "A working example of quoting on Polymarket. Market making loses money when a market moves fast: paper first, small size.",
-   "stars": 1553,
+   "stars": 1555,
    "pushed": "2026-07-09",
    "license": "MIT",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "graveyard review 2026-12-15: quiet repos are back on the list"
   },
   {
@@ -4475,10 +4475,10 @@
    "stack": "Python",
    "what": "Polymarket data retriever: fetches and structures markets, order events and trades.",
    "why": "Build your own history of Polymarket trades to backtest on, instead of scraping it.",
-   "stars": 2369,
+   "stars": 2371,
    "pushed": "2026-09-08",
    "license": "GPL-3.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "graveyard review 2026-12-15: quiet repos are back on the list"
   },
   {
@@ -4491,10 +4491,10 @@
    "stack": "TypeScript",
    "what": "Autonomous agent for deep financial research.",
    "why": "From the author of ai-hedge-fund. It researches and reports; it does not trade. No license file, so use it, do not ship it.",
-   "stars": 28078,
+   "stars": 28086,
    "pushed": "2026-09-23",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "graveyard review 2026-12-15: quiet repos are back on the list"
   },
   {
@@ -4507,10 +4507,10 @@
    "stack": "Rust",
    "what": "Polymarket's own command-line tool, written in Rust.",
    "why": "Made by the Polymarket team, so it follows their API. No license file: use it, do not fork it into a product.",
-   "stars": 2924,
+   "stars": 2926,
    "pushed": "2026-05-26",
    "license": null,
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "graveyard review 2026-12-15: quiet repos are back on the list"
   },
   {
@@ -4526,7 +4526,7 @@
    "stars": 7,
    "pushed": "2025-05-29",
    "license": "Apache-2.0",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "graveyard review 2026-12-15: quiet repos are back on the list"
   },
   {
@@ -4542,7 +4542,7 @@
    "stars": 25,
    "pushed": "2025-01-06",
    "license": "Unlicense",
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "found_via": "graveyard review 2026-12-15: quiet repos are back on the list"
   }
  ]

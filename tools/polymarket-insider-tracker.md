@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [pselamy/polymarket-insider-tracker](https://github.com/pselamy/polymarket-insider-tracker) |
-| Stars | 214 (on 2026-12-15) |
-| Last code push | 2026-12-15 |
+| Stars | 214 (on 2026-12-17) |
+| Last code push | 2026-12-16 |
 | License | MIT |
 | Built with | Python |
 

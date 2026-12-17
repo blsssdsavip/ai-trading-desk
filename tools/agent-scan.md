@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [snyk/agent-scan](https://github.com/snyk/agent-scan) |
-| Stars | 3,350 (on 2026-12-15) |
-| Last code push | 2026-12-11 |
+| Stars | 3,364 (on 2026-12-17) |
+| Last code push | 2026-12-16 |
 | License | Apache-2.0 |
 | Built with | Python |
 

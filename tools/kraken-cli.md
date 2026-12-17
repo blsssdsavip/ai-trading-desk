@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) |
-| Stars | 1,007 (on 2026-12-15) |
+| Stars | 1,052 (on 2026-12-17) |
 | Last code push | 2026-12-10 |
 | License | MIT |
 | Built with | Rust |

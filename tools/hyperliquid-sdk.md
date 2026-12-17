@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [quiknode-labs/hyperliquid-sdk](https://github.com/quiknode-labs/hyperliquid-sdk) |
-| Stars | 289 (on 2026-12-15) |
+| Stars | 289 (on 2026-12-17) |
 | Last code push | 2026-12-06 |
 | License | MIT |
 | Built with | Python |

@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [quant-sentiment-ai/claude-equity-research](https://github.com/quant-sentiment-ai/claude-equity-research) |
-| Stars | 778 (on 2026-12-15) |
-| Last code push | 2026-12-14 |
+| Stars | 780 (on 2026-12-17) |
+| Last code push | 2026-12-17 |
 | License | MIT |
 | Built with | Python |
 

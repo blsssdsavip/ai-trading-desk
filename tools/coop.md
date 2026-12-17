@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [trailofbits/coop](https://github.com/trailofbits/coop) |
-| Stars | 854 (on 2026-12-15) |
-| Last code push | 2026-12-11 |
+| Stars | 857 (on 2026-12-17) |
+| Last code push | 2026-12-16 |
 | License | Apache-2.0 |
 | Built with | Rust |
 

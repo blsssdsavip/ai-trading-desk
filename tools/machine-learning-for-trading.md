@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) |
-| Stars | 22,394 (on 2026-12-15) |
-| Last code push | 2026-12-12 |
+| Stars | 22,420 (on 2026-12-17) |
+| Last code push | 2026-12-16 |
 | License | MIT |
 | Built with | Python |
 

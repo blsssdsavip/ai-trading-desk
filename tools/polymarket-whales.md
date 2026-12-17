@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [al1enjesus/polymarket-whales](https://github.com/al1enjesus/polymarket-whales) |
-| Stars | 66 (on 2026-12-15) |
+| Stars | 67 (on 2026-12-17) |
 | Last code push | 2026-11-16 |
 | License | MIT |
 | Built with | Python |
