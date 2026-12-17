@@ -85,7 +85,6 @@ FOOT_NAV = ('**[[[I:home]] Home]({r}README.md)** · **[[[I:grokbots]] Grok Bots]
 def footer(rel):
     return (f'\n---\n\n{FOOT_NAV.format(r=rel)}\n\n'
             f'[![Follow @savipww](https://img.shields.io/badge/Follow-@savipww-0a0a0a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=savipww) '
-            f'[![Trade on Pump](https://img.shields.io/badge/Trade_on-Pump-86efac?style=for-the-badge&labelColor=0a0a0a)]({PUMP}) '
             f'[![Trade on fomo](https://img.shields.io/badge/Trade_on-fomo-0a0a0a?style=for-the-badge)]({FOMO}) '
             f'[![Predict here](https://img.shields.io/badge/Predict_here-Polymarket-1652f0?style=for-the-badge)]({POLY}) '
             f'[![grokbots.trade](https://img.shields.io/badge/site-grokbots.trade-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://grokbots.trade)\n')
