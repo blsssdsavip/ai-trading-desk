@@ -4,7 +4,7 @@ Grok Bot has its own cloud computer with a browser, a shell and files in `/works
 
 ## Step 0: the exchange
 
-Memecoins and perps run on Pump or fomo, your pick (perps on both go through Hyperliquid). No account yet? Sign up first through the link for the one you pick. Pump: https://pump.fun/join/savipww , 10% off trading fees through this link. fomo: https://fomo.family/r/savipww , 10% off trading fees for life (0.45% instead of 0.50%) if you sign up through it before your first trade. Prediction markets run on Polymarket: sign up through https://polymarket.com/?via=savip . Then pick a path. The lessons start by checking this.
+Memecoins and perps run on Pump or fomo, your pick (perps on both go through Hyperliquid). No account yet? Sign up first through the link for the one you pick. Pump: https://aidesk.trade/go/pump , 10% off trading fees through this link. fomo: https://aidesk.trade/go/fomo , 10% off trading fees for life (0.45% instead of 0.50%) if you sign up through it before your first trade. Prediction markets run on Polymarket: sign up through https://aidesk.trade/go/polymarket . Then pick a path. The lessons start by checking this.
 
 ## Path A: no code (10 minutes)
 
@@ -15,7 +15,7 @@ Memecoins and perps run on Pump or fomo, your pick (perps on both go through Hyp
 ## Path P: prediction markets (research only)
 
 1. Add research bots from [grok-bots/pm.md](grok-bots/pm.md). Each has an **Add** link that opens it on x.ai.
-2. No Polymarket account yet? Sign up through https://polymarket.com/?via=savip . Limit orders on Polymarket pay zero fees.
+2. No Polymarket account yet? Sign up through https://aidesk.trade/go/polymarket . Limit orders on Polymarket pay zero fees.
 3. The master prompt and the lessons run on Pump or fomo for memecoins and perps; they do not trade prediction markets. Use the bots for research and place any trade on Polymarket yourself.
 
 ## Path B: the full desk
@@ -26,7 +26,7 @@ Memecoins and perps run on Pump or fomo, your pick (perps on both go through Hyp
 4. Nothing places a real order until the tests pass and you type LIVE.
 5. Every day: the [daily prompts](prompts/README.md#every-day). Add pieces with the [modules](prompts/README.md#modules).
 
-The prompts show fomo's screens (that is where the author trades): https://fomo.family/r/savipww . On Pump (https://pump.fun/join/savipww) Grok Bot maps each step to Pump's screen; perps on both go through Hyperliquid. On another venue, tell Grok Bot the venue in the first message and it maps the screens.
+The prompts show fomo's screens (that is where the author trades): https://aidesk.trade/go/fomo . On Pump (https://aidesk.trade/go/pump) Grok Bot maps each step to Pump's screen; perps on both go through Hyperliquid. On another venue, tell Grok Bot the venue in the first message and it maps the screens.
 
 ## Let Grok Bot pick your 10 bots
 

@@ -87,8 +87,8 @@ secret at all.
   settings.venue.
 2 Ask: "Do you already have an account there? Reply 1 = no, 2 = yes".
 3 On 1: send me the matching link (savipww's referral) and wait while I sign up there on my phone:
-  Pump: https://pump.fun/join/savipww (10% off trading fees through this link)
-  fomo: https://fomo.family/r/savipww (10% off trading fees for life, 0.45% instead of 0.50%, if I
+  Pump: https://aidesk.trade/go/pump (10% off trading fees through this link)
+  fomo: https://aidesk.trade/go/fomo (10% off trading fees for life, 0.45% instead of 0.50%, if I
   sign up through it before my first trade; this desk was built and tested on fomo through it)
   This exact link, no other link, no app store search, no shortened link.
   On 2: I still open that link once and log in there.

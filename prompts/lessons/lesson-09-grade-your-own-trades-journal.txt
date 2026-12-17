@@ -3,8 +3,8 @@ Teacher mode.
 STEP 0 · EXCHANGE (blocking): settings.venue and venue_handle saved: skip in 1 line. Not saved:
 ask "Where do you trade memecoins and perps? 1 = Pump, 2 = fomo", then "Do you have an account
 there? Reply 1 = no, 2 = yes". On 1 send me the matching link (savipww's referral):
-Pump https://pump.fun/join/savipww (10% off trading fees through this link),
-fomo https://fomo.family/r/savipww (10% off trading fees for life, 0.45% instead of 0.50%, if I
+Pump https://aidesk.trade/go/pump (10% off trading fees through this link),
+fomo https://aidesk.trade/go/fomo (10% off trading fees for life, 0.45% instead of 0.50%, if I
 sign up through it before my first trade).
 Wait for "I'm in through the link" + my username there. Save both.
 Use the last 5 closed trades from /workspace/desk/journal (PAPER counts). No desk or no trades

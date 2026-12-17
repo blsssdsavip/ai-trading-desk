@@ -5,7 +5,7 @@
    "group": "master",
    "title": "Master prompt, part 1 of 21",
    "file": "prompts/master/part-01.txt",
-   "chars": 7638,
+   "chars": 7636,
    "about": "Your answers pick everything: your exchange (Pump or fomo), beginner, trader or pro path, signals, semi-auto or auto, perps, memes or both, a preset or your own strategy, and where it messages you (its chat, Slack, Telegram or Discord). Change any of it later with 1 command.",
    "author": "savipww"
   },
@@ -50,7 +50,7 @@
    "group": "master",
    "title": "Master prompt, part 6 of 21",
    "file": "prompts/master/part-06.txt",
-   "chars": 5642,
+   "chars": 5640,
    "about": "Stack, files, links, the data model and a first smoke test.",
    "author": "savipww"
   },
@@ -176,7 +176,7 @@
    "group": "master",
    "title": "Master prompt, part 20 of 21",
    "file": "prompts/master/part-20.txt",
-   "chars": 4745,
+   "chars": 4743,
    "about": "Paper first, then your mode: acceptance tests and what you see before going live.",
    "author": "savipww"
   },
@@ -185,7 +185,7 @@
    "group": "master",
    "title": "Master prompt, part 21 of 21",
    "file": "prompts/master/part-21.txt",
-   "chars": 4939,
+   "chars": 4937,
    "about": "Routines, the morning report, the weekly review and the commands.",
    "author": "savipww"
   },
@@ -194,7 +194,7 @@
    "group": "lessons",
    "title": "Read the perps screen",
    "file": "prompts/lessons/lesson-01-read-the-fomo-perps-screen.txt",
-   "chars": 2642,
+   "chars": 2640,
    "about": "Every screen on the perps page (fomo shown, Pump mapped), what each number means, then 4 questions.",
    "author": "savipww"
   },
@@ -203,7 +203,7 @@
    "group": "lessons",
    "title": "Leverage, margin, liquidation",
    "file": "prompts/lessons/lesson-02-leverage-margin-liquidation.txt",
-   "chars": 2449,
+   "chars": 2447,
    "about": "Size vs margin, where liquidation sits at today's price, why the page max is not a target.",
    "author": "savipww"
   },
@@ -212,7 +212,7 @@
    "group": "lessons",
    "title": "Stop first, size second (and the TP/SL trap)",
    "file": "prompts/lessons/lesson-03-stop-first-size-second-and-the-tp-sl-trap.txt",
-   "chars": 2870,
+   "chars": 2868,
    "about": "Where the stop goes, how size follows it, and the TP/SL fields that are % of margin, not price.",
    "author": "savipww"
   },
@@ -221,7 +221,7 @@
    "group": "lessons",
    "title": "Funding, fees, slippage",
    "file": "prompts/lessons/lesson-04-funding-fees-slippage.txt",
-   "chars": 2049,
+   "chars": 2047,
    "about": "Hourly funding, fees on the full size, slippage, on today's numbers.",
    "author": "savipww"
   },
@@ -230,7 +230,7 @@
    "group": "lessons",
    "title": "How the agents decide (live)",
    "file": "prompts/lessons/lesson-05-how-the-agents-decide-live.txt",
-   "chars": 1652,
+   "chars": 1650,
    "about": "What each agent would do on BTC right now, and why.",
    "author": "savipww"
   },
@@ -239,7 +239,7 @@
    "group": "lessons",
    "title": "A memecoin page and its safety checks",
    "file": "prompts/lessons/lesson-06-a-memecoin-page-and-its-safety-checks.txt",
-   "chars": 1434,
+   "chars": 1432,
    "about": "A memecoin page on Pump or fomo and the safety checks, on a coin from today.",
    "author": "savipww"
   },
@@ -248,7 +248,7 @@
    "group": "lessons",
    "title": "Read your report, change a rule safely",
    "file": "prompts/lessons/lesson-07-read-your-report-change-a-rule-safely.txt",
-   "chars": 1337,
+   "chars": 1335,
    "about": "The morning report line by line, and how to change a rule without loosening risk.",
    "author": "savipww"
   },
@@ -257,7 +257,7 @@
    "group": "lessons",
    "title": "Your first trade by hand (signals mode)",
    "file": "prompts/lessons/lesson-08-your-first-trade-by-hand-signals-mode.txt",
-   "chars": 1598,
+   "chars": 1596,
    "about": "For signals mode: it talks you through 1 minimum-size trade, you click.",
    "author": "savipww"
   },
@@ -266,7 +266,7 @@
    "group": "lessons",
    "title": "Grade your own trades (journal)",
    "file": "prompts/lessons/lesson-09-grade-your-own-trades-journal.txt",
-   "chars": 1264,
+   "chars": 1262,
    "about": "Read the trade journal and grade your own trades, A to D.",
    "author": "savipww"
   },
@@ -275,7 +275,7 @@
    "group": "daily",
    "title": "Morning check",
    "file": "prompts/daily/morning-check.txt",
-   "chars": 931,
+   "chars": 929,
    "about": "The night in 10 lines, red trades first.",
    "author": "savipww"
   },
@@ -284,7 +284,7 @@
    "group": "daily",
    "title": "Stop, flat or kill",
    "file": "prompts/daily/stop-flat-or-kill.txt",
-   "chars": 881,
+   "chars": 879,
    "about": "stop = no new trades, flat = close everything, kill = flat and switch it all off.",
    "author": "savipww"
   },
@@ -293,7 +293,7 @@
    "group": "daily",
    "title": "Night review (why did it lose)",
    "file": "prompts/daily/night-review-why-did-it-lose.txt",
-   "chars": 1100,
+   "chars": 1098,
    "about": "Every loss gets a rule that would have blocked it, tested before it's added.",
    "author": "savipww"
   },
@@ -302,7 +302,7 @@
    "group": "daily",
    "title": "Switch strategy",
    "file": "prompts/daily/switch-strategy.txt",
-   "chars": 587,
+   "chars": 585,
    "about": "The new strategy runs next to the old one for 3 days before it takes over.",
    "author": "savipww"
   },
@@ -311,7 +311,7 @@
    "group": "daily",
    "title": "Go live or step back",
    "file": "prompts/daily/go-live-or-step-back.txt",
-   "chars": 748,
+   "chars": 746,
    "about": "Step back with 1 word. Going live needs the tests and your word.",
    "author": "savipww"
   },
@@ -320,7 +320,7 @@
    "group": "daily",
    "title": "Weekly tune",
    "file": "prompts/daily/weekly-tune.txt",
-   "chars": 693,
+   "chars": 691,
    "about": "At most 3 changes a week, each with its numbers, you approve each.",
    "author": "savipww"
   },
@@ -329,7 +329,7 @@
    "group": "modules",
    "title": "Menu",
    "file": "prompts/modules/menu.txt",
-   "chars": 3070,
+   "chars": 3068,
    "about": "Paste this first. It lists the shelves and installs nothing until you pick.",
    "author": "savipww"
   },
@@ -338,7 +338,7 @@
    "group": "modules",
    "title": "Memecoin tracking (only with memes on)",
    "file": "prompts/modules/module-1-memecoin-tracking.txt",
-   "chars": 1800,
+   "chars": 1798,
    "about": "New pools, wallets and smart money for the meme agent.",
    "author": "savipww"
   },
@@ -347,7 +347,7 @@
    "group": "modules",
    "title": "Token safety (only with memes on)",
    "file": "prompts/modules/module-2-token-safety.txt",
-   "chars": 1416,
+   "chars": 1414,
    "about": "Extra rug checks on every coin before a buy.",
    "author": "savipww"
   },
@@ -356,7 +356,7 @@
    "group": "modules",
    "title": "Backtest and tear sheet",
    "file": "prompts/modules/module-3-backtest-and-tear-sheet.txt",
-   "chars": 2118,
+   "chars": 2116,
    "about": "Backtests and a tear sheet of your own journal.",
    "author": "savipww"
   },
@@ -365,7 +365,7 @@
    "group": "modules",
    "title": "Analyst agents (need an llm key of mine and any data key its readme names, each",
    "file": "prompts/modules/module-4-analyst-agents.txt",
-   "chars": 2187,
+   "chars": 2185,
    "about": "LLM analyst teams that write a verdict next to the desk's own numbers.",
    "author": "savipww"
   },
@@ -374,7 +374,7 @@
    "group": "modules",
    "title": "Perps data",
    "file": "prompts/modules/module-5-perps-data.txt",
-   "chars": 1671,
+   "chars": 1669,
    "about": "Funding, open interest and liquidations from the big venues.",
    "author": "savipww"
   },
@@ -383,7 +383,7 @@
    "group": "modules",
    "title": "News and sentiment",
    "file": "prompts/modules/module-6-news-and-sentiment.txt",
-   "chars": 1299,
+   "chars": 1297,
    "about": "Cleaner headlines, real publish times, a mood number.",
    "author": "savipww"
   },
@@ -392,7 +392,7 @@
    "group": "modules",
    "title": "Alerts and channels (if q6 wasn't enough)",
    "file": "prompts/modules/module-7-alerts-and-channels.txt",
-   "chars": 1552,
+   "chars": 1550,
    "about": "Alerts on any channel you use.",
    "author": "savipww"
   }

@@ -31,7 +31,7 @@ desk/
   setup.sh requirements.txt
 
 links.py (the only place exchange links are built; the page URLs below are fomo's, on Pump use Pump's):
-  SIGNUP_URL = {"pump": "https://pump.fun/join/savipww", "fomo": "https://fomo.family/r/savipww"}[settings.venue]
+  SIGNUP_URL = {"pump": "https://aidesk.trade/go/pump", "fomo": "https://aidesk.trade/go/fomo"}[settings.venue]
   def perp_url(symbol): return f"https://fomo.family/perps/{symbol}"
   def coin_url(mint): return f"https://fomo.family/tokens/solana/{mint}"
   def profile_url(handle): return f"https://fomo.family/profile/{handle.lstrip('@')}"

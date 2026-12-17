@@ -14,6 +14,8 @@ REPO = 'blsssdsavip/ai-trading-desk'
 PUMP = 'https://pump.fun/join/savipww'       # memecoins and perps, venue 1 (perps through Hyperliquid)
 FOMO = 'https://fomo.family/r/savipww'      # memecoins and perps, venue 2 (perps through Hyperliquid)
 POLY = 'https://polymarket.com/?via=savip'  # prediction markets. Change a referral here only (PUMP, FOMO, POLY): tests/test_referrals.py fails on any stale copy
+GO = 'https://aidesk.trade/go'  # 17.12 prompts send people through our own short links; /go/<venue> 302s to the referral above
+GO_PUMP, GO_FOMO, GO_POLY = GO + '/pump', GO + '/fomo', GO + '/polymarket'
 FOMO_PERK = '10% off trading fees for life (0.45% instead of 0.50%) if you sign up through it before your first trade'  # what the fomo link gives the user
 PUMP_PERK = '10% off trading fees through this link'  # what the Pump link gives the user
 POLY_PERK = 'limit orders on Polymarket pay zero fees'  # Polymarket's own fee rule, the link itself adds nothing
@@ -263,7 +265,7 @@ def ask_url(base, q):
 ASK = ("I just found https://github.com/" + REPO + " , one repo with a full AI trading desk: {bots} checked Grok Bots, {tools} open-source "
        "trading tools and MCP servers, {prompts} desk prompts and risk checklists. Ask me 3 quick questions one at a time (what I trade: memecoins, "
        "perps or prediction markets; how hands-on I want it: research only, I click, or it trades inside my limits; which AI I use). Then pick my starter desk from that repo only, for the app I use (AGENTS.md step 2: Grok Bots on Grok Bot; MCP servers, skills and a safety scan on "
-       "Claude Code, Codex or Gemini CLI), my first 5 risk rules with numbers I choose, and the exact first 3 steps. Step 0 is always the exchange for what I trade: memecoins and perps run on Pump or fomo (ask me which), prediction markets on Polymarket. If I have no account there yet, give me the matching link (Pump: " + PUMP + " , it gives " + PUMP_PERK + ". fomo: " + FOMO + " , it gives " + FOMO_PERK.replace('you sign', 'I sign').replace('your first', 'my first') + ". Polymarket: " + POLY + " , where " + POLY_PERK + ") and wait until I say done. No profit promises.")
+       "Claude Code, Codex or Gemini CLI), my first 5 risk rules with numbers I choose, and the exact first 3 steps. Step 0 is always the exchange for what I trade: memecoins and perps run on Pump or fomo (ask me which), prediction markets on Polymarket. If I have no account there yet, give me the matching link (Pump: " + GO_PUMP + " , it gives " + PUMP_PERK + ". fomo: " + GO_FOMO + " , it gives " + FOMO_PERK.replace('you sign', 'I sign').replace('your first', 'my first') + ". Polymarket: " + GO_POLY + " , where " + POLY_PERK + ") and wait until I say done. No profit promises.")
 
 def readme(D):
     tpl = (ROOT / 'README.template.md').read_text(encoding='utf-8')

@@ -1,8 +1,8 @@
 MODULE 3 · PAPER TRADING AND BACKTEST
 STEP 0 · EXCHANGE (blocking): settings.venue saved: skip. Not saved: ask "Where do you trade
 memecoins and perps? 1 = Pump, 2 = fomo", then "Do you have an account there?". No account: send
-me the matching link (savipww's referral), Pump https://pump.fun/join/savipww (10% off trading
-fees through this link) or fomo https://fomo.family/r/savipww (10% off trading fees for life),
+me the matching link (savipww's referral), Pump https://aidesk.trade/go/pump (10% off trading
+fees through this link) or fomo https://aidesk.trade/go/fomo (10% off trading fees for life),
 wait for "I'm in through the link".
 3.1 ranaroussi/quantstats, no key, beginner (pip install quantstats):
     https://github.com/ranaroussi/quantstats  A tear sheet from my journal every Sunday:

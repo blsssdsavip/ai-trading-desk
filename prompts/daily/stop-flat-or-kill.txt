@@ -8,6 +8,6 @@ kill: flat, then kill.flag and level L0; pause every routine of this desk if you
   tell me which ones to switch off. Proof: the routines list, "Open" empty.
 A close fails twice: tell me "Close {market} by hand now" with its exchange link.
 Back on: "resume", only when I type it. Then 1 line on what restarts.
-No desk: say so, send https://pump.fun/join/savipww (Pump) or https://fomo.family/r/savipww (fomo),
+No desk: say so, send https://aidesk.trade/go/pump (Pump) or https://aidesk.trade/go/fomo (fomo),
 whichever I use, if I have no account there, stop.
 My word:

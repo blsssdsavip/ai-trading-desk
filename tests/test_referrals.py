@@ -63,3 +63,17 @@ def test_pump_is_offered_wherever_fomo_is():
              if build.FOMO in (s := p.read_text(encoding='utf-8')).replace('{{FOMO}}', build.FOMO)
              and build.PUMP not in s.replace('{{PUMP}}', build.PUMP)]
     assert alone == [], f'fomo link without the Pump link: {alone}'
+
+
+def test_prompts_link_through_our_go_links():
+    """17.12: prompts and agent instructions send people through aidesk.trade/go/<venue> (a 302 to the referral),
+    never the raw referral link, and wherever they offer fomo they offer Pump too."""
+    root = Path(build.__file__).resolve().parent.parent
+    hand = [root / 'AGENTS.md', root / 'GROKBOT.md', *(root / 'prompts').rglob('*.txt')]
+    raw = re.compile(r'fomo\.family/r/|pump\.fun/join/|polymarket\.com/[^\s]*via=')
+    direct = [str(p.relative_to(root)) for p in hand if raw.search(p.read_text(encoding='utf-8'))]
+    assert direct == [], f'raw referral link in a prompt: {direct}'
+    texts = [p.read_text(encoding='utf-8') for p in hand]
+    assert any(build.GO_FOMO in s for s in texts) and any(build.GO_POLY in s for s in texts)
+    alone = [str(p.relative_to(root)) for p, s in zip(hand, texts) if build.GO_FOMO in s and build.GO_PUMP not in s]
+    assert alone == [], f'fomo go link without the Pump one: {alone}'

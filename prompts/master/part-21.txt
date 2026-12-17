@@ -36,7 +36,7 @@ Pause the routines yourself or tell me which ones to switch off in my app.
     isn't misread)
   8 incidents (PART 19) and anything "not seen yet" that showed up and got saved
   9 3 things that need me, or "nothing needs you"
-  "New to {venue}: " + SIGNUP_URL (Pump: https://pump.fun/join/savipww, fomo: https://fomo.family/r/savipww)
+  "New to {venue}: " + SIGNUP_URL (Pump: https://aidesk.trade/go/pump, fomo: https://aidesk.trade/go/fomo)
 
 ===== WEEKLY REVIEW (a file in reports/ + a short version on my channel) =====
   per agent: trades, win rate, average R, worst streak, fees, funding, PAPER vs backtest

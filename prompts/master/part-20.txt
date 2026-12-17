@@ -37,7 +37,7 @@ S5 table (PAPER vs backtest) and you ask me in 1 line to move on, never earlier.
   answered there; then grep logs, the db, messages and screenshots for my token or webhook
   URL: empty.
 9 test_links: every exchange URL the desk printed came from links.py; every report ends with
-  "New to {venue}: " + SIGNUP_URL (Pump: https://pump.fun/join/savipww, fomo: https://fomo.family/r/savipww).
+  "New to {venue}: " + SIGNUP_URL (Pump: https://aidesk.trade/go/pump, fomo: https://aidesk.trade/go/fomo).
 10 LIVE gate (only with my "ok", only at mode semi or auto, after 1 to 9, 11 and 12): its own
   plan, outside the sizer: 1 position of [16] USDC on BTC at R20's leverage in small mode (2x
   with $10 of Perps cash, 4x with $5), else lev 1 to 3, SL [1.5]% away, expected "Potential
