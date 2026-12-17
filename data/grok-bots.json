@@ -2057,19 +2057,6 @@
    "checked": "2026-12-15"
   },
   {
-   "id": "vix-watch",
-   "name": "VIX WATCH",
-   "author": "Joe Maag",
-   "author_x": null,
-   "url": "https://x.ai/bot/ELNQ32lZZIUcQlzu6rK_0",
-   "kind": "signals",
-   "mode": "research",
-   "description": "Tracks the daily VIX close from MarketWatch against Yahoo Finance, logs verified closes to vix_log, and posts BUY SIGNAL, SELL SIGNAL, or NO SIGNAL alerts on weekdays. Alert-only, never invents numbers or places trades.",
-   "shape": "wedge",
-   "color": "#009957",
-   "checked": "2026-12-15"
-  },
-  {
    "id": "investor",
    "name": "Investor",
    "author": "S.O. Washington",
@@ -2405,19 +2392,6 @@
    "description": "Builds and runs a Robinhood-MCP trading engine with simulation-first risk controls. For traders who want an assistant that scaffolds safely before any live orders.",
    "shape": "shield",
    "color": "#009957",
-   "checked": "2026-12-15"
-  },
-  {
-   "id": "stock-lilo-strategy",
-   "name": "Stock Lilo Strategy",
-   "author": "Sam E",
-   "author_x": "SamE1311025",
-   "url": "https://x.ai/bot/E3h1YsfGofjdYbHLPXjY1",
-   "kind": "signals",
-   "mode": "research",
-   "description": "Builds a layer-in, layer-out price ladder for the stocks you hold, with daily and weekly ATR levels on clean 30-day charts. It shows the math; you place every order.",
-   "shape": "blob",
-   "color": "#FFFFFF",
    "checked": "2026-12-15"
   },
   {
@@ -3807,19 +3781,6 @@
    "kind": "signals",
    "mode": "research",
    "description": "Scans top S&P 500 names for bullish daily and 30-minute MACD crossovers backed by Fibonacci retracements, keeps a watchlist of names bullish on both, and reports only real findings. It reads charts only and never places trades.",
-   "shape": "blob",
-   "color": "#FFFFFF",
-   "checked": "2026-12-15"
-  },
-  {
-   "id": "stock-trade-ceo",
-   "name": "Stock Trade CEO",
-   "author": "Jerry S",
-   "author_x": "JerrySGE",
-   "url": "https://x.ai/bot/4w7wMCk0e_ZPRrFZc_cpm",
-   "kind": "perps",
-   "mode": "auto",
-   "description": "Runs a live Robinhood options desk: buys long calls on names from a trading list at fresh 1-min MACD crosses, with a 15% profit sell, a 12% stop, and an alert on every buy and sell.",
    "shape": "blob",
    "color": "#FFFFFF",
    "checked": "2026-12-15"

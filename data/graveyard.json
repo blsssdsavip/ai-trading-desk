@@ -122,6 +122,36 @@
    "checked": "2026-12-15"
   },
   {
+   "repo": "Grok Bot: VIX WATCH",
+   "url": "https://x.ai/bot/ELNQ32lZZIUcQlzu6rK_0",
+   "kind": "dead",
+   "why": "Removed on x.ai: the bot link returns 404 on 2026-12-16.",
+   "stars": null,
+   "pushed": null,
+   "archived": null,
+   "checked": "2026-12-16"
+  },
+  {
+   "repo": "Grok Bot: Stock Trade CEO",
+   "url": "https://x.ai/bot/4w7wMCk0e_ZPRrFZc_cpm",
+   "kind": "dead",
+   "why": "Removed on x.ai: the bot link returns 404 on 2026-12-16.",
+   "stars": null,
+   "pushed": null,
+   "archived": null,
+   "checked": "2026-12-16"
+  },
+  {
+   "repo": "Grok Bot: Stock Lilo Strategy",
+   "url": "https://x.ai/bot/E3h1YsfGofjdYbHLPXjY1",
+   "kind": "dead",
+   "why": "Removed on x.ai: the bot link returns 404 on 2026-12-17.",
+   "stars": null,
+   "pushed": null,
+   "archived": null,
+   "checked": "2026-12-17"
+  },
+  {
    "repo": "OpenBB-finance/OpenBB",
    "url": "https://github.com/OpenBB-finance/OpenBB",
    "kind": "flag",

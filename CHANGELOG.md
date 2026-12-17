@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-17
+
+- 368 Grok Bots: Stock Trade CEO, VIX WATCH and Stock Lilo Strategy were removed on x.ai (their links return 404) and moved to the graveyard.
+
+## 2026-12-16
+
+- Polymarket link updated to polymarket.com/?via=savip.
+
 ## 2026-12-15
 
 - Fresh check of everything on 2026-12-15: every repo with the GitHub API (stars, last push, archived), every Grok Bot link, every external link.
