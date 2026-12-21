@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-21
+
+- Fresh check of everything on 2026-12-21: every repo with the GitHub API (stars, last push, archived), every Grok Bot link, every external link.
+- 335 open-source tools, 52 of them new. Official tools from Coinbase, Jupiter, CCXT, Binance, Alpaca, Phantom, Birdeye, Glassnode, Dune, QuantConnect, Longbridge and the Solana Foundation. Free charting apps: Wickline, DegenView, OpenBar, Talyx Terminal. New agents: Superior Trading Terminal, Printer, Blave Agent, Grok Bot Trader, WhatIfIBought and more. Plus OpenBB, EdgarTools, Wealthfolio, FinGPT, OpenAlgo, ThetaGang and others.
+- 375 Grok Bots, 10 of them new: Research Desk, Crypto Research Digest (DYOR), Slip Logger, Laggy8, Chief, Tesla Covered Calls, Micro Cap Catalyst, Investing Agent, SPCX Watch and Gavin Baker.
+- Removed at the source and moved to the graveyard: the Grok Bots Livermore, PTJ Playbook and Charlie Munger (their x.ai links return 404) and phantom/blocklist (gone from GitHub).
+- PumpGrok is now called PumpDesk, its link is updated.
+- Graveyard: 32 entries, numbers refreshed.
+
 ## 2026-12-17
 
 - Fresh check of everything on 2026-12-17: every repo with the GitHub API (stars, last push, archived), every Grok Bot link, every external link.

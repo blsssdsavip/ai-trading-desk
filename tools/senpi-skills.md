@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [Senpi-ai/senpi-skills](https://github.com/Senpi-ai/senpi-skills) |
-| Stars | 153 (on 2026-12-17) |
-| Last code push | 2026-12-17 |
+| Stars | 153 (on 2026-12-21) |
+| Last code push | 2026-12-21 |
 | License | MIT |
 | Built with | Python |
 

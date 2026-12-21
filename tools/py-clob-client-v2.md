@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Polymarket/py-clob-client-v2](https://github.com/Polymarket/py-clob-client-v2) |
-| Stars | 169 (on 2026-12-17) |
+| Stars | 169 (on 2026-12-21) |
 | Last code push | 2026-12-14 |
 | License | MIT |
 | Built with | Python |

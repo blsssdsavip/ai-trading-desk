@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [c9s/bbgo](https://github.com/c9s/bbgo) |
-| Stars | 1,686 (on 2026-12-17) |
-| Last code push | 2026-12-16 |
+| Stars | 1,687 (on 2026-12-21) |
+| Last code push | 2026-12-21 |
 | License | AGPL-3.0 |
 | Built with | Go |
 

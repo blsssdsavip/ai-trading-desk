@@ -10,7 +10,7 @@
 |---|---|
 | Made by | [Yossi Azulay](https://x.com/josephstayhappy) |
 | Category | [News and sentiment](../news.md) |
-| Link checked | 2026-12-17 |
+| Link checked | 2026-12-21 |
 
 [![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/pzk84AM0AC6Aq4PaoQ1up) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/fed-decoder)
 

@@ -1,20 +1,20 @@
-<img src="../../assets/faces/ptj-playbook.svg" width="72" height="72" alt="">
+<img src="../../assets/faces/chief.svg" width="72" height="72" alt="">
 
-# PTJ Playbook
+# Chief
 
-<img src="../../assets/icons/mode-practice.svg" width="10" height="10" alt=""> **Practice account**: Trades a practice balance on live prices.
+<img src="../../assets/icons/mode-research.svg" width="10" height="10" alt=""> **Research only**: Reads and reports. Never places a trade.
 
-> Runs Paul Tudor Jones's trading process on a paper book: Macro finds the imbalance, Tape waits for price confirmation, Risk can veto, Journal keeps score. You approve every trade. Not investment advice.
+> Options second brain for cash-session premium sellers. Runs juice scans, hard outs before economic prints, keep-per-day math, and Plan A/B/C calls. Trader hits the broker, this bot never places trades.
 
 | | |
 |---|---|
-| Made by | Carm1ne 1 |
-| Category | [Full desks](../desk.md) |
-| Link checked | 2026-12-17 |
+| Made by | Eric McFarland |
+| Category | [Chart setups](../signals.md) |
+| Link checked | 2026-12-21 |
 
-[![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/wEnNQIjLgh0PzSB8Od8ym) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/ptj-playbook)
+[![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/nHYn9Fkzgb4kdVxjffvlc) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/chief)
 
-[Open on grokbots.trade](https://grokbots.trade/bot/ptj-playbook): the same bot with its face, its trading mode and similar bots.
+[Open on grokbots.trade](https://grokbots.trade/bot/chief): the same bot with its face, its trading mode and similar bots.
 
 Bots on x.ai are made by their authors, not by us. Read what it asks for before you connect an account.
 

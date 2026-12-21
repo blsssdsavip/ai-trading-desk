@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [aaronjmars/web3-research-mcp](https://github.com/aaronjmars/web3-research-mcp) |
-| Stars | 174 (on 2026-12-17) |
+| Stars | 174 (on 2026-12-21) |
 | Last code push | 2026-12-03 |
 | License | MIT |
 | Built with | TypeScript |

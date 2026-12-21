@@ -1,25 +1,25 @@
-# blocklist
+# Wealthfolio
 
-<img src="../assets/icons/safety.svg" width="24" height="24" align="top" alt=""> **Safety** · Beginner level
+<img src="../assets/icons/data.svg" width="24" height="24" align="top" alt=""> **Data, models and journals** · Beginner level
 
-> Phantom wallet's open blocklist of malicious domains.
+> Private portfolio tracker for investments and net worth on desktop, phone or your own server.
 
-**Why it is here:** Solana-side scam list from the main Solana wallet. No license file.
+**Why it is here:** Your holdings stay on your device instead of on somebody's website.
 
 | | |
 |---|---|
-| Repo | [phantom/blocklist](https://github.com/phantom/blocklist) |
-| Stars | 100 (on 2026-12-17) |
-| Last code push | 2026-11-28 |
-| License | no license file (look, do not copy) |
-| Built with | JavaScript |
+| Repo | [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) |
+| Stars | 10,045 (on 2026-12-21) |
+| Last code push | 2026-12-21 |
+| License | AGPL-3.0 |
+| Built with | Desktop app |
 
 ## Before you plug it in
 
 - Read the README and the install script before running anything.
 - Give it a read-only or trade-only API key. Never a withdrawal key, never a seed phrase.
 - Start with the smallest size it allows and the [risk rules](../checklists/risk-rules.md) next to you.
-- **Found via:** a scan of the project's GitHub organization
+- **Found via:** Research of 2026-12-21
 
 ---
 

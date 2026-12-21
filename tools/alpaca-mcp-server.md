@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) |
-| Stars | 1,184 (on 2026-12-17) |
+| Stars | 1,209 (on 2026-12-21) |
 | Last code push | 2026-11-24 |
 | License | MIT |
 | Built with | Python |

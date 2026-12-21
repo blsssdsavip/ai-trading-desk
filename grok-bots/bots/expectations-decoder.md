@@ -12,7 +12,7 @@ Maps what the market already appears to price for an event using sourced option-
 |---|---|
 | Made by | Turac |
 | Category | [News and sentiment](../news.md) |
-| Link checked | 2026-12-17 |
+| Link checked | 2026-12-21 |
 
 [![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/F1S-OSFwNfep5RBDgzvqM) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/expectations-decoder)
 

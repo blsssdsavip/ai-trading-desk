@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [pipelab-org/pipelock](https://github.com/pipelab-org/pipelock) |
-| Stars | 1,059 (on 2026-12-17) |
-| Last code push | 2026-12-17 |
+| Stars | 1,066 (on 2026-12-21) |
+| Last code push | 2026-12-21 |
 | License | Apache-2.0 |
 | Built with | Go |
 

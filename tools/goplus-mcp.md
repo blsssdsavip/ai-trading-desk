@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [GoPlusSecurity/goplus-mcp](https://github.com/GoPlusSecurity/goplus-mcp) |
-| Stars | 7 (on 2026-12-17) |
+| Stars | 7 (on 2026-12-21) |
 | Last code push | 2025-05-29 |
 | License | Apache-2.0 |
 | Built with | TypeScript |

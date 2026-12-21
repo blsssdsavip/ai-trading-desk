@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [AnalyticAce/binance-mcp-server](https://github.com/AnalyticAce/binance-mcp-server) |
-| Stars | 53 (on 2026-12-17) |
+| Stars | 53 (on 2026-12-21) |
 | Last code push | 2026-12-04 |
 | License | MIT |
 | Built with | Python |

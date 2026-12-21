@@ -1,20 +1,20 @@
-<img src="../../assets/faces/livermore.svg" width="72" height="72" alt="">
+<img src="../../assets/faces/laggy8.svg" width="72" height="72" alt="">
 
-# Livermore
+# Laggy8
 
-<img src="../../assets/icons/mode-research.svg" width="10" height="10" alt=""> **Research only**: Reads and reports. Never places a trade.
+<img src="../../assets/icons/mode-approve.svg" width="10" height="10" alt=""> **You approve**: Proposes trades. You place or approve each one.
 
-> Livermore plans trades in any style: day, swing, breakout, options, crypto, or long-term investing. Pick a style and set your own rules, and it scans, builds the plan, and sizes the position to match. Connect your own Robinhood and it places orders only with your OK, one at a time. Education, not advice.
+> Laggy8 ranks the Mag 8 on 3/6/12-month returns every month and proposes the laggard for one capped IBKR sleeve. It skims 20% of profit when it switches and freezes to SPY at a -35% drawdown. It never places a trade without your yes.
 
 | | |
 |---|---|
-| Made by | Screaming Chicken |
+| Made by | Sachiv Mehta |
 | Category | [Chart setups](../signals.md) |
-| Link checked | 2026-12-17 |
+| Link checked | 2026-12-21 |
 
-[![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/CB02Bgg8ZEI1fT9H2GJtM) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/livermore)
+[![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/DJxhVgQKuBjt5Ty0Q4DaY) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/laggy8)
 
-[Open on grokbots.trade](https://grokbots.trade/bot/livermore): the same bot with its face, its trading mode and similar bots.
+[Open on grokbots.trade](https://grokbots.trade/bot/laggy8): the same bot with its face, its trading mode and similar bots.
 
 Bots on x.ai are made by their authors, not by us. Read what it asks for before you connect an account.
 

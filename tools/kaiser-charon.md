@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [kaiserern/Kaiser.charon](https://github.com/kaiserern/Kaiser.charon) |
-| Stars | 82 (on 2026-12-17) |
+| Stars | 83 (on 2026-12-21) |
 | Last code push | 2026-10-25 |
 | License | no license file (look, do not copy) |
 | Built with | JavaScript |

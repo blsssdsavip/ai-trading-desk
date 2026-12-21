@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) |
-| Stars | 23,059 (on 2026-12-17) |
-| Last code push | 2026-12-16 |
+| Stars | 23,127 (on 2026-12-21) |
+| Last code push | 2026-12-21 |
 | License | Apache-2.0 |
 | Built with | C# + Python |
 

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [coingecko/skills](https://github.com/coingecko/skills) |
-| Stars | 40 (on 2026-12-17) |
+| Stars | 40 (on 2026-12-21) |
 | Last code push | 2026-11-04 |
 | License | MIT |
 | Built with | Markdown |

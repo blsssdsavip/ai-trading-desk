@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [coinpaprika/coinpaprika-mcp](https://github.com/coinpaprika/coinpaprika-mcp) |
-| Stars | 30 (on 2026-12-17) |
+| Stars | 30 (on 2026-12-21) |
 | Last code push | 2026-12-13 |
 | License | MIT |
 | Built with | JavaScript |

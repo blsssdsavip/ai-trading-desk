@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [debridge-finance/debridge-mcp](https://github.com/debridge-finance/debridge-mcp) |
-| Stars | 31 (on 2026-12-17) |
+| Stars | 31 (on 2026-12-21) |
 | Last code push | 2026-10-14 |
 | License | MIT |
 | Built with | TypeScript |

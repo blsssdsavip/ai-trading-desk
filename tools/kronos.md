@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) |
-| Stars | 49,945 (on 2026-12-17) |
+| Stars | 50,467 (on 2026-12-21) |
 | Last code push | 2026-04-13 |
 | License | MIT |
 | Built with | Python |

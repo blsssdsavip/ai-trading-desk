@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [Uniswap/uniswap-ai](https://github.com/Uniswap/uniswap-ai) |
-| Stars | 239 (on 2026-12-17) |
-| Last code push | 2026-12-17 |
+| Stars | 240 (on 2026-12-21) |
+| Last code push | 2026-12-18 |
 | License | MIT |
 | Built with | JavaScript |
 

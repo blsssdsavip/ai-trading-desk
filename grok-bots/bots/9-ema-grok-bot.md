@@ -10,7 +10,7 @@
 |---|---|
 | Made by | Right Wing Inkorporated |
 | Category | [Chart setups](../signals.md) |
-| Link checked | 2026-12-17 |
+| Link checked | 2026-12-21 |
 
 [![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/QgvPQkHy3RwHJ7pPcKdPG) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/9-ema-grok-bot)
 

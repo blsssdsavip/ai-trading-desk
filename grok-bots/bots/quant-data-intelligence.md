@@ -10,7 +10,7 @@
 |---|---|
 | Made by | [Brad Phillips](https://x.com/gralzy) |
 | Category | [Full desks](../desk.md) |
-| Link checked | 2026-12-17 |
+| Link checked | 2026-12-21 |
 
 [![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/fEF9I_a2fC9LJBwP1zsTt) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/quant-data-intelligence)
 

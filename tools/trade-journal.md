@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [LuxAlgo/trade-journal](https://github.com/LuxAlgo/trade-journal) |
-| Stars | 694 (on 2026-12-17) |
+| Stars | 708 (on 2026-12-21) |
 | Last code push | 2026-11-30 |
 | License | MIT |
 | Built with | TypeScript |

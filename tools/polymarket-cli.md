@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Polymarket/polymarket-cli](https://github.com/Polymarket/polymarket-cli) |
-| Stars | 2,926 (on 2026-12-17) |
+| Stars | 2,928 (on 2026-12-21) |
 | Last code push | 2026-05-26 |
 | License | no license file (look, do not copy) |
 | Built with | Rust |

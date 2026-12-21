@@ -10,14 +10,14 @@ Climb one step at a time. Each level has a gate: do not move up until you pass i
 
 ## Level 1 · Beginner: watch and learn (week 1)
 
-- Add 3 to 5 <img src="../assets/icons/mode-research.svg" width="10" height="10" alt=""> research Grok Bots (260 to pick from): a news bot, a memecoin report, a risk coach. [Grok Bots](../grok-bots/README.md)
+- Add 3 to 5 <img src="../assets/icons/mode-research.svg" width="10" height="10" alt=""> research Grok Bots (266 to pick from): a news bot, a memecoin report, a risk coach. [Grok Bots](../grok-bots/README.md)
 - Paste the [lessons](../prompts/README.md#lessons) one by one. They teach on the real exchange screen and quiz you.
 - Skills and servers that only read: [last30days-skill](../tools/last30days-skill.md), [financial-services](../tools/financial-services.md), [FinceptTerminal](../tools/finceptterminal.md), [SkillSpector](../tools/skillspector.md), [yfinance](../tools/yfinance.md), [day-trader-skill](../tools/day-trader-skill.md).
 - **Gate:** 2 weeks of journal entries where you wrote down the trade you would have taken, and the result.
 
 ## Level 2 · Trader: you approve every order (weeks 2 to 6)
 
-- <img src="../assets/icons/mode-approve.svg" width="10" height="10" alt=""> bots that propose and wait for your click (34 of them).
+- <img src="../assets/icons/mode-approve.svg" width="10" height="10" alt=""> bots that propose and wait for your click (37 of them).
 - Run the [master prompt](../prompts/master/ALL.txt) in signals or semi-auto mode.
 - Agent desks and MCP servers: [TradingAgents](../tools/tradingagents.md), [freqtrade](../tools/freqtrade.md), [RD-Agent](../tools/rd-agent.md), [nofx](../tools/nofx.md), [jesse](../tools/jesse.md), [FinRobot](../tools/finrobot.md).
 - **Gate:** 30+ trades logged, you know your win rate and your average loss, and the [before you go live](../checklists/before-you-go-live.md) list is all ticked.

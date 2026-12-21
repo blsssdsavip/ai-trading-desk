@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [alchemyplatform/skills](https://github.com/alchemyplatform/skills) |
-| Stars | 58 (on 2026-12-17) |
+| Stars | 57 (on 2026-12-21) |
 | Last code push | 2026-11-18 |
 | License | MIT |
 | Built with | Python |

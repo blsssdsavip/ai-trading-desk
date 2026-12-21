@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [anthropics/financial-services](https://github.com/anthropics/financial-services) |
-| Stars | 41,933 (on 2026-12-17) |
+| Stars | 42,135 (on 2026-12-21) |
 | Last code push | 2026-11-30 |
 | License | Apache-2.0 |
 | Built with | Python |

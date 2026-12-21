@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [enarjord/passivbot](https://github.com/enarjord/passivbot) |
-| Stars | 2,213 (on 2026-12-17) |
-| Last code push | 2026-12-17 |
+| Stars | 2,215 (on 2026-12-21) |
+| Last code push | 2026-12-21 |
 | License | Unlicense |
 | Built with | Python |
 

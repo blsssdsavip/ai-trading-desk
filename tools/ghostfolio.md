@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) |
-| Stars | 9,872 (on 2026-12-17) |
-| Last code push | 2026-12-17 |
+| Stars | 9,888 (on 2026-12-21) |
+| Last code push | 2026-12-21 |
 | License | AGPL-3.0 |
 | Built with | TypeScript |
 

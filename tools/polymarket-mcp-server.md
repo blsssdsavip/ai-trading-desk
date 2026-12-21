@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [caiovicentino/polymarket-mcp-server](https://github.com/caiovicentino/polymarket-mcp-server) |
-| Stars | 782 (on 2026-12-17) |
+| Stars | 784 (on 2026-12-21) |
 | Last code push | 2026-11-25 |
 | License | MIT |
 | Built with | Python |

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [virattt/dexter](https://github.com/virattt/dexter) |
-| Stars | 28,086 (on 2026-12-17) |
+| Stars | 28,099 (on 2026-12-21) |
 | Last code push | 2026-09-23 |
 | License | no license file (look, do not copy) |
 | Built with | TypeScript |

@@ -1,16 +1,16 @@
-# PumpGrok
+# PumpDesk
 
 <img src="../assets/icons/agents.svg" width="24" height="24" align="top" alt=""> **AI agent desks** · Beginner level
 
 > Ten-seat Solana memecoin desk for Grok Bot, Claude Code and Cursor: agent instructions, 35 skills and a CLI that never signs or sends.
 
-**Why it is here:** Read-only by design, with a risk veto and human approval per ticket, so a beginner can run a memecoin desk on paper first.
+**Why it is here:** Paper only in this release, with a risk veto and human approval per ticket, so a beginner can run a memecoin desk on paper first.
 
 | | |
 |---|---|
-| Repo | [swcstudiospace/PumpGrok](https://github.com/swcstudiospace/PumpGrok) |
-| Stars | 150 (on 2026-12-17) |
-| Last code push | 2026-12-13 |
+| Repo | [swcstudiospace/PumpDesk](https://github.com/swcstudiospace/PumpDesk) |
+| Stars | 287 (on 2026-12-21) |
+| Last code push | 2026-12-21 |
 | License | AGPL-3.0 |
 | Built with | Python |
 

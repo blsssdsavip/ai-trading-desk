@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) |
-| Stars | 126,549 (on 2026-12-17) |
+| Stars | 126,969 (on 2026-12-21) |
 | Last code push | 2026-12-15 |
 | License | Apache-2.0 |
 | Built with | Python |

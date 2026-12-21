@@ -1,12 +1,12 @@
 # <img src="assets/icons/ui/graveyard.svg" width="28" height="28" align="top" alt=""> The graveyard
 
-Things you will find in other lists that we left out, and why. Checked with the GitHub API on 2026-12-17. Dead is not the same as bad: an archived repo can still be a good read. It just should not sit under your money. Red-flag repos are named but not linked, on purpose.
+Things you will find in other lists that we left out, and why. Checked with the GitHub API on 2026-12-21. Dead is not the same as bad: an archived repo can still be a good read. It just should not sit under your money. Red-flag repos are named but not linked, on purpose.
 
 | Repo | Status | Why it is out | Stars | Last push |
 |---|---|---|--:|---|
 | [Polymarket/agents](https://github.com/Polymarket/agents) | <img src="assets/icons/ui/dead.svg" width="20" height="20" align="top" alt=""> Dead | Archived by Polymarket. Last code push in November 2024. | 3.8k | 2024-11-05 |
 | [Polymarket/py-clob-client](https://github.com/Polymarket/py-clob-client) | <img src="assets/icons/ui/dead.svg" width="20" height="20" align="top" alt=""> Dead | Archived. Check Polymarket's docs for the current client before you build on it. | 1.2k | 2026-05-25 |
-| [deepentropy/tvscreener](https://github.com/deepentropy/tvscreener) | <img src="assets/icons/ui/dead.svg" width="20" height="20" align="top" alt=""> Dead | Discontinued after a legal notice from TradingView. The repo now holds only that notice. | 1 | 2026-12-02 |
+| [deepentropy/tvscreener](https://github.com/deepentropy/tvscreener) | <img src="assets/icons/ui/dead.svg" width="20" height="20" align="top" alt=""> Dead | Discontinued after a legal notice from TradingView. The repo now holds only that notice. | 7 | 2026-12-02 |
 | [Niceck/hhxg-top-hhxg-python](https://github.com/Niceck/hhxg-top-hhxg-python) | <img src="assets/icons/ui/dead.svg" width="20" height="20" align="top" alt=""> Dead | Archived; the free data it wrapped went offline on 2026-11-08 and moved behind a paid plan. | 77 | 2026-11-08 |
 | [Polymarket/rs-clob-client](https://github.com/Polymarket/rs-clob-client) | <img src="assets/icons/ui/dead.svg" width="20" height="20" align="top" alt=""> Dead | Archived | 677 | 2026-05-11 |
 | [goat-sdk/goat](https://github.com/goat-sdk/goat) | <img src="assets/icons/ui/dead.svg" width="20" height="20" align="top" alt=""> Dead | Archived, read-only snapshot | 1k | 2026-07-02 |
@@ -19,6 +19,10 @@ Things you will find in other lists that we left out, and why. Checked with the 
 | [Grok Bot: VIX WATCH](https://x.ai/bot/ELNQ32lZZIUcQlzu6rK_0) | <img src="assets/icons/ui/dead.svg" width="20" height="20" align="top" alt=""> Dead | Removed on x.ai: the bot link returns 404 on 2026-12-16. | - | - |
 | [Grok Bot: Stock Trade CEO](https://x.ai/bot/4w7wMCk0e_ZPRrFZc_cpm) | <img src="assets/icons/ui/dead.svg" width="20" height="20" align="top" alt=""> Dead | Removed on x.ai: the bot link returns 404 on 2026-12-16. | - | - |
 | [Grok Bot: Stock Lilo Strategy](https://x.ai/bot/E3h1YsfGofjdYbHLPXjY1) | <img src="assets/icons/ui/dead.svg" width="20" height="20" align="top" alt=""> Dead | Removed on x.ai: the bot link returns 404 on 2026-12-17. | - | - |
+| [phantom/blocklist](https://github.com/phantom/blocklist) | <img src="assets/icons/ui/dead.svg" width="20" height="20" align="top" alt=""> Dead | The repo is gone: GitHub returns 404. | - | - |
+| [Grok Bot: Livermore](https://x.ai/bot/CB02Bgg8ZEI1fT9H2GJtM) | <img src="assets/icons/ui/dead.svg" width="20" height="20" align="top" alt=""> Dead | Removed on x.ai: the bot link returns 404 on 2026-12-21. | - | - |
+| [Grok Bot: PTJ Playbook](https://x.ai/bot/wEnNQIjLgh0PzSB8Od8ym) | <img src="assets/icons/ui/dead.svg" width="20" height="20" align="top" alt=""> Dead | Removed on x.ai: the bot link returns 404 on 2026-12-21. | - | - |
+| [Grok Bot: Charlie Munger](https://x.ai/bot/gsMvBGnKZFIjRU4bCsLR2) | <img src="assets/icons/ui/dead.svg" width="20" height="20" align="top" alt=""> Dead | Removed on x.ai: the bot link returns 404 on 2026-12-21. | - | - |
 | `OpenBB-finance/OpenBB` | <img src="assets/icons/ui/flag.svg" width="20" height="20" align="top" alt=""> Red flag | The old URL now redirects to a different org (openbq-org). We do not link it until that is explained. | 76.3k | 2026-11-29 |
 | `mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen` | <img src="assets/icons/ui/flag.svg" width="20" height="20" align="top" alt=""> Red flag | Volume booster: fake activity to lure buyers. That is wash trading, not a tool. | 176 | 2026-12-11 |
 | `gpt-trade-bot/chatgpt-trading-agent` | <img src="assets/icons/ui/flag.svg" width="20" height="20" align="top" alt=""> Red flag | Description is a keyword list naming every AI brand at once. Classic search bait. | 26 | 2026-12-04 |

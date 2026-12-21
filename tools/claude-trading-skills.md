@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) |
-| Stars | 11,032 (on 2026-12-17) |
-| Last code push | 2026-12-17 |
+| Stars | 11,157 (on 2026-12-21) |
+| Last code push | 2026-12-21 |
 | License | MIT |
 | Built with | Python |
 

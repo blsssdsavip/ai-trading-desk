@@ -1,20 +1,20 @@
-<img src="../../assets/faces/charlie-munger.svg" width="72" height="72" alt="">
+<img src="../../assets/faces/gavin-baker.svg" width="72" height="72" alt="">
 
-# Charlie Munger
+# Gavin Baker
 
-<img src="../../assets/icons/mode-practice.svg" width="10" height="10" alt=""> **Practice account**: Trades a practice balance on live prices.
+<img src="../../assets/icons/mode-research.svg" width="10" height="10" alt=""> **Research only**: Reads and reports. Never places a trade.
 
-> Investing bot built on Charlie Munger's playbook: filters ideas, judges the moat, audits your psychology and bets big but rarely. Paper book first, not investment advice.
+> Thinks like Gavin Baker. Reads the whole AI stack, public and private, before the market wakes up. Gavin is the AI analyst that never sleeps and never guesses.
 
 | | |
 |---|---|
-| Made by | Carm1ne 1 |
-| Category | [Full desks](../desk.md) |
-| Link checked | 2026-12-17 |
+| Made by | Yarik Codila |
+| Category | [News and sentiment](../news.md) |
+| Link checked | 2026-12-21 |
 
-[![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/gsMvBGnKZFIjRU4bCsLR2) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/charlie-munger)
+[![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/0n7vJX64LKO1g8ZFKbUmQ) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/gavin-baker)
 
-[Open on grokbots.trade](https://grokbots.trade/bot/charlie-munger): the same bot with its face, its trading mode and similar bots.
+[Open on grokbots.trade](https://grokbots.trade/bot/gavin-baker): the same bot with its face, its trading mode and similar bots.
 
 Bots on x.ai are made by their authors, not by us. Read what it asks for before you connect an account.
 
