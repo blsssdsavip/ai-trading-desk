@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [ccxt/ccxt-plugins](https://github.com/ccxt/ccxt-plugins) |
-| Stars | 9 (on 2026-12-21) |
+| Stars | 10 (on 2026-12-23) |
 | Last code push | 2026-12-19 |
 | License | MIT |
 | Built with | MCP + skills |

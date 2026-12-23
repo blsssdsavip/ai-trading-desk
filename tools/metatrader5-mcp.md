@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Qoyyuum/mcp-metatrader5-server](https://github.com/Qoyyuum/mcp-metatrader5-server) |
-| Stars | 253 (on 2026-12-21) |
+| Stars | 254 (on 2026-12-23) |
 | Last code push | 2026-12-21 |
 | License | no license file (look, do not copy) |
 | Built with | Python |

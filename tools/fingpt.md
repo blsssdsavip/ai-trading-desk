@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) |
-| Stars | 21,840 (on 2026-12-21) |
+| Stars | 21,846 (on 2026-12-23) |
 | Last code push | 2026-12-15 |
 | License | MIT |
 | Built with | Python |

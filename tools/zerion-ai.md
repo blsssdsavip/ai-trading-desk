@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [zeriontech/zerion-ai](https://github.com/zeriontech/zerion-ai) |
-| Stars | 72 (on 2026-12-21) |
+| Stars | 72 (on 2026-12-23) |
 | Last code push | 2026-11-26 |
 | License | MIT |
 | Built with | JavaScript |

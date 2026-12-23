@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-23
+
+- Fresh check of everything on 2026-12-23: every repo with the GitHub API (stars, last push, archived), every Grok Bot link, every external link.
+- 335 open-source tools, all alive.
+- 374 Grok Bots: Laggy8 was removed on x.ai (its link returns 404) and moved to the graveyard.
+- Graveyard: 33 entries, numbers refreshed.
+
 ## 2026-12-21
 
 - Fresh check of everything on 2026-12-21: every repo with the GitHub API (stars, last push, archived), every Grok Bot link, every external link.

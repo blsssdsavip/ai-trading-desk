@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [Superior-Trade/trading-terminal](https://github.com/Superior-Trade/trading-terminal) |
-| Stars | 1,114 (on 2026-12-21) |
-| Last code push | 2026-12-17 |
+| Stars | 1,114 (on 2026-12-23) |
+| Last code push | 2026-12-23 |
 | License | Apache-2.0 |
 | Built with | TypeScript |
 

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [chainstacklabs/polymarket-alpha-bot](https://github.com/chainstacklabs/polymarket-alpha-bot) |
-| Stars | 189 (on 2026-12-21) |
+| Stars | 189 (on 2026-12-23) |
 | Last code push | 2026-12-11 |
 | License | Apache-2.0 |
 | Built with | Python |

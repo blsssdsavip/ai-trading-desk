@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [sinewaveai/agent-security-scanner-mcp](https://github.com/sinewaveai/agent-security-scanner-mcp) |
-| Stars | 126 (on 2026-12-21) |
+| Stars | 127 (on 2026-12-23) |
 | Last code push | 2026-10-18 |
 | License | MIT |
 | Built with | JavaScript |

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) |
-| Stars | 4,128 (on 2026-12-21) |
+| Stars | 4,154 (on 2026-12-23) |
 | Last code push | 2026-12-10 |
 | License | MIT |
 | Built with | Python |

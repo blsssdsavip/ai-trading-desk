@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [duneanalytics/cli](https://github.com/duneanalytics/cli) |
-| Stars | 11 (on 2026-12-21) |
+| Stars | 11 (on 2026-12-23) |
 | Last code push | 2026-12-16 |
 | License | MIT |
 | Built with | Go |

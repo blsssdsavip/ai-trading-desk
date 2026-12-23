@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [alpacahq/cli](https://github.com/alpacahq/cli) |
-| Stars | 225 (on 2026-12-21) |
+| Stars | 228 (on 2026-12-23) |
 | Last code push | 2026-12-03 |
 | License | Apache-2.0 |
 | Built with | CLI |

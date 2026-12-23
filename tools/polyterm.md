@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [NYTEMODEONLY/polyterm](https://github.com/NYTEMODEONLY/polyterm) |
-| Stars | 371 (on 2026-12-21) |
+| Stars | 371 (on 2026-12-23) |
 | Last code push | 2026-10-14 |
 | License | MIT |
 | Built with | Python |

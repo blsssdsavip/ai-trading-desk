@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [alpacahq/agentic](https://github.com/alpacahq/agentic) |
-| Stars | 13 (on 2026-12-21) |
+| Stars | 13 (on 2026-12-23) |
 | Last code push | 2026-12-11 |
 | License | MIT |
 | Built with | Plugins |

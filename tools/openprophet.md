@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [JakeNesler/OpenProphet](https://github.com/JakeNesler/OpenProphet) |
-| Stars | 121 (on 2026-12-21) |
+| Stars | 122 (on 2026-12-23) |
 | Last code push | 2026-12-21 |
 | License | NOASSERTION |
 | Built with | JavaScript |

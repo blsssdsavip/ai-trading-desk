@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [edtechre/pybroker](https://github.com/edtechre/pybroker) |
-| Stars | 3,749 (on 2026-12-21) |
+| Stars | 3,751 (on 2026-12-23) |
 | Last code push | 2026-12-21 |
 | License | NOASSERTION |
 | Built with | Python |

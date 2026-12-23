@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [cvxv666/fomo-robinhood-radar](https://github.com/cvxv666/fomo-robinhood-radar) |
-| Stars | 153 (on 2026-12-21) |
+| Stars | 153 (on 2026-12-23) |
 | Last code push | 2026-10-06 |
 | License | MIT |
 | Built with | Web + Telegram |

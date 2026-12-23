@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [tastytrade/tastytrade-mcp](https://github.com/tastytrade/tastytrade-mcp) |
-| Stars | 48 (on 2026-12-21) |
-| Last code push | 2026-12-21 |
+| Stars | 49 (on 2026-12-23) |
+| Last code push | 2026-12-23 |
 | License | NOASSERTION |
 | Built with | TypeScript |
 

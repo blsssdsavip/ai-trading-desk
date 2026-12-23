@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [atilaahmettaner/tradingmcp](https://github.com/atilaahmettaner/tradingmcp) |
-| Stars | 5,422 (on 2026-12-21) |
+| Stars | 5,426 (on 2026-12-23) |
 | Last code push | 2026-12-06 |
 | License | MIT |
 | Built with | Python |

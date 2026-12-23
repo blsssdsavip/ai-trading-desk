@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [yangyuan-zhen/PolyWeather](https://github.com/yangyuan-zhen/PolyWeather) |
-| Stars | 372 (on 2026-12-21) |
+| Stars | 372 (on 2026-12-23) |
 | Last code push | 2026-11-14 |
 | License | AGPL-3.0 |
 | Built with | Python |

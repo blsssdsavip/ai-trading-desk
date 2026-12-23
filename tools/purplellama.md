@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) |
-| Stars | 4,536 (on 2026-12-21) |
-| Last code push | 2026-12-08 |
+| Stars | 4,538 (on 2026-12-23) |
+| Last code push | 2026-12-23 |
 | License | NOASSERTION |
 | Built with | Python |
 

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [phantom/phantom-agent-kit](https://github.com/phantom/phantom-agent-kit) |
-| Stars | 23 (on 2026-12-21) |
+| Stars | 23 (on 2026-12-23) |
 | Last code push | 2026-12-14 |
 | License | MIT |
 | Built with | MCP + skills |

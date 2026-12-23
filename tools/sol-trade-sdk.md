@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [0xfnzero/sol-trade-sdk](https://github.com/0xfnzero/sol-trade-sdk) |
-| Stars | 371 (on 2026-12-21) |
+| Stars | 372 (on 2026-12-23) |
 | Last code push | 2026-12-21 |
 | License | MIT |
 | Built with | Rust |

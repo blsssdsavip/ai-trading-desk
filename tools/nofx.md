@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) |
-| Stars | 13,461 (on 2026-12-21) |
+| Stars | 13,474 (on 2026-12-23) |
 | Last code push | 2026-12-18 |
 | License | AGPL-3.0 |
 | Built with | Go |

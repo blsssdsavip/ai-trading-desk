@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [ml4t/backtest](https://github.com/ml4t/backtest) |
-| Stars | 58 (on 2026-12-21) |
-| Last code push | 2026-12-16 |
+| Stars | 58 (on 2026-12-23) |
+| Last code push | 2026-12-23 |
 | License | MIT |
 | Built with | Python |
 

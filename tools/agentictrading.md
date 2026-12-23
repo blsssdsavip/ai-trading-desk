@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Open-Finance-Lab/AgenticTrading](https://github.com/Open-Finance-Lab/AgenticTrading) |
-| Stars | 935 (on 2026-12-21) |
+| Stars | 935 (on 2026-12-23) |
 | Last code push | 2026-11-24 |
 | License | NOASSERTION |
 | Built with | Python |

@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [nolabs-ai/nono](https://github.com/nolabs-ai/nono) |
-| Stars | 5,501 (on 2026-12-21) |
-| Last code push | 2026-12-21 |
+| Stars | 5,559 (on 2026-12-23) |
+| Last code push | 2026-12-23 |
 | License | Apache-2.0 |
 | Built with | Rust |
 

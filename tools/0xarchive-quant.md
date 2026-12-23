@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [0xArchiveIO/0xarchive-quant](https://github.com/0xArchiveIO/0xarchive-quant) |
-| Stars | 107 (on 2026-12-21) |
+| Stars | 107 (on 2026-12-23) |
 | Last code push | 2026-12-21 |
 | License | MIT |
 | Built with | Rust |

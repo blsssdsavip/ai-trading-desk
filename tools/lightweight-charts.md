@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) |
-| Stars | 18,410 (on 2026-12-21) |
+| Stars | 18,463 (on 2026-12-23) |
 | Last code push | 2026-12-18 |
 | License | Apache-2.0 |
 | Built with | TypeScript |

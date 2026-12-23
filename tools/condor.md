@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [hummingbot/condor](https://github.com/hummingbot/condor) |
-| Stars | 289 (on 2026-12-21) |
+| Stars | 297 (on 2026-12-23) |
 | Last code push | 2026-11-26 |
 | License | MIT |
 | Built with | Python |

@@ -10,7 +10,7 @@
 |---|---|
 | Made by | Leonardo Mazzitelli |
 | Category | [Backtests and call checks](../backtest.md) |
-| Link checked | 2026-12-21 |
+| Link checked | 2026-12-23 |
 
 [![Add to Grok](https://img.shields.io/badge/Add_to_Grok-→-f3f3f1?style=for-the-badge&labelColor=0a0a0a)](https://x.ai/bot/b4KrY6T7pRQr2NU68snzL) [![Open on grokbots.trade](https://img.shields.io/badge/Open_on-grokbots.trade-0a0a0a?style=for-the-badge&labelColor=f3f3f1)](https://grokbots.trade/bot/traderwai-strategy-lab)
 

@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) |
-| Stars | 21,825 (on 2026-12-21) |
-| Last code push | 2026-12-17 |
+| Stars | 21,860 (on 2026-12-23) |
+| Last code push | 2026-12-23 |
 | License | Apache-2.0 |
 | Built with | Python |
 

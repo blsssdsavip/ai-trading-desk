@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [base/skills](https://github.com/base/skills) |
-| Stars | 124 (on 2026-12-21) |
+| Stars | 124 (on 2026-12-23) |
 | Last code push | 2026-10-27 |
 | License | MIT |
 | Built with | Python |

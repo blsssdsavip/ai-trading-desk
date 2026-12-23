@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [marketcalls/vectorbt-backtesting-skills](https://github.com/marketcalls/vectorbt-backtesting-skills) |
-| Stars | 242 (on 2026-12-21) |
+| Stars | 243 (on 2026-12-23) |
 | Last code push | 2026-12-15 |
 | License | no license file (look, do not copy) |
 | Built with | Skills |

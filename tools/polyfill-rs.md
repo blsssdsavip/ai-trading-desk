@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [jtranq/polyfill-rs](https://github.com/jtranq/polyfill-rs) |
-| Stars | 239 (on 2026-12-21) |
+| Stars | 239 (on 2026-12-23) |
 | Last code push | 2026-11-24 |
 | License | Apache-2.0 |
 | Built with | Rust |

@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [degenview/degenview](https://github.com/degenview/degenview) |
-| Stars | 630 (on 2026-12-21) |
-| Last code push | 2026-12-21 |
+| Stars | 660 (on 2026-12-23) |
+| Last code push | 2026-12-23 |
 | License | GPL-3.0 |
 | Built with | Rust |
 

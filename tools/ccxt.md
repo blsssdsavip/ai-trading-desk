@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [ccxt/ccxt](https://github.com/ccxt/ccxt) |
-| Stars | 45,295 (on 2026-12-21) |
-| Last code push | 2026-12-21 |
+| Stars | 45,348 (on 2026-12-23) |
+| Last code push | 2026-12-23 |
 | License | MIT |
 | Built with | Python + JS |
 

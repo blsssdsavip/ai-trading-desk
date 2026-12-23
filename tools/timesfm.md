@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [google-research/timesfm](https://github.com/google-research/timesfm) |
-| Stars | 36,589 (on 2026-12-21) |
+| Stars | 36,621 (on 2026-12-23) |
 | Last code push | 2026-12-17 |
 | License | Apache-2.0 |
 | Built with | Python |

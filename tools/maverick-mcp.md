@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [wshobson/maverick-mcp](https://github.com/wshobson/maverick-mcp) |
-| Stars | 745 (on 2026-12-21) |
-| Last code push | 2026-12-14 |
+| Stars | 746 (on 2026-12-23) |
+| Last code push | 2026-12-22 |
 | License | MIT |
 | Built with | Python |
 

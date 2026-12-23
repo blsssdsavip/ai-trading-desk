@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [0xfnzero/solana-streamer](https://github.com/0xfnzero/solana-streamer) |
-| Stars | 194 (on 2026-12-21) |
+| Stars | 194 (on 2026-12-23) |
 | Last code push | 2026-12-13 |
 | License | MIT |
 | Built with | Rust |

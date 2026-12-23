@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [chase-manning/ai-hedge-fund](https://github.com/chase-manning/ai-hedge-fund) |
-| Stars | 98 (on 2026-12-21) |
+| Stars | 98 (on 2026-12-23) |
 | Last code push | 2026-11-22 |
 | License | MIT |
 | Built with | Python |

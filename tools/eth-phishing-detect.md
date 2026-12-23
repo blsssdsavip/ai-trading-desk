@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [MetaMask/eth-phishing-detect](https://github.com/MetaMask/eth-phishing-detect) |
-| Stars | 1,354 (on 2026-12-21) |
-| Last code push | 2026-12-21 |
+| Stars | 1,354 (on 2026-12-23) |
+| Last code push | 2026-12-23 |
 | License | NOASSERTION |
 | Built with | TypeScript |
 

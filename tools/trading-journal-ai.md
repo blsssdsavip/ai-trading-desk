@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [simonro/Trading-Journal-AI](https://github.com/simonro/Trading-Journal-AI) |
-| Stars | 149 (on 2026-12-21) |
-| Last code push | 2026-12-17 |
+| Stars | 152 (on 2026-12-23) |
+| Last code push | 2026-12-23 |
 | License | MIT |
 | Built with | Python |
 

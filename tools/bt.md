@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [pmorissette/bt](https://github.com/pmorissette/bt) |
-| Stars | 3,061 (on 2026-12-21) |
-| Last code push | 2026-12-18 |
+| Stars | 3,062 (on 2026-12-23) |
+| Last code push | 2026-12-23 |
 | License | MIT |
 | Built with | Python |
 

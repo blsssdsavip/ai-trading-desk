@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [swcstudiospace/PumpDesk](https://github.com/swcstudiospace/PumpDesk) |
-| Stars | 287 (on 2026-12-21) |
-| Last code push | 2026-12-21 |
+| Stars | 323 (on 2026-12-23) |
+| Last code push | 2026-12-23 |
 | License | AGPL-3.0 |
 | Built with | Python |
 

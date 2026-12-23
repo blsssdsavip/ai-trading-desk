@@ -17,7 +17,7 @@ Climb one step at a time. Each level has a gate: do not move up until you pass i
 
 ## Level 2 · Trader: you approve every order (weeks 2 to 6)
 
-- <img src="../assets/icons/mode-approve.svg" width="10" height="10" alt=""> bots that propose and wait for your click (37 of them).
+- <img src="../assets/icons/mode-approve.svg" width="10" height="10" alt=""> bots that propose and wait for your click (36 of them).
 - Run the [master prompt](../prompts/master/ALL.txt) in signals or semi-auto mode.
 - Agent desks and MCP servers: [TradingAgents](../tools/tradingagents.md), [freqtrade](../tools/freqtrade.md), [RD-Agent](../tools/rd-agent.md), [nofx](../tools/nofx.md), [jesse](../tools/jesse.md), [FinRobot](../tools/finrobot.md).
 - **Gate:** 30+ trades logged, you know your win rate and your average loss, and the [before you go live](../checklists/before-you-go-live.md) list is all ticked.

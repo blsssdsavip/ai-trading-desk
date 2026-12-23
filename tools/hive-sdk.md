@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [hive-intel/hive-sdk](https://github.com/hive-intel/hive-sdk) |
-| Stars | 21 (on 2026-12-21) |
+| Stars | 21 (on 2026-12-23) |
 | Last code push | 2026-12-03 |
 | License | MIT |
 | Built with | JavaScript |

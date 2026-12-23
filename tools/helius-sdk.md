@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [helius-labs/helius-sdk](https://github.com/helius-labs/helius-sdk) |
-| Stars | 302 (on 2026-12-21) |
-| Last code push | 2026-12-21 |
+| Stars | 305 (on 2026-12-23) |
+| Last code push | 2026-12-23 |
 | License | MIT |
 | Built with | TypeScript |
 

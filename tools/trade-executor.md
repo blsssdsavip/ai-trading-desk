@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [tradingstrategy-ai/trade-executor](https://github.com/tradingstrategy-ai/trade-executor) |
-| Stars | 162 (on 2026-12-21) |
+| Stars | 162 (on 2026-12-23) |
 | Last code push | 2026-12-21 |
 | License | NOASSERTION |
 | Built with | Python |

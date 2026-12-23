@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [TauricResearch/Trading-R1](https://github.com/TauricResearch/Trading-R1) |
-| Stars | 845 (on 2026-12-21) |
+| Stars | 849 (on 2026-12-23) |
 | Last code push | 2026-11-25 |
 | License | Apache-2.0 |
 | Built with | Python |

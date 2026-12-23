@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [LuxAlgo/PineTS](https://github.com/LuxAlgo/PineTS) |
-| Stars | 1,082 (on 2026-12-21) |
-| Last code push | 2026-11-13 |
+| Stars | 1,084 (on 2026-12-23) |
+| Last code push | 2026-12-23 |
 | License | AGPL-3.0 |
 | Built with | TypeScript |
 

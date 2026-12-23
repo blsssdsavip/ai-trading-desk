@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [upbit-official/upbit-agent-skills](https://github.com/upbit-official/upbit-agent-skills) |
-| Stars | 38 (on 2026-12-21) |
+| Stars | 38 (on 2026-12-23) |
 | Last code push | 2026-11-26 |
 | License | no license file (look, do not copy) |
 | Built with | Markdown |

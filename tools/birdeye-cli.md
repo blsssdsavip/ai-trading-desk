@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [birdeye-so/birdeye_cli](https://github.com/birdeye-so/birdeye_cli) |
-| Stars | 0 (on 2026-12-21) |
+| Stars | 0 (on 2026-12-23) |
 | Last code push | 2026-12-10 |
 | License | MIT |
 | Built with | CLI + skills |

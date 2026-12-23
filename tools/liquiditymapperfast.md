@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [Karlheinzniebuhr/LiquidityMapperFast](https://github.com/Karlheinzniebuhr/LiquidityMapperFast) |
-| Stars | 193 (on 2026-12-21) |
-| Last code push | 2026-12-20 |
+| Stars | 197 (on 2026-12-23) |
+| Last code push | 2026-12-23 |
 | License | MIT |
 | Built with | TypeScript |
 

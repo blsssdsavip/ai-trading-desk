@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Synpath-ai/synpath](https://github.com/Synpath-ai/synpath) |
-| Stars | 238 (on 2026-12-21) |
+| Stars | 239 (on 2026-12-23) |
 | Last code push | 2026-11-30 |
 | License | MIT |
 | Built with | Python |

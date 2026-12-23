@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [gbeced/basana](https://github.com/gbeced/basana) |
-| Stars | 877 (on 2026-12-21) |
+| Stars | 878 (on 2026-12-23) |
 | Last code push | 2026-11-06 |
 | License | NOASSERTION |
 | Built with | Python |

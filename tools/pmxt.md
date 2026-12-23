@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [pmxt-dev/pmxt](https://github.com/pmxt-dev/pmxt) |
-| Stars | 2,247 (on 2026-12-21) |
+| Stars | 2,248 (on 2026-12-23) |
 | Last code push | 2026-09-30 |
 | License | MIT |
 | Built with | TypeScript |

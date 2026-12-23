@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [longbridge/longbridge-terminal](https://github.com/longbridge/longbridge-terminal) |
-| Stars | 1,089 (on 2026-12-21) |
-| Last code push | 2026-12-18 |
+| Stars | 1,094 (on 2026-12-23) |
+| Last code push | 2026-12-23 |
 | License | Apache-2.0 |
 | Built with | Rust |
 

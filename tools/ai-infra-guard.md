@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) |
-| Stars | 8,014 (on 2026-12-21) |
+| Stars | 8,033 (on 2026-12-23) |
 | Last code push | 2026-12-11 |
 | License | Apache-2.0 |
 | Built with | Python |

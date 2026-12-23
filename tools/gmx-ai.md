@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [gmx-io/gmx-ai](https://github.com/gmx-io/gmx-ai) |
-| Stars | 10 (on 2026-12-21) |
+| Stars | 10 (on 2026-12-23) |
 | Last code push | 2026-12-10 |
 | License | MIT |
 | Built with | Markdown |

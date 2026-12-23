@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [solana-foundation/solana-mcp](https://github.com/solana-foundation/solana-mcp) |
-| Stars | 88 (on 2026-12-21) |
-| Last code push | 2026-12-21 |
+| Stars | 88 (on 2026-12-23) |
+| Last code push | 2026-12-22 |
 | License | no license file (look, do not copy) |
 | Built with | TypeScript |
 
