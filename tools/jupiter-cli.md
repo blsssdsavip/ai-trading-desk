@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [jup-ag/cli](https://github.com/jup-ag/cli) |
-| Stars | 70 (on 2026-12-23) |
+| Stars | 70 (on 2026-12-29) |
 | Last code push | 2026-12-22 |
 | License | GPL-3.0 |
 | Built with | TypeScript |

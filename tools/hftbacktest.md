@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [nkaz001/hftbacktest](https://github.com/nkaz001/hftbacktest) |
-| Stars | 5,266 (on 2026-12-23) |
+| Stars | 5,293 (on 2026-12-29) |
 | Last code push | 2025-12-23 |
 | License | MIT |
 | Built with | Rust |

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) |
-| Stars | 76,855 (on 2026-12-23) |
+| Stars | 77,154 (on 2026-12-29) |
 | Last code push | 2026-11-29 |
 | License | NOASSERTION |
 | Built with | Python |

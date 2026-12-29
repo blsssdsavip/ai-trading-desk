@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [amazon-science/chronos-forecasting](https://github.com/amazon-science/chronos-forecasting) |
-| Stars | 6,615 (on 2026-12-23) |
-| Last code push | 2026-12-22 |
+| Stars | 6,646 (on 2026-12-29) |
+| Last code push | 2026-12-28 |
 | License | Apache-2.0 |
 | Built with | Python |
 

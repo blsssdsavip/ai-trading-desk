@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [polakowo/vectorbt](https://github.com/polakowo/vectorbt) |
-| Stars | 10,276 (on 2026-12-23) |
-| Last code push | 2026-12-23 |
+| Stars | 10,356 (on 2026-12-29) |
+| Last code push | 2026-12-28 |
 | License | see repo |
 | Built with | Python |
 

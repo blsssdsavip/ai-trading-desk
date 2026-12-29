@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Steward-Fi/steward](https://github.com/Steward-Fi/steward) |
-| Stars | 98 (on 2026-12-23) |
+| Stars | 100 (on 2026-12-29) |
 | Last code push | 2026-12-23 |
 | License | MIT |
 | Built with | TypeScript |

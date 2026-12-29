@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [margbug01/OpenBar](https://github.com/margbug01/OpenBar) |
-| Stars | 637 (on 2026-12-23) |
-| Last code push | 2026-12-23 |
+| Stars | 1,228 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | MIT |
 | Built with | Go |
 

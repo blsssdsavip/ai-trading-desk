@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [braedonsaunders/homerun](https://github.com/braedonsaunders/homerun) |
-| Stars | 240 (on 2026-12-23) |
+| Stars | 241 (on 2026-12-29) |
 | Last code push | 2026-10-27 |
 | License | AGPL-3.0 |
 | Built with | Python |

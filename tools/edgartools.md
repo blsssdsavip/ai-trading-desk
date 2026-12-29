@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [dgunning/edgartools](https://github.com/dgunning/edgartools) |
-| Stars | 3,012 (on 2026-12-23) |
-| Last code push | 2026-12-23 |
+| Stars | 3,126 (on 2026-12-29) |
+| Last code push | 2026-12-28 |
 | License | MIT |
 | Built with | Python |
 

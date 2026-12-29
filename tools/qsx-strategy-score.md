@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [jianweiweng05/qsx-strategy-score](https://github.com/jianweiweng05/qsx-strategy-score) |
-| Stars | 846 (on 2026-12-23) |
-| Last code push | 2026-12-21 |
+| Stars | 856 (on 2026-12-29) |
+| Last code push | 2026-12-27 |
 | License | MIT |
 | Built with | Python |
 

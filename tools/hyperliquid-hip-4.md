@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [chainstacklabs/hyperliquid-hip-4](https://github.com/chainstacklabs/hyperliquid-hip-4) |
-| Stars | 13 (on 2026-12-23) |
-| Last code push | 2026-12-07 |
+| Stars | 13 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | Apache-2.0 |
 | Built with | Python |
 

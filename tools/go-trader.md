@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [richkuo/go-trader](https://github.com/richkuo/go-trader) |
-| Stars | 371 (on 2026-12-23) |
-| Last code push | 2026-12-07 |
+| Stars | 373 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | MIT |
 | Built with | Go |
 

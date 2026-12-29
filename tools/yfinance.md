@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [ranaroussi/yfinance](https://github.com/ranaroussi/yfinance) |
-| Stars | 26,238 (on 2026-12-23) |
-| Last code push | 2026-12-19 |
+| Stars | 26,295 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | Apache-2.0 |
 | Built with | Python |
 

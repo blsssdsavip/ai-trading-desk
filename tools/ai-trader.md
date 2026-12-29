@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) |
-| Stars | 23,711 (on 2026-12-23) |
-| Last code push | 2026-12-20 |
+| Stars | 23,855 (on 2026-12-29) |
+| Last code push | 2026-12-26 |
 | License | no license file (look, do not copy) |
 | Built with | Python |
 

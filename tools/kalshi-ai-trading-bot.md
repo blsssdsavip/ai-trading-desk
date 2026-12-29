@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [ryanfrigo/kalshi-ai-trading-bot](https://github.com/ryanfrigo/kalshi-ai-trading-bot) |
-| Stars | 689 (on 2026-12-23) |
+| Stars | 690 (on 2026-12-29) |
 | Last code push | 2026-12-21 |
 | License | MIT |
 | Built with | Python |

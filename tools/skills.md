@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [ml4t/skills](https://github.com/ml4t/skills) |
-| Stars | 76 (on 2026-12-23) |
-| Last code push | 2026-12-16 |
+| Stars | 80 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | Apache-2.0 |
 | Built with | Python |
 

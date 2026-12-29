@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [AI4Finance-Foundation/FinRL](https://github.com/AI4Finance-Foundation/FinRL) |
-| Stars | 17,378 (on 2026-12-23) |
-| Last code push | 2026-12-15 |
+| Stars | 17,422 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | MIT |
 | Built with | Python |
 

@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [xang1234/stock-screener](https://github.com/xang1234/stock-screener) |
-| Stars | 459 (on 2026-12-23) |
-| Last code push | 2026-12-23 |
+| Stars | 467 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | Apache-2.0 |
 | Built with | Python |
 

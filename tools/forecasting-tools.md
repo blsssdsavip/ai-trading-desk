@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [Metaculus/forecasting-tools](https://github.com/Metaculus/forecasting-tools) |
-| Stars | 94 (on 2026-12-23) |
-| Last code push | 2026-12-23 |
+| Stars | 96 (on 2026-12-29) |
+| Last code push | 2026-12-28 |
 | License | MIT |
 | Built with | Python |
 

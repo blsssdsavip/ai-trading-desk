@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [jarrodwatts/jev-trader](https://github.com/jarrodwatts/jev-trader) |
-| Stars | 3,183 (on 2026-12-23) |
+| Stars | 3,186 (on 2026-12-29) |
 | Last code push | 2026-10-13 |
 | License | MIT |
 | Built with | TypeScript |

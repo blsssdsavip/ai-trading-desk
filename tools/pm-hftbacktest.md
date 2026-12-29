@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [mileswangs/pm-hftbacktest](https://github.com/mileswangs/pm-hftbacktest) |
-| Stars | 138 (on 2026-12-23) |
+| Stars | 140 (on 2026-12-29) |
 | Last code push | 2026-11-11 |
 | License | MIT |
 | Built with | Rust |

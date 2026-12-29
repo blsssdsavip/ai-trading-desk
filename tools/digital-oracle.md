@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [komako-workshop/digital-oracle](https://github.com/komako-workshop/digital-oracle) |
-| Stars | 1,092 (on 2026-12-23) |
+| Stars | 1,152 (on 2026-12-29) |
 | Last code push | 2026-12-23 |
 | License | MIT |
 | Built with | Python |

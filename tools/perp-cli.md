@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [hypurrquant/perp-cli](https://github.com/hypurrquant/perp-cli) |
-| Stars | 47 (on 2026-12-23) |
+| Stars | 47 (on 2026-12-29) |
 | Last code push | 2026-11-15 |
 | License | MIT |
 | Built with | TypeScript |

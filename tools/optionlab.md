@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [rgaveiga/optionlab](https://github.com/rgaveiga/optionlab) |
-| Stars | 603 (on 2026-12-23) |
+| Stars | 610 (on 2026-12-29) |
 | Last code push | 2026-12-21 |
 | License | GPL-3.0 |
 | Built with | Python |

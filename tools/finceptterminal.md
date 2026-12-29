@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) |
-| Stars | 35,033 (on 2026-12-23) |
-| Last code push | 2026-12-17 |
+| Stars | 35,203 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | AGPL-3.0 |
 | Built with | C++ |
 

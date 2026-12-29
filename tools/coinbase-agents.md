@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [coinbase/agents](https://github.com/coinbase/agents) |
-| Stars | 7 (on 2026-12-23) |
-| Last code push | 2026-12-21 |
+| Stars | 9 (on 2026-12-29) |
+| Last code push | 2026-12-23 |
 | License | MIT |
 | Built with | MCP + skills |
 

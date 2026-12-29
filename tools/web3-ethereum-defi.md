@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [tradingstrategy-ai/web3-ethereum-defi](https://github.com/tradingstrategy-ai/web3-ethereum-defi) |
-| Stars | 836 (on 2026-12-23) |
-| Last code push | 2026-12-22 |
+| Stars | 836 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | MIT |
 | Built with | Python |
 

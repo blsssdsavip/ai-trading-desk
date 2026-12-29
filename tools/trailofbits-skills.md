@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [trailofbits/skills](https://github.com/trailofbits/skills) |
-| Stars | 9,110 (on 2026-12-23) |
+| Stars | 9,217 (on 2026-12-29) |
 | Last code push | 2026-12-23 |
 | License | CC-BY-SA-4.0 |
 | Built with | Python |

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [trading212-labs/agent-skills](https://github.com/trading212-labs/agent-skills) |
-| Stars | 158 (on 2026-12-23) |
+| Stars | 159 (on 2026-12-29) |
 | Last code push | 2026-12-01 |
 | License | MIT |
 | Built with | TypeScript |

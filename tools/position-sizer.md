@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [EarnForex/PositionSizer](https://github.com/EarnForex/PositionSizer) |
-| Stars | 627 (on 2026-12-23) |
+| Stars | 628 (on 2026-12-29) |
 | Last code push | 2026-12-12 |
 | License | Apache-2.0 |
 | Built with | MQL5 |

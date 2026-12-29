@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) |
-| Stars | 42,896 (on 2026-12-23) |
-| Last code push | 2026-12-23 |
+| Stars | 44,792 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | MIT |
 | Built with | Python |
 

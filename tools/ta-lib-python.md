@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [TA-Lib/ta-lib-python](https://github.com/TA-Lib/ta-lib-python) |
-| Stars | 12,568 (on 2026-12-23) |
-| Last code push | 2026-12-18 |
+| Stars | 12,588 (on 2026-12-29) |
+| Last code push | 2026-12-28 |
 | License | BSD-2-Clause |
 | Built with | Cython |
 

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Noisyxl/brier](https://github.com/Noisyxl/brier) |
-| Stars | 109 (on 2026-12-23) |
+| Stars | 109 (on 2026-12-29) |
 | Last code push | 2026-09-20 |
 | License | MIT |
 | Built with | Python |

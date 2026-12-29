@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [swen-chan/trader-trainer](https://github.com/swen-chan/trader-trainer) |
-| Stars | 58 (on 2026-12-23) |
-| Last code push | 2026-12-23 |
+| Stars | 63 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | MIT |
 | Built with | Web app |
 

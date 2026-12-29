@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) |
-| Stars | 2,892 (on 2026-12-23) |
+| Stars | 2,941 (on 2026-12-29) |
 | Last code push | 2026-12-23 |
 | License | NOASSERTION |
 | Built with | Python |

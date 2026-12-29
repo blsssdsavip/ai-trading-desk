@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [YizhiSong/FriesTrader](https://github.com/YizhiSong/FriesTrader) |
-| Stars | 334 (on 2026-12-23) |
+| Stars | 338 (on 2026-12-29) |
 | Last code push | 2026-11-07 |
 | License | MIT |
 | Built with | Claude Code |

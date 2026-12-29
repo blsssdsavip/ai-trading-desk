@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [binance/binance-skills-hub](https://github.com/binance/binance-skills-hub) |
-| Stars | 1,257 (on 2026-12-23) |
+| Stars | 1,260 (on 2026-12-29) |
 | Last code push | 2026-12-04 |
 | License | no license file (look, do not copy) |
 | Built with | Python |

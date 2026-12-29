@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [QuantConnect/lean-cli](https://github.com/QuantConnect/lean-cli) |
-| Stars | 343 (on 2026-12-23) |
+| Stars | 343 (on 2026-12-29) |
 | Last code push | 2026-12-22 |
 | License | Apache-2.0 |
 | Built with | Python |

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [kukapay/crypto-feargreed-mcp](https://github.com/kukapay/crypto-feargreed-mcp) |
-| Stars | 53 (on 2026-12-23) |
+| Stars | 53 (on 2026-12-29) |
 | Last code push | 2025-05-10 |
 | License | MIT |
 | Built with | Python |

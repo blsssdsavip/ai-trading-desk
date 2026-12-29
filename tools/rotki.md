@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [rotki/rotki](https://github.com/rotki/rotki) |
-| Stars | 4,117 (on 2026-12-23) |
-| Last code push | 2026-12-23 |
+| Stars | 4,121 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | AGPL-3.0 |
 | Built with | Python |
 

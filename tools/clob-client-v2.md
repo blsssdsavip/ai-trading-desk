@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [Polymarket/clob-client-v2](https://github.com/Polymarket/clob-client-v2) |
-| Stars | 76 (on 2026-12-23) |
-| Last code push | 2026-12-14 |
+| Stars | 76 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | MIT |
 | Built with | TypeScript |
 

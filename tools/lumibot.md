@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [Lumiwealth/lumibot](https://github.com/Lumiwealth/lumibot) |
-| Stars | 2,343 (on 2026-12-23) |
-| Last code push | 2026-12-23 |
+| Stars | 2,365 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | GPL-3.0 |
 | Built with | Python |
 

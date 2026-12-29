@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) |
-| Stars | 10,055 (on 2026-12-23) |
-| Last code push | 2026-12-23 |
+| Stars | 10,111 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | AGPL-3.0 |
 | Built with | Desktop app |
 

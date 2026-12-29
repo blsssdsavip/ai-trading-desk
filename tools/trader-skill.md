@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Jakeschincariol/trader-skill](https://github.com/Jakeschincariol/trader-skill) |
-| Stars | 2,702 (on 2026-12-23) |
+| Stars | 2,808 (on 2026-12-29) |
 | Last code push | 2026-10-14 |
 | License | MIT |
 | Built with | Python |

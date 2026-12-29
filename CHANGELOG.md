@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-29
+
+- Fresh check of everything on 2026-12-29: every repo with the GitHub API (stars, last push, archived), every Grok Bot link, every external link.
+- 335 open-source tools, all alive.
+- 370 Grok Bots: Solana Bot, Meme Coin Bot, Crypto Bot Reporter and FuturesDesk Market Intelligence were removed on x.ai (their links return 404) and moved to the graveyard.
+- Graveyard: 37 entries, numbers refreshed.
+
 ## 2026-12-23
 
 - Fresh check of everything on 2026-12-23: every repo with the GitHub API (stars, last push, archived), every Grok Bot link, every external link.

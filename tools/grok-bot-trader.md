@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [roan-maverick/Grok-Bot-Trader](https://github.com/roan-maverick/Grok-Bot-Trader) |
-| Stars | 232 (on 2026-12-23) |
+| Stars | 249 (on 2026-12-29) |
 | Last code push | 2026-12-01 |
 | License | MIT |
 | Built with | Python |

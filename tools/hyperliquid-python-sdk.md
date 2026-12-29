@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [hyperliquid-dex/hyperliquid-python-sdk](https://github.com/hyperliquid-dex/hyperliquid-python-sdk) |
-| Stars | 1,950 (on 2026-12-23) |
+| Stars | 1,961 (on 2026-12-29) |
 | Last code push | 2026-12-04 |
 | License | MIT |
 | Built with | Python |

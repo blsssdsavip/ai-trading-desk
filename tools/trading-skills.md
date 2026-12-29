@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [staskh/trading_skills](https://github.com/staskh/trading_skills) |
-| Stars | 438 (on 2026-12-23) |
-| Last code push | 2026-12-23 |
+| Stars | 444 (on 2026-12-29) |
+| Last code push | 2026-12-28 |
 | License | MIT |
 | Built with | Python |
 

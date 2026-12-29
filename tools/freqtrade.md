@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) |
-| Stars | 58,240 (on 2026-12-23) |
-| Last code push | 2026-12-23 |
+| Stars | 58,524 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | GPL-3.0 |
 | Built with | Python |
 

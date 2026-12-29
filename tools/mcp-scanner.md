@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [cisco-ai-defense/mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner) |
-| Stars | 1,163 (on 2026-12-23) |
-| Last code push | 2026-12-21 |
+| Stars | 1,170 (on 2026-12-29) |
+| Last code push | 2026-12-24 |
 | License | Apache-2.0 |
 | Built with | Python |
 

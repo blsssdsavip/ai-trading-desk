@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [openclaw/clawscan](https://github.com/openclaw/clawscan) |
-| Stars | 157 (on 2026-12-23) |
-| Last code push | 2026-12-23 |
+| Stars | 162 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | MIT |
 | Built with | Go |
 

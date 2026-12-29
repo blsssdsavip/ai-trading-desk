@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) |
-| Stars | 23,285 (on 2026-12-23) |
-| Last code push | 2026-12-23 |
+| Stars | 23,342 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | Apache-2.0 |
 | Built with | Rust |
 

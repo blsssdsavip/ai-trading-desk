@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [daniel3303/Equibles](https://github.com/daniel3303/Equibles) |
-| Stars | 259 (on 2026-12-23) |
-| Last code push | 2026-12-23 |
+| Stars | 261 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | AGPL-3.0 |
 | Built with | C# |
 

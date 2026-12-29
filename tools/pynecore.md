@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [PyneSys/pynecore](https://github.com/PyneSys/pynecore) |
-| Stars | 331 (on 2026-12-23) |
-| Last code push | 2026-12-23 |
+| Stars | 332 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | Apache-2.0 |
 | Built with | Python |
 

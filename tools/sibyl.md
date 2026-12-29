@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [nMaroulis/sibyl](https://github.com/nMaroulis/sibyl) |
-| Stars | 80 (on 2026-12-23) |
-| Last code push | 2026-12-10 |
+| Stars | 80 (on 2026-12-29) |
+| Last code push | 2026-12-28 |
 | License | Apache-2.0 |
 | Built with | Python |
 

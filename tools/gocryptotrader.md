@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [thrasher-corp/gocryptotrader](https://github.com/thrasher-corp/gocryptotrader) |
-| Stars | 3,469 (on 2026-12-23) |
-| Last code push | 2026-12-22 |
+| Stars | 3,471 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | MIT |
 | Built with | Go |
 

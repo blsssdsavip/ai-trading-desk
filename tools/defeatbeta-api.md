@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | Repo | [defeat-beta/defeatbeta-api](https://github.com/defeat-beta/defeatbeta-api) |
-| Stars | 825 (on 2026-12-23) |
-| Last code push | 2026-12-22 |
+| Stars | 833 (on 2026-12-29) |
+| Last code push | 2026-12-29 |
 | License | Apache-2.0 |
 | Built with | Python |
 
