@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [AI4Finance-Foundation/FinRL-Meta](https://github.com/AI4Finance-Foundation/FinRL-Meta) |
-| Stars | 1,980 (on 2026-12-29) |
+| Stars | 1,980 (on 2027-01-01) |
 | Last code push | 2026-12-08 |
 | License | MIT |
 | Built with | Python |

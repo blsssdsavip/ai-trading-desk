@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) |
-| Stars | 14,736 (on 2026-12-29) |
+| Stars | 14,736 (on 2027-01-01) |
 | Last code push | 2026-12-29 |
 | License | Apache-2.0 |
 | Built with | Python |

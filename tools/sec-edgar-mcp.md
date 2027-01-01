@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [stefanoamorelli/sec-edgar-mcp](https://github.com/stefanoamorelli/sec-edgar-mcp) |
-| Stars | 399 (on 2026-12-29) |
+| Stars | 399 (on 2027-01-01) |
 | Last code push | 2026-11-01 |
 | License | AGPL-3.0 |
 | Built with | Python |

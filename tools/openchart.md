@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [longsurf-ai/openchart](https://github.com/longsurf-ai/openchart) |
-| Stars | 503 (on 2026-12-29) |
+| Stars | 503 (on 2027-01-01) |
 | Last code push | 2026-11-10 |
 | License | MIT |
 | Built with | TypeScript |

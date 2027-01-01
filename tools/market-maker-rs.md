@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [joaquinbejar/market-maker-rs](https://github.com/joaquinbejar/market-maker-rs) |
-| Stars | 119 (on 2026-12-29) |
+| Stars | 119 (on 2027-01-01) |
 | Last code push | 2026-12-28 |
 | License | MIT |
 | Built with | Rust |

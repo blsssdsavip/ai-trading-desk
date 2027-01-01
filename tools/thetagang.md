@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [brndnmtthws/thetagang](https://github.com/brndnmtthws/thetagang) |
-| Stars | 2,784 (on 2026-12-29) |
+| Stars | 2,784 (on 2027-01-01) |
 | Last code push | 2026-12-07 |
 | License | AGPL-3.0 |
 | Built with | Python |

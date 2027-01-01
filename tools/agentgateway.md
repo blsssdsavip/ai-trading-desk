@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) |
-| Stars | 7,119 (on 2026-12-29) |
+| Stars | 7,119 (on 2027-01-01) |
 | Last code push | 2026-12-29 |
 | License | Apache-2.0 |
 | Built with | Rust |

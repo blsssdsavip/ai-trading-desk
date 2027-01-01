@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) |
-| Stars | 29,004 (on 2026-12-29) |
+| Stars | 29,004 (on 2027-01-01) |
 | Last code push | 2026-12-28 |
 | License | MIT |
 | Built with | TypeScript |

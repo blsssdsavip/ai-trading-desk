@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [moonpay/skills](https://github.com/moonpay/skills) |
-| Stars | 113 (on 2026-12-29) |
+| Stars | 113 (on 2027-01-01) |
 | Last code push | 2026-12-08 |
 | License | MIT |
 | Built with | Markdown |

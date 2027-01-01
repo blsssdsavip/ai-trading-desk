@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [gate/gate-mcp](https://github.com/gate/gate-mcp) |
-| Stars | 46 (on 2026-12-29) |
+| Stars | 46 (on 2027-01-01) |
 | Last code push | 2026-11-04 |
 | License | MIT |
 | Built with | Shell |

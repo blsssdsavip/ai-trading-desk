@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [MeteoraAg/dlmm-sdk](https://github.com/MeteoraAg/dlmm-sdk) |
-| Stars | 318 (on 2026-12-29) |
+| Stars | 318 (on 2027-01-01) |
 | Last code push | 2026-12-29 |
 | License | no license file (look, do not copy) |
 | Built with | TypeScript |

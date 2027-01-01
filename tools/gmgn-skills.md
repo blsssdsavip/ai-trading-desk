@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [GMGNAI/gmgn-skills](https://github.com/GMGNAI/gmgn-skills) |
-| Stars | 812 (on 2026-12-29) |
+| Stars | 812 (on 2027-01-01) |
 | Last code push | 2026-12-29 |
 | License | MIT |
 | Built with | Python |

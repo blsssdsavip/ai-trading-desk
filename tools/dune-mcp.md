@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [duneanalytics/mcp](https://github.com/duneanalytics/mcp) |
-| Stars | 2 (on 2026-12-29) |
+| Stars | 2 (on 2027-01-01) |
 | Last code push | 2026-11-23 |
 | License | MIT |
 | Built with | Hosted MCP |

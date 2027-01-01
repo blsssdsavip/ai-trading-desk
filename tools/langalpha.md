@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [ginlix-ai/LangAlpha](https://github.com/ginlix-ai/LangAlpha) |
-| Stars | 2,451 (on 2026-12-29) |
+| Stars | 2,451 (on 2027-01-01) |
 | Last code push | 2026-12-29 |
 | License | Apache-2.0 |
 | Built with | Python |

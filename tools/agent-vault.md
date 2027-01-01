@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Infisical/agent-vault](https://github.com/Infisical/agent-vault) |
-| Stars | 2,670 (on 2026-12-29) |
+| Stars | 2,670 (on 2027-01-01) |
 | Last code push | 2026-12-22 |
 | License | NOASSERTION |
 | Built with | Go |

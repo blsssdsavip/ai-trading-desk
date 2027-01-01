@@ -1,8 +1,8 @@
 # <img src="../assets/icons/ui/tools.svg" width="28" height="28" align="top" alt=""> Open-source tools
 
-335 repos, each checked with the GitHub API on 2026-12-29: it exists and it is not archived; the last code push date is shown, a quiet repo stays listed. Stars are the real count on that day. We did not run their code; read it before you give it a key.
+336 repos, each checked with the GitHub API on 2027-01-01: it exists and it is not archived; the last code push date is shown, a quiet repo stays listed. Stars are the real count on that day. We did not run their code; read it before you give it a key.
 
-[Open trading bots](#open-trading-bots) <sub>38</sub> · [AI agent desks](#ai-agent-desks) <sub>49</sub> · [Prediction markets](#prediction-markets) <sub>36</sub> · [MCP servers and CLIs](#mcp-servers-and-clis) <sub>58</sub> · [Skills for Claude Code and Codex](#skills-for-claude-code-and-codex) <sub>47</sub> · [Data, models and journals](#data-models-and-journals) <sub>79</sub> · [Safety](#safety) <sub>28</sub>
+[Open trading bots](#open-trading-bots) <sub>38</sub> · [AI agent desks](#ai-agent-desks) <sub>49</sub> · [Prediction markets](#prediction-markets) <sub>36</sub> · [MCP servers and CLIs](#mcp-servers-and-clis) <sub>59</sub> · [Skills for Claude Code and Codex](#skills-for-claude-code-and-codex) <sub>47</sub> · [Data, models and journals](#data-models-and-journals) <sub>79</sub> · [Safety](#safety) <sub>28</sub>
 
 ## Open trading bots
 
@@ -214,6 +214,7 @@
 | <img src="https://github.com/alpacahq.png?size=40" width="20" height="20" align="top" alt=""> **[Alpaca Agent Plugins](alpaca-agentic.md)** | <a href="https://github.com/alpacahq/agentic" title="Open the repo on GitHub"><img src="https://img.shields.io/badge/-14-161b22?style=flat-square&logo=github&logoColor=white" alt="14 stars on GitHub"></a> | Beginner | Official Alpaca plugins that connect Claude Code, Codex and Cursor to the hosted Alpaca MCP server. |
 | <img src="https://github.com/ccxt.png?size=40" width="20" height="20" align="top" alt=""> **[CCXT Plugins](ccxt-plugins.md)** | <a href="https://github.com/ccxt/ccxt-plugins" title="Open the repo on GitHub"><img src="https://img.shields.io/badge/-11-161b22?style=flat-square&logo=github&logoColor=white" alt="11 stars on GitHub"></a> | Beginner | Official CCXT plugin for ChatGPT, Claude, Codex and Grok Build: live exchange data as views inside the chat. |
 | <img src="https://github.com/coinbase.png?size=40" width="20" height="20" align="top" alt=""> **[Coinbase for Agents](coinbase-agents.md)** | <a href="https://github.com/coinbase/agents" title="Open the repo on GitHub"><img src="https://img.shields.io/badge/-9-161b22?style=flat-square&logo=github&logoColor=white" alt="9 stars on GitHub"></a> | Beginner | Official Coinbase MCP server, CLI and agent skills: prices, balances, market research, trades and payments in your own account. |
+| <img src="https://github.com/na77tech-creator.png?size=40" width="20" height="20" align="top" alt=""> **[aikstockdata](aikstockdata.md)** | <a href="https://github.com/na77tech-creator/aikstockdata" title="Open the repo on GitHub"><img src="https://img.shields.io/badge/-7-161b22?style=flat-square&logo=github&logoColor=white" alt="7 stars on GitHub"></a> | Beginner | Hosted MCP server for Korean equities: KOSPI, KOSDAQ and KONEX prior-day settled closes, per-stock daily prices, DART disclosures with exact receipt times and post-filing price paths, no API key. |
 | <img src="https://github.com/duneanalytics.png?size=40" width="20" height="20" align="top" alt=""> **[Dune MCP](dune-mcp.md)** | <a href="https://github.com/duneanalytics/mcp" title="Open the repo on GitHub"><img src="https://img.shields.io/badge/-2-161b22?style=flat-square&logo=github&logoColor=white" alt="2 stars on GitHub"></a> | Beginner | Setup guide for the official hosted Dune MCP server: on-chain data across 100+ blockchains inside the chat. |
 
 
@@ -397,7 +398,7 @@
 
 ## Websites worth a bookmark
 
-Not repos, so no stars. Each answered on 2026-12-29.
+Not repos, so no stars. Each answered on 2027-01-01.
 
 | Site | What it is for |
 |---|---|

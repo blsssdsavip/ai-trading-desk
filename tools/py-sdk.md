@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [Polymarket/py-sdk](https://github.com/Polymarket/py-sdk) |
-| Stars | 168 (on 2026-12-29) |
+| Stars | 168 (on 2027-01-01) |
 | Last code push | 2026-12-29 |
 | License | MIT |
 | Built with | Python |

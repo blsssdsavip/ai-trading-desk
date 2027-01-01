@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) |
-| Stars | 65,318 (on 2026-12-29) |
+| Stars | 65,318 (on 2027-01-01) |
 | Last code push | 2026-12-08 |
 | License | MIT |
 | Built with | Python |

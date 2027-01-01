@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [heurist-network/heurist-agent-framework](https://github.com/heurist-network/heurist-agent-framework) |
-| Stars | 838 (on 2026-12-29) |
+| Stars | 838 (on 2027-01-01) |
 | Last code push | 2026-12-07 |
 | License | NOASSERTION |
 | Built with | Python |

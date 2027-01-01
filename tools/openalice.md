@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [TraderAlice/OpenAlice](https://github.com/TraderAlice/OpenAlice) |
-| Stars | 7,620 (on 2026-12-29) |
+| Stars | 7,620 (on 2027-01-01) |
 | Last code push | 2026-12-27 |
 | License | AGPL-3.0 |
 | Built with | TypeScript |

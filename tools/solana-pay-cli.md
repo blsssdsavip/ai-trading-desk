@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [solana-foundation/pay](https://github.com/solana-foundation/pay) |
-| Stars | 1,816 (on 2026-12-29) |
+| Stars | 1,816 (on 2027-01-01) |
 | Last code push | 2026-12-24 |
 | License | MIT |
 | Built with | Rust |

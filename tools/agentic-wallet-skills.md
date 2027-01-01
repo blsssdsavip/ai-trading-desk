@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [coinbase/agentic-wallet-skills](https://github.com/coinbase/agentic-wallet-skills) |
-| Stars | 130 (on 2026-12-29) |
+| Stars | 130 (on 2027-01-01) |
 | Last code push | 2026-11-20 |
 | License | MIT |
 | Built with | JavaScript |

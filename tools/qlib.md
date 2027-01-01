@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [microsoft/qlib](https://github.com/microsoft/qlib) |
-| Stars | 51,675 (on 2026-12-29) |
+| Stars | 51,675 (on 2027-01-01) |
 | Last code push | 2026-12-09 |
 | License | MIT |
 | Built with | Python |

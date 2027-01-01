@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [kukapay/whale-tracker-mcp](https://github.com/kukapay/whale-tracker-mcp) |
-| Stars | 60 (on 2026-12-29) |
+| Stars | 60 (on 2027-01-01) |
 | Last code push | 2025-05-07 |
 | License | MIT |
 | Built with | Python |
