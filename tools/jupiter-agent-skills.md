@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [jup-ag/agent-skills](https://github.com/jup-ag/agent-skills) |
-| Stars | 92 (on 2026-12-29) |
+| Stars | 92 (on 2027-01-01) |
 | Last code push | 2026-12-24 |
 | License | MIT |
 | Built with | Skills |

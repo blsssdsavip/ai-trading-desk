@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [MobiusQuant/OpenMobius-skill](https://github.com/MobiusQuant/OpenMobius-skill) |
-| Stars | 762 (on 2026-12-29) |
+| Stars | 762 (on 2027-01-01) |
 | Last code push | 2026-11-12 |
 | License | Apache-2.0 |
 | Built with | Python |

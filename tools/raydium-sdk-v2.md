@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [raydium-io/raydium-sdk-V2](https://github.com/raydium-io/raydium-sdk-V2) |
-| Stars | 356 (on 2026-12-29) |
+| Stars | 356 (on 2027-01-01) |
 | Last code push | 2026-12-21 |
 | License | GPL-3.0 |
 | Built with | TypeScript |

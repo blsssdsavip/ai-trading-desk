@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [binance/binance-cli](https://github.com/binance/binance-cli) |
-| Stars | 76 (on 2026-12-29) |
+| Stars | 76 (on 2027-01-01) |
 | Last code push | 2026-11-18 |
 | License | no license file (look, do not copy) |
 | Built with | CLI |

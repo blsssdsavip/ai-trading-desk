@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [TalyxTerminal/TalyxTerminal](https://github.com/TalyxTerminal/TalyxTerminal) |
-| Stars | 441 (on 2026-12-29) |
+| Stars | 441 (on 2027-01-01) |
 | Last code push | 2026-12-25 |
 | License | Apache-2.0 |
 | Built with | Desktop app |

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [okx/onchainos-skills](https://github.com/okx/onchainos-skills) |
-| Stars | 361 (on 2026-12-29) |
+| Stars | 361 (on 2027-01-01) |
 | Last code push | 2026-12-29 |
 | License | MIT |
 | Built with | Rust |

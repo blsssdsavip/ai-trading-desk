@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [imbenrabi/Financial-Modeling-Prep-MCP-Server](https://github.com/imbenrabi/Financial-Modeling-Prep-MCP-Server) |
-| Stars | 150 (on 2026-12-29) |
+| Stars | 150 (on 2027-01-01) |
 | Last code push | 2026-12-29 |
 | License | Apache-2.0 |
 | Built with | TypeScript |

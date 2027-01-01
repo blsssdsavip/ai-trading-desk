@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [danishashko/yahoo-finance-mcp](https://github.com/danishashko/yahoo-finance-mcp) |
-| Stars | 29 (on 2026-12-29) |
+| Stars | 29 (on 2027-01-01) |
 | Last code push | 2026-12-18 |
 | License | MIT |
 | Built with | Python |

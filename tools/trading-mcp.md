@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [bybit-exchange/trading-mcp](https://github.com/bybit-exchange/trading-mcp) |
-| Stars | 48 (on 2026-12-29) |
+| Stars | 48 (on 2027-01-01) |
 | Last code push | 2026-12-23 |
 | License | MIT |
 | Built with | TypeScript |

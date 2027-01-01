@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [machina-sports/sports-skills](https://github.com/machina-sports/sports-skills) |
-| Stars | 288 (on 2026-12-29) |
+| Stars | 288 (on 2027-01-01) |
 | Last code push | 2026-12-28 |
 | License | MIT |
 | Built with | Python |

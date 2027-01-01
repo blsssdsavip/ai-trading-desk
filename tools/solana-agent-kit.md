@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [sendaifun/solana-agent-kit](https://github.com/sendaifun/solana-agent-kit) |
-| Stars | 1,800 (on 2026-12-29) |
+| Stars | 1,800 (on 2027-01-01) |
 | Last code push | 2026-05-14 |
 | License | Apache-2.0 |
 | Built with | TypeScript |

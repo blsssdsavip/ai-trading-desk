@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [glassnode/glassnode-cli](https://github.com/glassnode/glassnode-cli) |
-| Stars | 13 (on 2026-12-29) |
+| Stars | 13 (on 2027-01-01) |
 | Last code push | 2026-12-25 |
 | License | Apache-2.0 |
 | Built with | Go |

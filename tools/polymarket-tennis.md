@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [livetennisapi/polymarket-tennis](https://github.com/livetennisapi/polymarket-tennis) |
-| Stars | 253 (on 2026-12-29) |
+| Stars | 253 (on 2027-01-01) |
 | Last code push | 2026-12-21 |
 | License | MIT |
 | Built with | Python |

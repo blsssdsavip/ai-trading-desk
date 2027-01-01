@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [0xArchiveIO/0xarchive-mcp](https://github.com/0xArchiveIO/0xarchive-mcp) |
-| Stars | 14 (on 2026-12-29) |
+| Stars | 14 (on 2027-01-01) |
 | Last code push | 2026-12-26 |
 | License | MIT |
 | Built with | hosted |

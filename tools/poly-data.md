@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [warproxxx/poly_data](https://github.com/warproxxx/poly_data) |
-| Stars | 2,373 (on 2026-12-29) |
+| Stars | 2,373 (on 2027-01-01) |
 | Last code push | 2026-12-26 |
 | License | GPL-3.0 |
 | Built with | Python |

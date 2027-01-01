@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [marketcalls/openalgo](https://github.com/marketcalls/openalgo) |
-| Stars | 3,244 (on 2026-12-29) |
+| Stars | 3,244 (on 2027-01-01) |
 | Last code push | 2026-12-28 |
 | License | AGPL-3.0 |
 | Built with | Python |

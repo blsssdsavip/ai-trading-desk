@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [ferdousbhai/wsb-analyst-mcp](https://github.com/ferdousbhai/wsb-analyst-mcp) |
-| Stars | 32 (on 2026-12-29) |
+| Stars | 32 (on 2027-01-01) |
 | Last code push | 2026-12-28 |
 | License | MIT |
 | Built with | Python |

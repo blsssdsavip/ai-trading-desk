@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [truss44/mcp-crypto-price](https://github.com/truss44/mcp-crypto-price) |
-| Stars | 42 (on 2026-12-29) |
+| Stars | 42 (on 2027-01-01) |
 | Last code push | 2026-12-29 |
 | License | MIT |
 | Built with | TypeScript |

@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [pendle-finance/arbitrage-with-crossex](https://github.com/pendle-finance/arbitrage-with-crossex) |
-| Stars | 109 (on 2026-12-29) |
+| Stars | 109 (on 2027-01-01) |
 | Last code push | 2026-12-28 |
 | License | MIT |
 | Built with | TypeScript |

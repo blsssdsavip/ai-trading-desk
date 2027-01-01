@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [chainstacklabs/pumpclaw](https://github.com/chainstacklabs/pumpclaw) |
-| Stars | 17 (on 2026-12-29) |
+| Stars | 17 (on 2027-01-01) |
 | Last code push | 2026-12-24 |
 | License | Apache-2.0 |
 | Built with | Shell |

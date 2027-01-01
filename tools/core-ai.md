@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [helius-labs/core-ai](https://github.com/helius-labs/core-ai) |
-| Stars | 34 (on 2026-12-29) |
+| Stars | 34 (on 2027-01-01) |
 | Last code push | 2026-12-28 |
 | License | MIT |
 | Built with | TypeScript |

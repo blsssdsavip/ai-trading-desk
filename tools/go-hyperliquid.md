@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [sonirico/go-hyperliquid](https://github.com/sonirico/go-hyperliquid) |
-| Stars | 132 (on 2026-12-29) |
+| Stars | 132 (on 2027-01-01) |
 | Last code push | 2026-12-28 |
 | License | MIT |
 | Built with | Go |

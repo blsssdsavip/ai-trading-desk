@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [BlockRunAI/blockrun-mcp](https://github.com/BlockRunAI/blockrun-mcp) |
-| Stars | 392 (on 2026-12-29) |
+| Stars | 392 (on 2027-01-01) |
 | Last code push | 2026-12-28 |
 | License | MIT |
 | Built with | TypeScript |

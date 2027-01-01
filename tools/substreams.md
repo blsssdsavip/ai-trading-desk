@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | Repo | [streamingfast/substreams](https://github.com/streamingfast/substreams) |
-| Stars | 249 (on 2026-12-29) |
+| Stars | 249 (on 2027-01-01) |
 | Last code push | 2026-12-24 |
 | License | Apache-2.0 |
 | Built with | Go |
